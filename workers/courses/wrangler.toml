@@ -1,0 +1,9 @@
+name = "warcha-courses"
+main = "courses-worker.js"
+compatibility_date = "2024-11-01"
+
+[[kv_namespaces]]
+binding = "COURSES"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Secret (set in Cloudflare, never commit): ADMIN_PASSWORD

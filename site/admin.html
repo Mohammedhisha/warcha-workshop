@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="icon.png"><title>Warcha admin</title>
+<style>
+@font-face{font-family:Text;src:url(montserrat-latin-wght-normal.woff2) format('woff2');font-weight:100 900;unicode-range:U+0000-00FF,U+20AC}
+@font-face{font-family:Text;src:url(cairo-arabic-wght-normal.woff2) format('woff2');font-weight:100 900;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+*{box-sizing:border-box}body{margin:0;font-family:Text,Tahoma,system-ui,sans-serif;background:#ECE4FC;color:#070305;line-height:1.5}
+.w{max-width:900px;margin:0 auto;padding:20px 16px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}header h1{font-size:1.3rem;margin:0}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 10px 30px #785af626;margin-bottom:14px}
+label{display:block;font-weight:700;font-size:.85rem;margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;border:2px solid #d9cdf5;border-radius:12px;padding:9px 12px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:3px solid #873B94;outline-offset:1px}
+textarea{min-height:70px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+button{font:inherit;font-weight:700;border:0;border-radius:99px;padding:9px 18px;cursor:pointer;background:#873B94;color:#fff}
+button.s{background:#ECE4FC;color:#873B94}button.d{background:#fde4e4;color:#b3261e}button:disabled{opacity:.5;cursor:default}
+button:focus-visible{outline:3px solid #070305;outline-offset:2px}
+.item{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.item .t{flex:1;min-width:160px}.item b{display:block}
+.badge{font-size:.75rem;font-weight:700;border-radius:99px;padding:1px 10px;background:#ECE4FC;color:#873B94}.badge.hidden{background:#eee;color:#555}.badge.full{background:#ffe3d6;color:#b3471f}
+.im{width:90px;height:56px;border-radius:10px;background:#ECE4FC;object-fit:cover;display:block}
+.bar{position:sticky;bottom:0;background:#fffffff2;border-top:1px solid #d9cdf5;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.msg{font-weight:700}.err{color:#b3261e}.ok{color:#1a7f37}
+.rtl{direction:rtl}
+fieldset{border:2px solid #ECE4FC;border-radius:14px;margin:14px 0 0;padding:4px 14px 14px}legend{font-weight:800;padding:0 8px;color:#873B94}
+.tabs{display:flex;gap:8px;margin:0 0 16px}.tabs button{background:#fff;color:#873B94}.tabs button[aria-pressed=true]{background:#873B94;color:#fff}
+.pv{margin-top:8px}.pv img{max-width:240px;border-radius:12px;display:block}
+[hidden]{display:none!important}
+</style></head><body><div class="w">
+<header><h1>Warcha admin</h1><div><a href="/courses.html" target="_blank" style="margin-inline-end:12px">View page</a><button class="s" id="out" hidden>Log out</button></div></header>
+
+<div id="login" class="card"><h2 style="margin-top:0">Log in</h2><form id="lf"><label for="pw">Admin password</label><input id="pw" type="password" autocomplete="current-password" required><p class="msg err" id="lerr" role="alert"></p><button>Log in</button></form></div>
+
+<div id="tabs" class="tabs" hidden role="group" aria-label="Sections"><button type="button" data-tab="c" aria-pressed="true">Courses</button><button type="button" data-tab="t" aria-pressed="false">Testimonials</button></div>
+<div id="app" hidden>
+ <div id="list"></div>
+ <p><button id="add">+ Add a course</button></p>
+</div>
+
+<div id="edit" hidden>
+ <div class="card"><h2 style="margin-top:0" id="et">Course</h2>
+ <form id="ef">
+  <div class="row">
+   <div><label for="f-lang">Language taught</label><select id="f-lang"><option value="en">English</option><option value="fr">French</option><option value="ar">Arabic</option></select></div>
+   <div><label for="f-level">Level</label><select id="f-level"><option value="all">All levels</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></div>
+   <div><label for="f-status">Status</label><select id="f-status"><option value="open">Open for enrolment</option><option value="full">Full (shown, no enrol button)</option><option value="hidden">Hidden (not shown)</option></select></div>
+  </div>
+  <div class="row"><div><label for="f-sessions">Number of sessions</label><input id="f-sessions" type="number" min="1" max="200"></div><div><label for="f-minutes">Minutes per session</label><input id="f-minutes" type="number" min="10" max="600"></div></div>
+  <fieldset><legend>Title</legend><div class="row3"><div><label for="t-en">English</label><input id="t-en" maxlength="80"></div><div><label for="t-fr">Français</label><input id="t-fr" maxlength="80"></div><div><label for="t-ar">العربية</label><input id="t-ar" class="rtl" maxlength="80"></div></div></fieldset>
+  <fieldset><legend>Description</legend><div class="row3"><div><label for="d-en">English</label><textarea id="d-en" maxlength="400"></textarea></div><div><label for="d-fr">Français</label><textarea id="d-fr" maxlength="400"></textarea></div><div><label for="d-ar">العربية</label><textarea id="d-ar" class="rtl" maxlength="400"></textarea></div></div></fieldset>
+  <fieldset><legend>Schedule (optional, for example "Sat and Mon, 8 pm Dubai time")</legend><div class="row3"><div><label for="s-en">English</label><input id="s-en" maxlength="160"></div><div><label for="s-fr">Français</label><input id="s-fr" maxlength="160"></div><div><label for="s-ar">العربية</label><input id="s-ar" class="rtl" maxlength="160"></div></div></fieldset>
+  <label for="f-img">Cover picture (optional)</label><input id="f-img" type="file" accept="image/*"><div class="pv" id="pv"></div><button type="button" class="s" id="rmimg" hidden style="margin-top:8px">Remove picture</button>
+  <p class="msg err" id="eerr" role="alert"></p>
+  <p style="display:flex;gap:10px;flex-wrap:wrap"><button>Done</button><button type="button" class="s" id="cancel">Cancel</button></p>
+ </form></div>
+</div>
+
+<div id="tl" hidden>
+ <div id="tlist"></div>
+ <p><button id="tadd">+ Add a testimonial</button></p>
+ <p class="msg" id="tmsg" role="status"></p>
+</div>
+
+<div id="te" hidden>
+ <div class="card"><h2 style="margin-top:0" id="tet">Testimonial</h2>
+ <form id="tf">
+  <div class="row"><div><label for="tn">Name (first name is enough)</label><input id="tn" maxlength="80" required></div>
+  <div><label for="tstatus">Status</label><select id="tstatus"><option value="shown">Shown on the website</option><option value="hidden">Hidden</option></select></div></div>
+  <fieldset><legend>Who they are (for example "Student, English" or "Parent")</legend><div class="row3"><div><label for="tr-en">English</label><input id="tr-en" maxlength="80"></div><div><label for="tr-fr">Français</label><input id="tr-fr" maxlength="80"></div><div><label for="tr-ar">العربية</label><input id="tr-ar" class="rtl" maxlength="80"></div></div></fieldset>
+  <fieldset><legend>What they said (written, optional if there is a voice note)</legend><div class="row3"><div><label for="tq-en">English</label><textarea id="tq-en" maxlength="600"></textarea></div><div><label for="tq-fr">Français</label><textarea id="tq-fr" maxlength="600"></textarea></div><div><label for="tq-ar">العربية</label><textarea id="tq-ar" class="rtl" maxlength="600"></textarea></div></div></fieldset>
+  <label for="timg">Photo (optional)</label><input id="timg" type="file" accept="image/*"><div class="pv" id="tpv"></div><button type="button" class="s" id="trmimg" hidden style="margin-top:8px">Remove photo</button>
+  <label for="taud">Voice note (optional, MP3 or M4A, up to 8 MB)</label><input id="taud" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.ogg,.webm"><div class="pv" id="tpa"></div><button type="button" class="s" id="trmaud" hidden style="margin-top:8px">Remove voice note</button>
+  <p><small>WhatsApp voice notes (.opus) often do not play on iPhones. Convert them to MP3 or M4A first.</small></p>
+  <label style="display:flex;gap:10px;align-items:flex-start;font-weight:600"><input type="checkbox" id="tok" style="width:auto;margin-top:5px" required><span>I have this person's permission to publish their name, words, photo and voice. For a child, I have a parent's permission.</span></label>
+  <p class="msg err" id="teerr" role="alert"></p>
+  <p style="display:flex;gap:10px;flex-wrap:wrap"><button id="tsave">Save testimonial</button><button type="button" class="s" id="tcancel">Cancel</button></p>
+ </form></div>
+</div>
+
+<div class="bar" id="bar" hidden><span class="msg" id="sm">No changes</span><button id="save" disabled>Save to website</button></div>
+</div>
+<script>
+const API="https://warcha-courses.touidjinemohamed13.workers.dev";
+let PW="",LIST=[],DIRTY=false,EDIT=-1,IMG="";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeImg=u=>/^(data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+|https:\/\/[^\s"'<>]+)$/.test(u||"");
+const LV={all:"All levels",beginner:"Beginner",intermediate:"Intermediate",advanced:"Advanced"},LG={en:"English",fr:"French",ar:"Arabic"};
+async function api(m,b){const r=await fetch(API+"/admin/courses",{method:m,headers:{authorization:"Bearer "+PW,...(b?{"content-type":"application/json"}:{})},body:b?JSON.stringify(b):undefined});
+ if(r.status===401)throw new Error("Wrong password");if(!r.ok)throw new Error("Server error "+r.status);return r.json()}
+function dirty(v){DIRTY=v;$("save").disabled=!v;$("sm").textContent=v?"Unsaved changes":"All changes saved";$("sm").className="msg "+(v?"err":"ok")}
+function show(w){$("login").hidden=w!=="login";$("app").hidden=w!=="app";$("edit").hidden=w!=="edit";$("tl").hidden=w!=="tl";$("te").hidden=w!=="te";$("tabs").hidden=!(w==="app"||w==="tl");$("bar").hidden=w!=="app";$("out").hidden=w==="login"}
+function draw(){const l=$("list");
+ l.innerHTML=LIST.length?LIST.map((c,i)=>`<div class="card item">${safeImg(c.image)?`<img class="im" alt="" src="${esc(c.image)}">`:`<div class="im"></div>`}<div class="t"><b>${esc(c.title.en||c.title.fr||c.title.ar||"(untitled)")}</b><span class="badge">${LG[c.lang]}</span> <span class="badge">${LV[c.level]}</span> <span class="badge ${c.status}">${c.status}</span> <small>${c.sessions} sessions × ${c.minutes} min</small></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="s" data-a="up" data-i="${i}" ${i?"":"disabled"} aria-label="Move up">↑</button><button class="s" data-a="dn" data-i="${i}" ${i<LIST.length-1?"":"disabled"} aria-label="Move down">↓</button><button class="s" data-a="ed" data-i="${i}">Edit</button><button class="d" data-a="rm" data-i="${i}">Delete</button></div></div>`).join(""):`<div class="card">No courses yet.</div>`}
+$("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i,a=b.dataset.a;
+ if(a==="up"&&i>0){[LIST[i-1],LIST[i]]=[LIST[i],LIST[i-1]];dirty(true);draw()}
+ else if(a==="dn"&&i<LIST.length-1){[LIST[i+1],LIST[i]]=[LIST[i],LIST[i+1]];dirty(true);draw()}
+ else if(a==="ed")open(i);
+ else if(a==="rm"&&confirm("Delete this course? It disappears from the website after you save.")){LIST.splice(i,1);dirty(true);draw()}};
+const F=(k,l)=>$(k+"-"+l);
+function open(i){EDIT=i;const c=i>=0?LIST[i]:{lang:"en",level:"all",status:"open",sessions:8,minutes:60,title:{},desc:{},schedule:{},image:""};
+ $("et").textContent=i>=0?"Edit course":"New course";$("eerr").textContent="";
+ $("f-lang").value=c.lang;$("f-level").value=c.level;$("f-status").value=c.status;$("f-sessions").value=c.sessions;$("f-minutes").value=c.minutes;
+ for(const l of["en","fr","ar"]){F("t",l).value=c.title[l]||"";F("d",l).value=c.desc[l]||"";F("s",l).value=c.schedule[l]||""}
+ IMG=c.image||"";pv();$("f-img").value="";show("edit");scrollTo(0,0)}
+function pv(){$("pv").innerHTML=safeImg(IMG)?`<img alt="Cover preview" src="${esc(IMG)}">`:"";$("rmimg").hidden=!IMG}
+$("rmimg").onclick=()=>{IMG="";pv()};
+$("f-img").onchange=async e=>{const f=e.target.files[0];if(!f)return;
+ try{const u=URL.createObjectURL(f),im=await new Promise((ok,no)=>{const x=new Image();x.onload=()=>ok(x);x.onerror=no;x.src=u});
+  const W=720,H=450,r=Math.max(W/im.width,H/im.height),cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  g.drawImage(im,(W-im.width*r)/2,(H-im.height*r)/2,im.width*r,im.height*r);URL.revokeObjectURL(u);
+  let q=.82,d=cv.toDataURL("image/jpeg",q);while(d.length>200000&&q>.4){q-=.1;d=cv.toDataURL("image/jpeg",q)}
+  IMG=d;pv()}catch(x){$("eerr").textContent="That file is not a picture the browser can read."}};
+$("cancel").onclick=()=>show("app");
+$("ef").onsubmit=e=>{e.preventDefault();
+ const title={},desc={},schedule={};for(const l of["en","fr","ar"]){title[l]=F("t",l).value.trim();desc[l]=F("d",l).value.trim();schedule[l]=F("s",l).value.trim()}
+ if(!title.en&&!title.fr&&!title.ar){$("eerr").textContent="Add a title in at least one language.";return}
+ const c={id:EDIT>=0?LIST[EDIT].id:((title.en||title.fr||"course").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"course")+"-"+Math.random().toString(36).slice(2,5),
+  lang:$("f-lang").value,level:$("f-level").value,status:$("f-status").value,sessions:+$("f-sessions").value||8,minutes:+$("f-minutes").value||60,title,desc,schedule,image:IMG};
+ if(EDIT>=0)LIST[EDIT]=c;else LIST.push(c);dirty(true);draw();show("app")};
+$("add").onclick=()=>open(-1);
+$("save").onclick=async()=>{$("save").disabled=true;$("sm").textContent="Saving…";$("sm").className="msg";
+ try{LIST=await api("PUT",LIST);dirty(false);draw();$("sm").textContent="Saved. The website is updated.";$("sm").className="msg ok"}catch(x){$("sm").textContent="Not saved: "+x.message;$("sm").className="msg err";$("save").disabled=false}};
+
+// ---- Testimonials: each change is saved to the website straight away ----
+let TL=[],TE=-1,TIMG="",TAUD="",TIMGBLOB=null,TAUDFILE=null,TAB="c";
+const MID=/^[a-z0-9]{8,24}$/;
+const normA=t=>({"audio/x-m4a":"audio/mp4","audio/m4a":"audio/mp4","audio/mp3":"audio/mpeg","audio/x-wav":"audio/wav","audio/wave":"audio/wav","audio/x-aac":"audio/aac"}[t]||t);
+const audType=f=>{let t=(f.type||"").toLowerCase();if(t&&t.startsWith("audio/"))return t;const x=(f.name.split(".").pop()||"").toLowerCase();return{mp3:"audio/mpeg",m4a:"audio/mp4",aac:"audio/aac",wav:"audio/wav",ogg:"audio/ogg",oga:"audio/ogg",opus:"audio/ogg",webm:"audio/webm",mp4:"audio/mp4"}[x]||t};
+async function tapi(m,b){const r=await fetch(API+"/admin/testimonials",{method:m,headers:{authorization:"Bearer "+PW,...(b?{"content-type":"application/json"}:{})},body:b?JSON.stringify(b):undefined});
+ if(r.status===401)throw new Error("Wrong password");if(!r.ok)throw new Error("Server error "+r.status);return r.json()}
+async function upload(blob,type){const r=await fetch(API+"/admin/media",{method:"POST",headers:{authorization:"Bearer "+PW,"content-type":type},body:blob});
+ if(r.status===413)throw new Error("That file is too large");if(r.status===415)throw new Error("That file type is not supported");if(!r.ok)throw new Error("Upload failed ("+r.status+")");return (await r.json()).id}
+function tdraw(){$("tlist").innerHTML=TL.length?TL.map((t,i)=>`<div class="card item">${MID.test(t.image)?`<img class="im" alt="" src="${esc(API+"/media/"+t.image)}" style="width:64px;height:64px;border-radius:50%">`:`<div class="im" style="width:64px;height:64px;border-radius:50%"></div>`}<div class="t"><b>${esc(t.name)}</b><span class="badge ${t.status==="hidden"?"hidden":""}">${t.status==="hidden"?"hidden":"shown"}</span> ${t.audio?'<span class="badge">voice note</span>':""}<br><small>${esc(t.quote.en||t.quote.fr||t.quote.ar||"")}</small>${MID.test(t.audio)?`<audio controls preload="none" src="${esc(API+"/media/"+t.audio)}" style="display:block;margin-top:6px;max-width:100%"></audio>`:""}</div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="s" data-a="up" data-i="${i}" ${i?"":"disabled"} aria-label="Move up">↑</button><button class="s" data-a="dn" data-i="${i}" ${i<TL.length-1?"":"disabled"} aria-label="Move down">↓</button><button class="s" data-a="tg" data-i="${i}">${t.status==="hidden"?"Show":"Hide"}</button><button class="s" data-a="ed" data-i="${i}">Edit</button><button class="d" data-a="rm" data-i="${i}">Delete</button></div></div>`).join(""):'<div class="card">No testimonials yet.</div>'}
+async function tsave(list,ok){$("tmsg").textContent="Saving…";$("tmsg").className="msg";
+ try{TL=await tapi("PUT",list);tdraw();$("tmsg").textContent=ok||"Saved. The website is updated.";$("tmsg").className="msg ok";return true}catch(x){$("tmsg").textContent="Not saved: "+x.message;$("tmsg").className="msg err";return false}}
+$("tlist").onclick=async e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i,a=b.dataset.a,L=TL.map(t=>({...t}));
+ if(a==="up"&&i>0){[L[i-1],L[i]]=[L[i],L[i-1]];await tsave(L)}
+ else if(a==="dn"&&i<L.length-1){[L[i+1],L[i]]=[L[i],L[i+1]];await tsave(L)}
+ else if(a==="tg"){L[i].status=L[i].status==="hidden"?"shown":"hidden";await tsave(L)}
+ else if(a==="ed")topen(i);
+ else if(a==="rm"&&confirm("Delete this testimonial, its photo and its voice note? This cannot be undone.")){L.splice(i,1);await tsave(L,"Deleted.")}};
+function tpv(){$("tpv").innerHTML=TIMGBLOB?`<img alt="Photo preview" src="${esc(URL.createObjectURL(TIMGBLOB))}">`:MID.test(TIMG)?`<img alt="Photo preview" src="${esc(API+"/media/"+TIMG)}">`:"";$("trmimg").hidden=!(TIMGBLOB||TIMG);
+ $("tpa").innerHTML=TAUDFILE?`<audio controls src="${esc(URL.createObjectURL(TAUDFILE))}" style="max-width:100%"></audio>`:MID.test(TAUD)?`<audio controls preload="none" src="${esc(API+"/media/"+TAUD)}" style="max-width:100%"></audio>`:"";$("trmaud").hidden=!(TAUDFILE||TAUD)}
+function topen(i){TE=i;const t=i>=0?TL[i]:{name:"",status:"shown",role:{},quote:{},image:"",audio:""};
+ $("tet").textContent=i>=0?"Edit testimonial":"New testimonial";$("teerr").textContent="";$("tn").value=t.name;$("tstatus").value=t.status;
+ for(const l of["en","fr","ar"]){$("tr-"+l).value=t.role[l]||"";$("tq-"+l).value=t.quote[l]||""}
+ TIMG=t.image||"";TAUD=t.audio||"";TIMGBLOB=null;TAUDFILE=null;$("timg").value="";$("taud").value="";$("tok").checked=i>=0;tpv();show("te");scrollTo(0,0)}
+$("tadd").onclick=()=>topen(-1);$("tcancel").onclick=()=>show("tl");
+$("trmimg").onclick=()=>{TIMG="";TIMGBLOB=null;$("timg").value="";tpv()};$("trmaud").onclick=()=>{TAUD="";TAUDFILE=null;$("taud").value="";tpv()};
+$("timg").onchange=async e=>{const f=e.target.files[0];if(!f)return;$("teerr").textContent="";
+ try{const u=URL.createObjectURL(f),im=await new Promise((ok,no)=>{const x=new Image();x.onload=()=>ok(x);x.onerror=no;x.src=u});
+  const S=640,r=Math.max(S/im.width,S/im.height),cv=document.createElement("canvas");cv.width=S;cv.height=S;const g=cv.getContext("2d");
+  g.drawImage(im,(S-im.width*r)/2,(S-im.height*r)/2,im.width*r,im.height*r);URL.revokeObjectURL(u);
+  TIMGBLOB=await new Promise(ok=>cv.toBlob(ok,"image/jpeg",.85));tpv()}catch(x){$("teerr").textContent="That file is not a picture the browser can read."}};
+$("taud").onchange=e=>{const f=e.target.files[0];if(!f)return;$("teerr").textContent="";
+ if(f.size>8e6){$("teerr").textContent="That voice note is over 8 MB. Use a shorter one or a smaller file.";e.target.value="";return}
+ if(!/^audio\/(mpeg|mp4|aac|ogg|webm|wav)$/.test(normA(audType(f)))){$("teerr").textContent="Use an MP3 or M4A file.";e.target.value="";return}
+ TAUDFILE=f;tpv()};
+$("tf").onsubmit=async e=>{e.preventDefault();const name=$("tn").value.trim(),quote={},role={};for(const l of["en","fr","ar"]){quote[l]=$("tq-"+l).value.trim();role[l]=$("tr-"+l).value.trim()}
+ if(!quote.en&&!quote.fr&&!quote.ar&&!TAUDFILE&&!TAUD){$("teerr").textContent="Add what they said, or a voice note.";return}
+ $("tsave").disabled=true;$("teerr").textContent="";$("teerr").className="msg";$("teerr").textContent="Uploading…";
+ try{let image=TIMG,audio=TAUD;
+  if(TIMGBLOB)image=await upload(TIMGBLOB,"image/jpeg");
+  if(TAUDFILE){const ty=normA(audType(TAUDFILE));audio=await upload(TAUDFILE,ty)}
+  const t={id:TE>=0?TL[TE].id:"t"+Math.random().toString(36).slice(2,9),status:$("tstatus").value,name,role,quote,image,audio},L=TL.map(x=>({...x}));
+  if(TE>=0)L[TE]=t;else L.push(t);
+  show("tl");if(!await tsave(L,"Saved. The website is updated."))return}
+ catch(x){$("teerr").className="msg err";$("teerr").textContent="Not saved: "+x.message}finally{$("tsave").disabled=false}};
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=async()=>{
+ if(b.dataset.tab===TAB)return;if(TAB==="c"&&DIRTY&&!confirm("You have unsaved course changes. Leave this tab anyway?"))return;
+ TAB=b.dataset.tab;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.tab===TAB));
+ if(TAB==="t"){$("tmsg").textContent="";try{TL=await tapi("GET");tdraw()}catch(x){$("tmsg").textContent="Could not load: "+x.message;$("tmsg").className="msg err"}show("tl")}else show("app")});
+async function enter(){LIST=await api("GET");try{sessionStorage.setItem("warcha-admin",PW)}catch(e){}dirty(false);TAB="c";document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.tab==="c"));$("sm").textContent="No changes";$("sm").className="msg";draw();show("app")}
+$("lf").onsubmit=async e=>{e.preventDefault();PW=$("pw").value;$("lerr").textContent="";try{await enter()}catch(x){$("lerr").textContent=x.message==="Wrong password"?"Wrong password.":"Could not reach the server. Try again."}};
+$("out").onclick=()=>{if(DIRTY&&!confirm("You have unsaved changes. Log out anyway?"))return;try{sessionStorage.removeItem("warcha-admin")}catch(e){}PW="";$("pw").value="";show("login")};
+addEventListener("beforeunload",e=>{if(DIRTY){e.preventDefault();e.returnValue=""}});
+try{const s=sessionStorage.getItem("warcha-admin");if(s){PW=s;enter().catch(()=>show("login"))}}catch(e){}
+</script></body></html>

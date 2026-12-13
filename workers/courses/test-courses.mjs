@@ -1,0 +1,13 @@
+import w from "./courses-worker.js";
+const kv=new Map();const env={COURSES:{get:async k=>kv.get(k)??null,put:async(k,v)=>kv.set(k,v)},ADMIN_PASSWORD:"pw123"};
+const f=(p,o={})=>w.fetch(new Request("https://x"+p,o),env);
+let r=await f("/courses");let j=await r.json();console.log("public seed",r.status,j.length);
+r=await f("/admin/courses");console.log("noauth",r.status);
+r=await f("/admin/courses",{headers:{authorization:"Bearer nope1"}});console.log("badauth",r.status);
+const H={authorization:"Bearer pw123"};
+r=await f("/admin/courses",{headers:H});j=await r.json();console.log("admin get",r.status,j.length);
+j.push({id:"German Intro!",lang:"zz",status:"hidden",title:{en:"German"},sessions:"12",image:"javascript:alert(1)"});
+j.push({id:"german-intro",title:{en:"Dup"},image:"data:image/jpeg;base64,AAAA"});
+r=await f("/admin/courses",{method:"PUT",headers:H,body:JSON.stringify(j)});const o=await r.json();console.log("put",r.status,o.map(c=>c.id+":"+c.status+":"+c.lang+":"+c.sessions+":"+(c.image?"img":"-")));
+r=await f("/courses");j=await r.json();console.log("public after",j.length,j.map(c=>c.id));
+r=await f("/admin/courses",{method:"PUT",headers:H,body:"{"});console.log("badjson",r.status);

@@ -1,0 +1,5 @@
+name = "warcha-classroom"
+main = "classroom-worker.js"
+compatibility_date = "2024-11-01"
+
+# Secrets (set in Cloudflare, never commit): JAAS_APP_ID, JAAS_KEY_ID, JAAS_PRIVATE_KEY, ROOMS
