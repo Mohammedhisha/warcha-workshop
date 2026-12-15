@@ -34,7 +34,7 @@ Tests for the courses Worker: `node workers/courses/test-courses.mjs` and `node 
 
 ## Notes
 
-- Prices are per 8-session course by country: AED 480, MAD 450, DZD 8000, USD 120, EUR 110. 20% offer until 31 Dec 2026.
+- Prices are per 8-session course by country: AED 480, MAD 450, DZD 8000, USD 120, EUR 110. Every other country sees its own currency, converted from the USD price at the day's rate and rounded. 20% offer until 31 Dec 2026.
 - Payment is arranged on WhatsApp: UAE via Ziina, Algeria via BaridiMob, Morocco, US and Europe by bank transfer.
 - Keep students, classrooms and school identifiers out of photos.
 - Bump the cache name in `site/sw.js` on every release.
