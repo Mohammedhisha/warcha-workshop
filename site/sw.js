@@ -1,6 +1,6 @@
 // Warcha service worker: caches the app shell; always asks the network first for the page and the courses API
-const V="warcha-v19";
-const SHELL=["/","/logo.png","/icon.png","/icon-192.png","/cairo-arabic-wght-normal.woff2","/montserrat-latin-wght-normal.woff2"];
+const V="warcha-v51";
+const SHELL=["/","/logo.png","/icon.png","/icon-192.png","/readex-arabic-wght.woff2","/readex-latin-wght.woff2"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{

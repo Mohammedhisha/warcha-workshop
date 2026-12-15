@@ -2,415 +2,841 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ورشة اللغات | Warcha Workshop</title><meta name="description" content="حصص مباشرة عبر الإنترنت للتحدث بالإنجليزية والفرنسية والعربية."><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#873B94"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Warcha"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
-@font-face{font-family:Display;src:url(montserrat-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0152-0153,U+2000-206F,U+20AC}
-@font-face{font-family:Display;src:url(cairo-arabic-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
-@font-face{font-family:Text;src:url(montserrat-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0152-0153,U+2000-206F,U+20AC}
-@font-face{font-family:Text;src:url(cairo-arabic-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
-
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:Text,Tahoma,system-ui,sans-serif;color:#fff;line-height:1.7;overflow-x:hidden;background:radial-gradient(60rem 30rem at 50% 0,#b1456e66,transparent 70%),radial-gradient(50rem 50rem at 100% 70%,#a3126a66,transparent 60%),linear-gradient(180deg,#2a0c55,#12062f 55%,#1c0840)}
-a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #ffe27a;outline-offset:3px}
-.page{max-width:1280px;margin:auto;padding:18px 18px 0}
-.stage{position:relative;border:3px solid #ffffff8c;border-radius:20px;padding:0 clamp(18px,4vw,64px) 90px;min-height:min(760px,92vh);background:radial-gradient(circle at 0 0,#22d9c3,transparent 38%),radial-gradient(circle at 100% 100%,#ff3d7f,transparent 52%),radial-gradient(circle at 45% 35%,#4b49ff,transparent 60%),linear-gradient(110deg,#3d8be8,#5a47f5 45%,#c2409f 85%);box-shadow:0 40px 80px #0009}
-.dots{position:absolute;inset:0;border-radius:18px;background:radial-gradient(#ffffff38 1px,transparent 1.5px) 0 0/10px 10px;-webkit-mask-image:radial-gradient(ellipse at 45% 50%,#000,transparent 65%);mask-image:radial-gradient(ellipse at 45% 50%,#000,transparent 65%);pointer-events:none}
-header{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-block:20px 16px;border-bottom:1px solid #ffffff45;z-index:3}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;border:2px solid #ffffff66;background:#ffffff26;border-radius:12px;padding:4px 14px}.brand img{width:48px}
-.menu{display:flex;gap:30px;font-weight:600;font-size:.95rem}.menu a{text-decoration:none;padding-bottom:6px;border-bottom:4px solid transparent}.menu a:first-child,.menu a:hover{border-color:#fff}
-.tools{display:flex;gap:10px;align-items:center}
-.langs{display:flex;background:#ffffff26;border-radius:99px;padding:3px}.langs button{border:0;background:none;color:#fff;font:inherit;font-size:.85rem;border-radius:99px;padding:4px 11px;cursor:pointer}.langs button[aria-pressed=true]{background:#fff;color:#4a1d8f;font-weight:700}
-.pill{background:#ffffff40;border:1px solid #ffffff66;border-radius:99px;padding:7px 20px;text-decoration:none;font-weight:600;font-size:.9rem}
-#offer{position:relative;display:inline-flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:22px;background:#ffd45c;color:#31104f;border-radius:16px;padding:7px 16px;font-weight:700;font-size:.92rem;box-shadow:0 12px 30px #0004}
-#left{background:#31104f;color:#ffd45c;border-radius:99px;padding:0 12px;font-size:.82rem}
-.hero{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding-top:26px}
-.kick{font-size:1rem;font-weight:600;margin-bottom:8px}
-h1,h2,h3{font-family:Display,Tahoma,sans-serif}
-h1{font-size:clamp(2.5rem,5.4vw,4.9rem);font-weight:900;line-height:1.08;text-transform:uppercase;text-shadow:0 8px 30px #1b075c66;position:relative;z-index:2}
-[dir=rtl] h1{line-height:1.35}
-.sub{margin-top:24px;border-inline-start:2px solid #ffffff80;padding-inline-start:20px;font-weight:700;max-width:36ch}.sub small{display:block;font-weight:400;font-size:.95rem}
-.join{display:inline-block;margin-top:20px;text-decoration:none;font-weight:700;border:2px solid #ffffff8c;background:#ffffff1f;border-radius:99px;padding:11px 26px}
-.art{position:relative;height:500px;perspective:1400px;direction:ltr}
-.rig{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out}
-.lid{position:absolute;right:4%;top:110px;width:78%;aspect-ratio:1.5;background:#12123a;border:8px solid #0b0b22;border-radius:18px 18px 6px 6px;transform:rotateY(-20deg) rotateX(4deg);box-shadow:30px 40px 70px #14004fa0;padding:12px;display:flex;flex-direction:column;gap:10px}
-.bar{display:flex;justify-content:space-between;font-size:.72rem;font-weight:700}.live{background:#ff3d6e;border-radius:99px;padding:0 9px}
-.tiles{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px}.tiles svg{width:100%;height:100%;border-radius:12px}
-.base{position:absolute;right:11%;top:398px;width:82%;height:80px;background:linear-gradient(#e9ecf7,#9aa2bd);clip-path:polygon(13% 0,100% 0,86% 100%,0 100%);transform:rotateY(-20deg)}
-.keys{position:absolute;inset:10px 15% 28px 15%;background:repeating-linear-gradient(90deg,#6a7192 0 12px,transparent 12px 16px),#c9cde0;-webkit-mask:repeating-linear-gradient(#000 0 9px,transparent 9px 13px);mask:repeating-linear-gradient(#000 0 9px,transparent 9px 13px);transform:skewX(-30deg)}
-.glass{position:absolute;background:#ffffff2e;border:1px solid #ffffff80;border-radius:22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 50px #1b075c55}
-.g1{right:0;top:0;width:90px;height:230px;transform:skewY(-18deg) rotateY(-20deg)}
-.talk{left:0;top:215px;padding:14px;width:min(290px,70%);display:flex;flex-direction:column;gap:8px;font-size:.82rem;animation:float 7s ease-in-out infinite}
-.m{max-width:92%;border-radius:16px;padding:6px 12px;animation:pop .45s both}.m.teacher{align-self:flex-start;background:#ffffffe8;color:#31104f}.m.you{align-self:flex-end;background:#6a39f0}.m:last-child{background:#ffd45c;color:#31104f;font-weight:700}
-.ex{font-size:.7rem;text-align:center;opacity:.85}
-.badge{position:absolute;left:12%;top:20px;width:170px;height:170px;border-radius:50%;border:12px solid #ff9fd0;background:radial-gradient(circle at 35% 25%,#8d7bff,#5a2bd6 45%,#e0286f);display:grid;place-items:center;box-shadow:0 25px 45px #3a066699,inset 0 6px 14px #fff6;animation:float 6s ease-in-out infinite}
-.ball{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 28%,#7fe6ff,#6a5cff 45%,#e04aa8);box-shadow:0 18px 30px #1b075c66;animation:float 8s ease-in-out infinite;pointer-events:none}
-.b1{width:34px;height:34px;left:20%;top:150px}.b2{width:68px;height:68px;left:3%;bottom:90px;animation-delay:-3s}
-.cube{position:absolute;width:42px;height:42px;left:49%;bottom:70px;background:linear-gradient(135deg,#d9b8ff 50%,#7a55d8 50%);border-radius:8px;transform:rotate(22deg);box-shadow:0 14px 26px #1b075c66}
-.swirl{position:absolute;inset-inline-end:-6px;bottom:-60px;width:170px;filter:drop-shadow(0 20px 25px #0008);pointer-events:none}
-.start{position:absolute;left:50%;bottom:-70px;width:150px;height:150px;margin-left:-75px;border-radius:50%;border:9px solid #eafff0;background:radial-gradient(circle at 35% 25%,#7ff0b0,#17b45a 45%,#067a35);display:grid;place-items:center;text-decoration:none;font-family:Display,sans-serif;font-weight:900;font-size:1.7rem;box-shadow:0 22px 45px #000a,inset 0 8px 16px #fff5;z-index:4;transition:transform .2s}.start:hover{transform:scale(1.06)}
-.side{position:absolute;inset-inline-start:14px;top:44%;display:flex;flex-direction:column;gap:22px;direction:ltr}.side a{text-decoration:none;opacity:.7;font-size:.9rem}.side a:first-child{opacity:1;font-size:1.7rem}
-@keyframes float{50%{translate:0 -14px}}@keyframes pop{from{opacity:0;transform:translateY(12px)}}
-main{max-width:1100px;margin:auto;padding:150px 4px 0}
-section{margin-bottom:84px;scroll-margin-top:20px}
-h2{font-size:clamp(1.6rem,3.4vw,2.5rem);font-weight:900;margin-bottom:24px;line-height:1.35}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.course{display:flex;flex-direction:column;text-decoration:none;border:2px solid #ffffff55;border-radius:22px;padding:28px;box-shadow:0 24px 50px #0006;transition:transform .2s}
-.course:nth-child(1){background:linear-gradient(150deg,#1fc7c0,#4b49ff)}.course:nth-child(2){background:linear-gradient(150deg,#4b49ff,#a53fd0)}.course:nth-child(3){background:linear-gradient(150deg,#9b3fd0,#ff3d7f)}
-.course:hover{transform:translateY(-8px)}
-.hello{font-family:Display,sans-serif;font-size:2.6rem;font-weight:900;line-height:1.4}.course p{flex:1;margin-bottom:18px}.course span{align-self:flex-start;background:#fff;color:#4a1d8f;border-radius:99px;padding:7px 18px;font-weight:700;font-size:.9rem}
-.why{text-align:center;max-width:46rem;margin-inline:auto}.why p{color:#dccdff;font-size:1.15rem}
-ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}li{counter-increment:s;background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:24px}
-li::before{content:"0" counter(s);display:block;font-family:Display,sans-serif;font-size:2.8rem;font-weight:900;direction:ltr;text-align:match-parent;background:linear-gradient(90deg,#34e0c8,#8f7bff,#ff5f9a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.member{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;border:2px solid #ffffff40;background:linear-gradient(100deg,#4b49ff55,#ff3d7f44);border-radius:24px;padding:28px}.member .join{margin:0}
-footer{text-align:center;color:#c3b0e6;font-size:.9rem;padding-block:0 30px}
-.end{text-align:center}.end p{font-family:Display,sans-serif;font-weight:800;font-size:clamp(1.3rem,3vw,2rem);margin-bottom:20px}.end .pill{display:inline-block;background:#fff;color:#4a1d8f;font-size:1rem;padding:13px 32px}
-@media(max-width:980px){.menu,.side{display:none}.hero{grid-template-columns:1fr}.art{height:440px;max-width:520px;width:100%;margin-inline:auto}.base{top:350px}.lid{top:105px}.talk{top:230px}}
-@media(max-width:620px){.three,ol{grid-template-columns:1fr}.tools .pill{display:none}.art{height:360px}.lid{width:86%;right:2%;top:70px}.base{top:278px;width:90%;right:6%}.badge{width:110px;height:110px;border-width:8px;left:2%}.badge svg{width:54px}.talk{top:190px;width:76%}.g1{height:150px;width:60px}.swirl{width:100px;bottom:-40px}.start{width:124px;height:124px;margin-left:-62px;bottom:-60px;font-size:1.4rem}.cube,.b2{display:none}main{padding-top:120px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-.m b{display:block;font-size:.68rem;line-height:1.4;opacity:.75}.m{unicode-bidi:plaintext;text-align:start}
-.art{height:550px}.talk{top:290px;left:-2%;width:min(265px,62%);padding:11px}
-.b1{left:auto;right:47%;top:96px}.b2{left:auto;right:1%;bottom:150px}.cube{left:63%;bottom:34px}
-[dir=rtl] .b1{right:auto;left:47%}[dir=rtl] .b2{right:auto;left:44%;bottom:40px}[dir=rtl] .side{left:auto;right:14px}
-@media(max-width:980px){.art{height:520px}.talk{top:300px;left:0}.b1,.b2{display:none}}
-@media(max-width:620px){.stage{padding-bottom:100px}.art{height:500px}.talk{top:292px;width:84%;left:8%}.swirl{display:none}}
-
-.bar{justify-content:flex-end;align-items:center;gap:8px}
-.talk{transform:translateZ(90px)}.badge{transform:translateZ(60px)}
-.b1{top:200px;right:46%}.cube{left:31%;bottom:36px}
-[dir=rtl] .b1{left:46%}[dir=rtl] .cube{left:66%}[dir=rtl] .b2{left:31%}
-@media(max-width:620px){.stage{padding-bottom:135px}.art{height:520px}}
-@media(min-width:981px){.talk{top:250px}}
-
-:root{--brand:#873B94;--indigo:#785AF6;--violet:#A66DF8;--blob1:#D897F9;--blob2:#CA7FF8;--blob3:#BF61F8;--sky:#8CBDDD;--pink:#E6AEFA;--lav:#ECE4FC;--ink:#070305;--graph:#3F4142;--orange:#F57347;--apricot:#FAA04A;--blush:#E29E88}
-body{color:var(--ink);font-weight:500;background:repeating-radial-gradient(circle at 108% -6%,transparent 0 110px,#ffffff52 110px 150px),linear-gradient(180deg,#ECE4FC,#E6DCFB)}
-.stage{background:none;border:0;box-shadow:none}.dots,.side,.cube,.swirl{display:none}
-.stage::before{content:"";position:absolute;width:62%;height:70%;right:-6%;top:16%;border-radius:50%;background:radial-gradient(circle,var(--blob3),var(--blob2) 40%,var(--blob1) 62%,transparent 72%);filter:blur(50px);opacity:.75;pointer-events:none;animation:drift 8s ease-in-out infinite}
-[dir=rtl] .stage::before{right:auto;left:-6%}
-@keyframes drift{50%{transform:scale(1.08) translateY(-14px)}}
-header{border-color:#873B9430}
-.brand{background:var(--brand);border:1px solid #ffffff99;color:#fff;border-radius:18px;box-shadow:0 12px 30px #785af640}
-.menu a:first-child,.menu a:hover{border-color:var(--brand)}
-.langs{background:#ffffffb0}.langs button{color:var(--graph)}.langs button[aria-pressed=true]{background:var(--brand);color:#fff}
-.pill{background:#ffffffb0;border-color:#fff;color:var(--brand)}
-#offer{background:#ffffffc4;border:1px solid #fff;color:var(--ink);box-shadow:0 20px 40px #785af633}
-#left{background:linear-gradient(135deg,var(--apricot),var(--orange));color:var(--ink)}
-.kick{color:var(--graph)}
-h1{color:var(--ink);text-shadow:3px 3px 0 var(--blush);line-height:1;letter-spacing:-.01em}
-[dir=rtl] h1{color:var(--orange);text-shadow:none;line-height:1.35;letter-spacing:0}
-[dir=rtl] h1::before{content:"●";color:var(--pink);font-size:.4em;vertical-align:middle;margin-inline-end:.4em}
-.sub{border-color:var(--brand);color:var(--graph)}
-.tagline{margin-top:20px;color:var(--graph);font-weight:600;font-size:.78rem;letter-spacing:.35em;direction:ltr;text-align:match-parent}
-.arlines{list-style:none;margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 18px;color:var(--orange);font-weight:800;font-size:1.35rem}
-.arlines span::before{content:"●";color:var(--pink);font-size:.6em;margin-inline-end:.45em}
-[dir=rtl] .arlines{display:none}
-.join{color:var(--brand);border-color:var(--brand);background:#ffffff80}
-.lid{background:linear-gradient(160deg,var(--violet),var(--indigo));border-color:#fff;box-shadow:0 20px 40px #785af640;color:#fff}
-.live{background:var(--ink)}
-.base{background:linear-gradient(#fff,#CAC2D6)}
-.glass{background:#ffffff7a;border:1px solid #fff9;box-shadow:0 20px 40px #785af640;border-radius:28px}
-.g1{background:linear-gradient(135deg,var(--apricot),var(--orange))}
-.ex{color:var(--graph)}.m.teacher{background:#fff;color:var(--ink)}.m.you{background:var(--indigo);color:#fff}.m:last-child{background:linear-gradient(135deg,var(--apricot),var(--orange));color:var(--ink)}
-.badge{border-radius:25%;border:1px solid #ffffffb0;background:linear-gradient(135deg,var(--apricot),var(--orange));rotate:-12deg;box-shadow:0 20px 40px #785af640,inset 0 8px 16px #fff7}
-.ball{background:radial-gradient(circle at 30% 28%,#fff,var(--pink) 35%,var(--blob3))}
-.start{background:radial-gradient(circle at 35% 25%,#ffc27d,var(--orange) 60%,#e45f33);border-color:#fff;color:var(--ink);box-shadow:0 22px 45px #785af655,inset 0 8px 16px #fff6}
-.course{background:#ffffff99!important;border:1px solid #fff;color:var(--ink);box-shadow:0 20px 40px #785af633;border-radius:30px}
-.hello{color:var(--indigo)}.course:last-child .hello{color:var(--orange)}.course span{background:var(--brand);color:#fff}
-.why p{color:var(--graph)}
-li{background:#ffffff99;border-color:#fff;box-shadow:0 20px 40px #785af626}
-li::before{background:none;color:var(--brand)}
-.member{background:#ffffff99;border:1px solid #fff;box-shadow:0 20px 40px #785af626}
-[dir=rtl] h2{color:var(--orange)}
-.end .pill{background:var(--brand);color:#fff}
-footer{color:var(--graph)}
-a:focus-visible,button:focus-visible{outline-color:var(--ink)}
-.stage::before{right:0;width:56%}[dir=rtl] .stage::before{right:auto;left:0}
-.arlines{justify-content:flex-end}.page{overflow-x:clip}
-
-/* unslop pass: one blob, one object, no loops */
-body{background:linear-gradient(180deg,#ECE4FC,#E6DCFB)}
-.stage::before{animation:none;opacity:.6;filter:blur(60px)}
-.ball,.badge,.g1{display:none}
-.talk,.badge{animation:none}.rig{transform:none!important}
-h1{text-shadow:none;font-weight:800}
-h2,.hello,li::before{font-weight:800}
-.brand,.course,li,.member,#offer,.glass,.lid{box-shadow:0 12px 32px #1b075c14}
-.lid{box-shadow:0 24px 48px #1b075c26}
-#left{background:var(--orange);color:#fff}
-.start{background:var(--orange);color:#fff;border:6px solid #fff;box-shadow:0 12px 28px #1b075c26;width:132px;height:132px;margin-left:-66px;font-weight:800}
-.start:hover{transform:none;background:#e0623a}
-.m:last-child{background:var(--orange);color:#fff}
-.course{border-radius:24px}.glass{border-radius:24px}
-.langs button,.pill,.join,.course span{transition:background-color .15s,color .15s,border-color .15s}
-.pill:hover,.join:hover{background:#fff}
-.menu a{transition:border-color .15s}
-.m{animation:none}
-.arlines{font-weight:700}
-@media(max-width:620px){.start{width:112px;height:112px;margin-left:-56px}}
-
-
-.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.opt{position:relative;display:flex;flex-direction:column;gap:6px;background:#ffffff99;border:2px solid #fff;border-radius:24px;padding:22px;box-shadow:0 12px 32px #1b075c14;transition:border-color .15s,background-color .15s}
-.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.opt:has(input:checked){border-color:var(--brand);background:#fff}
-.opt:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
-.opt b{font-family:Display,sans-serif;font-weight:800;font-size:1.15rem}
-.opt .pr{font-weight:800;font-size:1.6rem;color:var(--brand);font-variant-numeric:tabular-nums}
-.opt s{color:var(--graph);font-weight:500;font-size:.95rem;margin-inline-end:8px}
-.paynote{color:var(--graph);font-size:1rem;max-width:60ch;margin-top:20px}.curs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}.curs span{color:var(--graph);font-size:.92rem;margin-inline-end:4px}.curs button{font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;background:#ffffff99;border:2px solid #fff;color:var(--ink);border-radius:99px;padding:6px 16px;transition:border-color .15s,background-color .15s}.curs button[aria-pressed=true]{border-color:var(--brand);background:#fff;color:var(--brand)}.curs button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.opt small{color:var(--graph);font-size:.92rem}
-@media(max-width:620px){.opts{grid-template-columns:1fr}}
-#courses.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
-.cc{position:relative;display:flex;flex-direction:column;background:#ffffffb8;border:1px solid #fff;border-radius:28px;overflow:hidden;box-shadow:0 20px 40px #785af633}
-.cc .im{height:150px;background:linear-gradient(150deg,#1fc7c0,#4b49ff);display:flex;align-items:center;justify-content:center;font:800 2.4rem Display,sans-serif;color:#fff}
-.cc:nth-child(3n+2) .im{background:linear-gradient(150deg,#4b49ff,#a53fd0)}.cc:nth-child(3n) .im{background:linear-gradient(150deg,#e46bb4,#f57347)}
-.cc .im img{width:100%;height:100%;object-fit:cover}
-.cc .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
-.cc h3{font-size:1.3rem;font-weight:800}.cc p{color:var(--graph)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:.82rem;font-weight:700;border-radius:99px;padding:2px 11px;background:var(--lav);color:var(--brand)}
-.meta{font-size:.92rem;color:var(--graph)}
-.pr1{font-weight:800;color:var(--brand);font-size:1.15rem}
-.cc .go{margin-top:auto;text-align:center;text-decoration:none;font-weight:700;background:var(--brand);color:#fff;border-radius:99px;padding:11px 18px}
-.cc .go[aria-disabled=true]{background:#8d8d99;pointer-events:none}
-.st{position:absolute;top:12px;inset-inline-start:12px;background:#fff;color:var(--orange);font-weight:800;font-size:.8rem;border-radius:99px;padding:3px 12px;box-shadow:0 6px 16px #0003}
-.empty{text-align:center;color:var(--graph);padding:40px 0}
-#courses-s .cc{color:var(--ink)}#courses-s .pr1 s{opacity:.55;font-weight:600;margin-inline-end:6px}
-
-/* glassmorphism: frosted glass over soft colour blobs */
-:root{--s:#EEE6FF;--line:#ffffffb3;--r-c:14px;--r-k:24px;--gl:#ffffff59;--gl2:#ffffff8c;--blur:blur(20px) saturate(170%);--gsh:0 8px 32px #873b9424,inset 0 1px 0 #ffffffcc}
-html{background:#EEE6FF}
-body{background:radial-gradient(520px 520px at 8% 4%,#D897F9cc,transparent 70%),radial-gradient(560px 560px at 95% 14%,#8CBDDDcc,transparent 70%),radial-gradient(500px 500px at 12% 38%,#785AF666,transparent 70%),radial-gradient(520px 520px at 90% 50%,#E6AEFAcc,transparent 70%),radial-gradient(520px 520px at 10% 72%,#FAA04A55,transparent 70%),radial-gradient(560px 560px at 88% 90%,#BF61F888,transparent 70%),linear-gradient(180deg,#F4ECFF,#E4D6FF 50%,#DCE8FF);font-weight:400;font-size:1.0625rem}
-.page,.stage{background:transparent}
-.stage::before{display:block;content:"";position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(60px);inset-inline-end:8%;top:120px;background:radial-gradient(circle,#FAA04A99,#E6AEFA88 55%,transparent 72%);pointer-events:none;z-index:0;animation:none}
+/* Warcha v20. Warm paper ramp, plum brand as the one accent, Readex Pro for Arabic and Latin.
+   Signature: the teacher's correction, a struck-out form next to the right one (lesson card, offer prices). */
+@font-face{font-family:Readex;src:url(readex-arabic-wght.woff2) format('woff2');font-weight:300 600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Readex;src:url(readex-latin-wght.woff2) format('woff2');font-weight:300 600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Cinzel;src:url(cinzel-salve.woff2) format('woff2');font-weight:500;font-display:swap} /* Cinzel, SIL Open Font License; only the letters of "Salve" */
+:root{
+ --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--line:rgba(31,27,22,.09);--line2:rgba(31,27,22,.16);
+ --t1:#1f1b16;--t2:#5e554a;--t3:#6b6256;
+ --acc:#873B94;--acc-d:#6E2F79;
+ --ease:cubic-bezier(.22,1,.36,1);
+ --shadow:0 8px 24px rgba(31,27,22,.08);
+ --sh1:0 1px 2px rgba(31,27,22,.04),0 6px 16px -8px rgba(31,27,22,.10);
+ --sh2:0 2px 4px rgba(31,27,22,.04),0 24px 48px -20px rgba(31,27,22,.24);
+ --sh3:0 1px 2px rgba(31,27,22,.06),0 28px 64px -24px rgba(31,27,22,.30)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:Readex,Tahoma,system-ui,sans-serif;font-size:16px;line-height:1.7;font-weight:400;color:var(--t1);background:var(--bg);overflow-x:hidden}
+html[lang=ar] body{font-size:17px}
 [hidden]{display:none!important}
-.page{padding-top:16px}
-header{padding-block:12px;border-color:transparent;gap:16px}
-.brand{border-radius:var(--r-c);box-shadow:none;padding:4px 16px;font-weight:700}
-.menu{gap:32px;font-weight:500}
-.menu a{border-bottom-width:2px;padding-bottom:4px}
-.glass,.langs,.pill,#offer,.cc,.course,.opt,li,.member,.curs button,.m.teacher{background:var(--gl);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line);box-shadow:var(--gsh)}
-.langs{border-radius:var(--r-c);padding:4px}.langs button{border-radius:10px;padding:4px 12px}
-.pill,.join,.btn{border-radius:var(--r-c)}
-.pill{font-weight:500;padding:8px 20px;transition:background-color .15s}
-.pill:hover{background:var(--gl2)}
-#offer{margin-top:24px;border-radius:var(--r-c);font-weight:500;padding:8px 16px}
-#left{background:#873B9426;color:#6E2F79;font-weight:600;border-radius:8px;padding:0 12px}
-.hero{padding-top:48px;gap:32px;min-height:560px}
-h1{font-weight:700;color:var(--ink);font-size:clamp(2.5rem,5vw,4.25rem);line-height:1.1}
-[dir=rtl] h1{color:var(--ink);line-height:1.4;font-weight:700}
-[dir=rtl] h1::before{display:none}
-.kick{color:#6E2F79;font-weight:600;font-size:1.0625rem;margin-bottom:12px}
-.sub{margin-top:24px;font-weight:600;max-width:38ch}.sub small{font-weight:400;font-size:1.0625rem;color:var(--graph);margin-top:4px}
+a{color:inherit}
+a,button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
+h1,h2,h3{font-weight:500;text-wrap:balance}
+p{text-wrap:pretty} /* no single word left alone on a last line */
+s{text-decoration-color:var(--acc);text-decoration-thickness:2px}
+::selection{background:#e8d6eb;color:var(--t1)}
+html{scrollbar-color:#cbc1b4 var(--bg)}
+
+.page{max-width:1200px;margin:auto;padding:0 32px}
+
+/* header */
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500}
+.brand img{width:36px;height:36px;padding:7px;object-fit:contain;background:var(--acc);border-radius:8px}
+.menu{display:flex;gap:32px;font-size:15px}
+.menu a{text-decoration:none;color:var(--t2);padding-block:8px;transition:color .15s var(--ease)}
+.menu a:first-child,.menu a:hover{color:var(--t1)}
+.tools{display:flex;gap:12px;align-items:center}
+.langs{--lw:40px;position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(3,var(--lw));gap:2px;background:var(--raised);border-radius:10px;padding:2px}
+/* every option has the same fixed width, so the switcher never changes size; the white thumb slides to the chosen language */
+.langs{direction:ltr} /* same order in every language, so the button under the finger never moves */
+.langs::before{content:"";position:absolute;z-index:-1;top:2px;bottom:2px;left:2px;width:var(--lw);border-radius:8px;background:var(--card);box-shadow:0 1px 2px rgba(31,27,22,.08),inset 0 0 0 1px var(--line);translate:calc(var(--li,0)*(var(--lw) + 2px)) 0}
+.langs.ready::before{transition:translate .35s var(--ease)}
+.langs button{border:0;background:none;font:inherit;font-size:14px;font-weight:500;color:var(--t2);width:var(--lw);min-height:40px;padding:0;border-radius:8px;cursor:pointer;transition:color .2s var(--ease)}
+.langs button:hover,.langs button[aria-pressed=true]{color:var(--t1)}
+.langs [data-l=ar]{padding-bottom:8px} /* ع hangs below the baseline; lift it to line up with FR and EN */
+.pill{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--card);text-decoration:none;font-size:15px;font-weight:500;transition:background-color .15s var(--ease)}
+.pill:hover{background:var(--raised)}
+.pill.stk{display:inline-grid;align-items:center;justify-items:center}
+.stk>span{grid-area:1/1;transition:opacity .2s var(--ease),visibility .2s}
+html[lang=ar] .stk>:not([lang=ar]),html[lang=fr] .stk>:not([lang=fr]),html[lang=en] .stk>:not([lang=en]){opacity:0;visibility:hidden}
+
+/* offer: a note in the hero's margin. The teacher circles the 20% in plum, once, right after the headline is corrected */
+#offer{margin-top:36px;max-width:32rem;font-size:16px;line-height:1.7;color:var(--t2)}
+.ring{position:relative;display:inline-block;margin-inline:.5em;font-size:1.15em;font-weight:600;color:var(--t1);white-space:nowrap}
+.ring svg{position:absolute;left:-.45em;top:-.38em;width:calc(100% + .9em);height:calc(100% + .7em);overflow:visible;pointer-events:none}
+.ring path{fill:none;stroke:var(--acc);stroke-width:4.5;stroke-linecap:round;stroke-dasharray:1 1.2;animation:pen .8s var(--ease) 1.7s both}
+@keyframes pen{from{stroke-dashoffset:1.05}}
+#left{display:block;margin-top:2px;color:var(--acc-d);font-weight:500;font-variant-numeric:tabular-nums}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;padding-block:56px 96px}
+h1{font-size:clamp(52px,6.6vw,96px);line-height:1;letter-spacing:-.035em}
+html[lang=ar] h1{line-height:1.3;letter-spacing:0}
+/* The reader corrects the headline: the first stretch of scrolling strikes the old word and writes the right one above it, the way a
+   teacher corrects a line. --p (0 to 1) is set on #hl by script (see the end); once the line is corrected it stays corrected.
+   The struck word stays, like every correction on the page. Screen readers get the plain sentence */
+.hero{--p:0}
+.hl{display:block}
+.hl .fx{position:relative;display:inline-block;margin-top:.62em}
+html[lang=ar] .hl .fx{margin-top:.8em}
+.hl del,.hl ins{text-decoration:none}
+.hl del{position:relative;display:inline-block;color:color-mix(in srgb,var(--t3) calc(clamp(0,var(--p)*2.4,1)*100%),var(--t1))}
+.hl del::after{content:"";position:absolute;inset-inline:-.04em;top:54%;height:.075em;border-radius:.04em;background:var(--acc);rotate:-2deg;transform-origin:left center;scale:clamp(0,var(--p)*2.4,1) 1}
+html[lang=ar] .hl del::after{transform-origin:right center}
+.hl ins{--w:clamp(0,(var(--p) - .45)*1.8,1);position:absolute;inset-inline-start:.1em;bottom:70%;font-size:.92em;color:var(--acc);white-space:nowrap;rotate:-3deg;clip-path:inset(-.3em calc((1 - var(--w))*100%) -.4em -.2em)}
+html[lang=ar] .hl ins{rotate:3deg;clip-path:inset(-.3em -.2em -.4em calc((1 - var(--w))*100%))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sub{margin-top:28px;max-width:30rem;font-size:19px;line-height:1.6;color:var(--t2)}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;text-decoration:none;font-weight:600;background:#D9481F;color:#fff;box-shadow:0 8px 24px #f5734766,inset 0 1px 0 #ffffff59;transition:background-color .15s}
-.btn:hover{background:#c43f19}
-.join{margin:0;min-height:48px;display:inline-flex;align-items:center;padding:0 28px;font-weight:600;border:1px solid #fff;background:var(--gl);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);color:#6E2F79;box-shadow:var(--gsh)}
-.join:hover{background:var(--gl2)}
-.member .join{background:var(--gl2)}
-.art{height:520px}
-.glass{border-radius:var(--r-k);background:var(--gl2)}
-.talk{animation:none;gap:8px;padding:12px;font-size:.875rem}
-.m{border-radius:12px;padding:8px 12px}
-.m b{font-size:.75rem;opacity:.7}
-.m.teacher{box-shadow:none;background:#ffffff80}
-.m:last-child{background:#D9481F;color:#fff;font-weight:600;box-shadow:none}
-.ex{font-size:.8125rem;opacity:1;color:var(--graph)}
-.lid{box-shadow:0 24px 48px #873b9433}
-main{padding-top:96px}
-section{margin-bottom:96px}
-h2{font-weight:700;color:var(--ink);font-size:clamp(1.75rem,3vw,2.25rem);margin-bottom:32px}
-[dir=rtl] h2{color:var(--ink)}
-.cc{border-radius:var(--r-k);overflow:hidden}
-.cc .im{font-weight:700}
-.cc .bd{padding:24px;gap:12px}
-.cc h3{font-weight:700}
-.tags span{border-radius:8px;font-weight:600;background:#ffffff80}
-.cc .go{border-radius:var(--r-c);font-weight:600;padding:12px 20px}
-.cc .go:hover{background:#6e2f79}
-.st{border-radius:8px;font-weight:700}
-.grid{gap:24px}
-.course{border-radius:var(--r-k);padding:24px;transition:transform .2s,background-color .2s}
-.course:hover{transform:translateY(-2px);background:var(--gl2)}
-.course span{border-radius:var(--r-c)}
-.hello{font-weight:700}
-.curs{margin-bottom:24px}
-.curs button{border-radius:var(--r-c);font-weight:500;box-shadow:none}
-.curs button[aria-pressed=true]{background:#fffc;border-color:#fff;color:#6E2F79;font-weight:600;box-shadow:var(--gsh)}
-.opt{border-radius:var(--r-k)}
-.paynote{margin-top:24px}
-.why p{font-size:1.1875rem}
-ol{gap:24px}
-li{border-radius:var(--r-k);padding:24px}
-li::before{font-size:2rem;font-weight:700;margin-bottom:8px}
-.member{border-radius:var(--r-k);padding:32px;background:var(--gl2)}
-.end p{font-weight:700;color:var(--ink);margin-bottom:24px}
-.end .pill{background:#D9481F;border-color:#D9481F;color:#fff;font-weight:600;padding:12px 32px;box-shadow:0 8px 24px #f5734766}
-.end .pill:hover{background:#c43f19}
-footer{padding-block:32px 32px}
-.tagline{letter-spacing:.04em;font-weight:500;font-size:.875rem;margin-top:0}
-h1,h2,.end p{text-wrap:balance}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--gl:#ffffffd9;--gl2:#fffffff2}}
-@media(max-width:980px){.hero{min-height:0;padding-top:32px}.art{height:660px}}
-@media(max-width:620px){.hero{padding-top:24px}main{padding-top:64px}section{margin-bottom:64px}.acts .btn,.acts .join{flex:1 1 100%;justify-content:center}.stage{padding-bottom:48px}.art{height:660px}}
+.btn,.join{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;font-size:16px;font-weight:500;text-decoration:none;transition:background-color .15s var(--ease),transform .15s var(--ease)}
+.btn,.end .pill{background:var(--acc);color:#fff;border:0}
+.btn:hover,.end .pill:hover{background:var(--acc-d)}
+.join{background:var(--card);border:1px solid var(--line2);color:var(--t1)}
+.join:hover{background:var(--raised)}
+.btn:active,.join:active,.pill:active,.go:active,.go.press,.wafab:active{transform:scale(.98)}
 
-/* v16: real photos, bigger tap targets, sticky WhatsApp */
-.rig{transform:none!important;display:block}
-.hp{position:absolute;inset:0 0 0 auto;width:min(78%,420px);height:100%;max-height:520px;margin:auto;object-fit:cover;object-position:50% 40%;border-radius:var(--r-k);border:1px solid #fff;box-shadow:0 24px 48px #873b9433}
-.art{display:flex;align-items:center;justify-content:flex-end}
-.talk{left:0;top:auto;bottom:32px}
-.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.gal figure{grid-column:span 2;border-radius:var(--r-k);overflow:hidden;border:1px solid #fff;box-shadow:var(--gsh);aspect-ratio:4/3;background:var(--s)}
-.gal figure.g1{grid-column:span 4;grid-row:span 2;aspect-ratio:auto}
-.gal img{display:block;width:100%;height:100%;object-fit:cover}
-.pill{display:inline-flex;align-items:center;min-height:44px}
-.langs button{min-height:40px;min-width:40px}
-.menu a{display:inline-block;padding-block:10px 6px}
-.curs button{min-height:44px;padding-inline:16px}
-.cc .go{display:flex;align-items:center;justify-content:center;min-height:48px}
-.wafab{position:fixed;z-index:20;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:var(--r-c);background:#0F7B43;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 12px 28px #0f7b4359}
-.wafab:hover{background:#0c6638}
-@media(max-width:980px){.art{display:block;height:auto!important;min-height:0}.rig{position:relative;inset:auto;max-width:440px;margin-inline:auto}.hp{position:relative;inset:auto;display:block;width:100%;height:440px;max-height:none;margin:0}.talk{position:relative;top:auto!important;bottom:auto;left:auto!important;width:calc(100% - 32px);margin:-72px auto 0}}
-@media(max-width:620px){.gal{grid-template-columns:repeat(2,1fr);gap:12px}.gal figure,.gal figure.g1{grid-column:span 1;aspect-ratio:1}.gal figure.g1{grid-column:span 2;aspect-ratio:4/3}.wafab{inset-inline:16px;justify-content:center}body{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-.hp{inset:0 0 auto auto;top:0;transform:none;width:min(100%,560px);height:auto;max-height:none;aspect-ratio:16/9;object-position:50% 50%}
-@media(min-width:981px){.talk{left:auto;right:0;top:auto;bottom:0}}
-@media(max-width:980px){.hp{position:relative;top:auto;transform:none;width:100%;height:auto;aspect-ratio:16/9}.talk{margin-top:-28px}}
+.art{position:relative}
+.rig{position:relative;overflow:hidden;border-radius:20px;background:var(--raised)}
+.rig picture{display:block}
+.hp{display:block;width:100%;height:auto;aspect-ratio:4/5;max-height:calc(100svh - 176px);min-height:420px;object-fit:cover;object-position:74% 40%}
 
-#voices .vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
-.vc{display:flex;flex-direction:column;gap:12px;background:var(--gl);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line);box-shadow:var(--gsh);border-radius:var(--r-k);padding:22px;color:var(--ink)}
-.vc .who{display:flex;align-items:center;gap:14px}
-.vc .who img,.vc .who .ph0{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;background:var(--lav)}
-.vc .who b{display:block;font-size:1.1rem;font-weight:700}.vc .who small{color:var(--graph);font-size:.95rem}
-.vc blockquote{margin:0;font-size:1.05rem;line-height:1.6}
-.vc audio{width:100%;height:44px}
+/* sections */
+.stage{padding-bottom:32px}
+/* Two heroes. On computers and on anything held sideways the photo stands beside the headline and the pen corrects the line on its
+   own as the page opens; nothing is held. On phones and tablets held upright the photo moves down to the photo strip (Inside the
+   workshop) and the part from the headline to the offer holds the screen while the pen corrects it, following the scroll both ways
+   like the plum screen further down (script at the end, which adds .scrub only where that part fits one screen). Where it does not
+   fit, nothing is held and the correction is done before the headline leaves */
+@media(min-width:981px) and (min-height:561px){.hero{min-height:calc(100svh - 72px);padding-block:32px}}
+section{margin-bottom:96px;scroll-margin-top:24px}
+h2{font-size:32px;line-height:1.25;margin-bottom:32px}
+html[lang=ar] h2{line-height:1.4}
+h3{font-size:19px;line-height:1.4}
 
-/* v19: keep the frosted-glass look, add Duolingo play (chunky pressable buttons, bright tiles, round step badges) and Lingua calm (plain type, honest content, quiet motion) */
-:root{--cta:#C73E15;--cta-d:#8F2B0B;--glass-edge:#ffffffcc;--lift:#873b9433}
-h1{text-transform:none;font-weight:800;letter-spacing:-.015em}
-h2{font-weight:800}
-/* glass keeps its blur; add a soft solid under-edge so cards feel like pressable tiles */
-.cc,.course,.opt,li,.vc,.member,.glass.talk,.langs,.curs button,#offer{border:1.5px solid var(--glass-edge);box-shadow:0 5px 0 var(--lift),0 18px 40px #873b941f,inset 0 1px 0 #fffffff0}
-.cc,.course,.gal figure{transition:transform .12s,box-shadow .12s}
-.cc:hover,.course:hover,.gal figure:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--lift),0 24px 48px #873b9426,inset 0 1px 0 #fffffff0}
-.gal figure{border:1.5px solid var(--glass-edge);box-shadow:0 5px 0 var(--lift)}
-.hp{border:1.5px solid var(--glass-edge);box-shadow:0 7px 0 var(--lift),0 28px 56px #873b9433}
-/* chunky pressable buttons */
-.btn,.end .pill,.cc .go,.course span{background:var(--cta);color:#fff;border:0;font-weight:800;border-radius:var(--r-c);box-shadow:0 5px 0 var(--cta-d),0 14px 28px #c73e1533;transition:transform .08s,box-shadow .08s,background-color .15s}
-.btn:hover,.end .pill:hover,.cc .go:hover{background:#B13711}
-.btn:active,.end .pill:active,.cc .go:active,.join:active,.pill:active,.wafab:active{transform:translateY(4px);box-shadow:0 1px 0 var(--cta-d)}
-.cc .go[aria-disabled=true]{background:#8d8d99;box-shadow:0 5px 0 #6d6d78}
-.join,.pill{font-weight:800;box-shadow:0 5px 0 var(--lift),var(--gsh);border:1.5px solid var(--glass-edge);transition:transform .08s,box-shadow .08s,background-color .15s}
-.pill.cta{color:var(--brand)}.end .pill.cta{color:#fff}
-.end .pill{display:inline-flex;align-items:center;min-height:56px;padding:0 36px}
-.wafab{font-weight:800;background:#0F7B43;box-shadow:0 5px 0 #0A5A30,0 12px 24px #0f7b4340;transition:transform .08s,box-shadow .08s}
-.wafab:active{box-shadow:0 1px 0 #0A5A30}
-.brand{background:var(--brand);box-shadow:0 4px 0 #5E2468;border:0}
-.langs button[aria-pressed=true]{background:var(--brand);color:#fff;font-weight:800}
-.langs button{font-weight:700}
-.curs button{font-weight:700;border-radius:var(--r-c)}
-.curs button[aria-pressed=true]{border-color:var(--brand);color:var(--brand);background:#fff}
-/* offer banner: warm yellow so it reads as a game reward, still readable */
-#offer{background:#FFE08A;border-color:#fff;color:var(--ink);font-weight:700}
-#left{background:var(--ink);color:#FFD45C;border-radius:99px;font-weight:700}
-/* course tiles: bright and flat on top of the glass body */
-.cc .im{background:var(--indigo);text-shadow:0 3px 0 #0003;height:140px;font-size:2.6rem}
-.cc:nth-child(3n+2) .im{background:var(--brand)}.cc:nth-child(3n) .im{background:var(--orange)}
-.hello{text-shadow:none}
-/* steps become round badges with a solid edge */
-li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;font:800 1.5rem Display,sans-serif;box-shadow:0 4px 0 #5E2468;margin-bottom:14px}
-.tags span{font-weight:700;border-radius:10px}
-.sub{border-inline-start:4px solid var(--orange)}
-.vc .who img,.vc .who .ph0{border:3px solid #fff}
-@media(prefers-reduced-motion:reduce){.btn:active,.pill:active,.join:active,.cc:hover,.course:hover,.gal figure:hover{transform:none}}
-</style></head><body><div class="page"><div class="stage">
+/* courses: one full-width row per language. The greeting is set large in its own script and the prices line up in one column,
+   so comparing is one glance. A row opens on hover, on keyboard focus or on tap, to show the course and its enrol button.
+   The enrol button lights up only under the pointer */
+#courses{border-bottom:1px solid var(--line2)}
+.lr{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) auto 20px;column-gap:32px;align-items:center;padding-block:24px;border-top:1px solid var(--line2);cursor:pointer}
+.lr::before{content:"";position:absolute;z-index:-1;inset:-1px -24px;border-radius:20px;background:var(--card);box-shadow:var(--sh1);opacity:0;transition:opacity .3s var(--ease)}
+.lr.open::before,.lr:has(:focus-visible)::before{opacity:1}
+.lr .im{grid-column:1;grid-row:1;display:grid;justify-items:start;align-items:center;min-width:0}
+.lr .im>img{width:160px;height:96px;object-fit:cover;border-radius:12px}
+.gw{position:relative;justify-self:start;max-width:100%;font-size:clamp(48px,5.4vw,68px);font-weight:500;line-height:1.15;letter-spacing:-.02em;white-space:nowrap}
+.gw[dir=rtl]{letter-spacing:0}
+/* while the greeting is said out loud, it fills in plum, in reading order */
+.gw::after{content:attr(data-w);position:absolute;inset:0;color:var(--acc);opacity:0;clip-path:inset(-40% 100% -40% 0)}
+.gw[dir=rtl]::after{clip-path:inset(-40% 0 -40% 100%)}
+.ipa{font:400 15px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--t3)}
+.im[lang=la] .gw{font-family:Cinzel,Readex,serif;font-weight:600;letter-spacing:.06em} /* Latin greets in Roman inscription capitals */
+/* The greeting and the button that says it, a waveform on its own: a tap plays the recording at once, the bars move with the voice as it
+   plays (drawn and moved by the script, see wvTick), and the word fills in plum, in reading order */
+.sy{display:flex;margin-top:10px;margin-inline-start:-5px} /* the first bar lines up with the word */
+.say{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:none;color:var(--acc);transition:background-color .15s var(--ease),scale .16s var(--ease)}
+.say svg{width:34px;height:28px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;overflow:visible}
+@media(hover:hover) and (pointer:fine){.say:hover{background:color-mix(in srgb,var(--acc) 8%,transparent)}}
+.say.on{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.say:active{scale:.94}
+.say:focus-visible{border-radius:12px}
+.im.on .gw{color:var(--t3)}
+.im.rd .gw::after{opacity:1;animation:readw var(--d,.8s) linear forwards}
+@keyframes readw{to{clip-path:inset(-40% 0)}}
+.lr .nm{grid-column:2;grid-row:1;min-width:0}
+.lr h3{font-size:24px;font-weight:500;line-height:1.3}
+.tg{all:unset;position:relative;display:inline-block;cursor:pointer;text-align:inherit;padding-block:9px;margin-block:-9px} /* 44px to tap, same layout */
+.tg:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:4px}
+.lr .meta{margin-top:4px;font-size:15px;color:var(--t2)}
+.full{display:inline-block;margin-inline-start:8px;padding:0 8px;border-radius:6px;background:var(--raised);font-size:13px;font-weight:500;color:var(--t1)}
+.pr1{grid-column:3;grid-row:1;display:flex;flex-direction:column;align-items:flex-end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pr1 s{font-size:15px;color:var(--t3)}
+.pr1 b{font-size:24px;font-weight:500;color:var(--acc)}
+.chev{grid-column:4;grid-row:1;color:var(--t3);transition:rotate .3s var(--ease),color .2s var(--ease)}
+.lr.open .chev,.lr:has(:focus-visible) .chev{rotate:180deg;color:var(--t1)}
+.lr .more{grid-column:2/-1;grid-row:3;display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.lr.open .more,.lr:has(:focus-visible) .more{grid-template-rows:1fr}
+.lr .more>div{min-height:0;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px}
+.lr .more>div>:first-child{flex:1 1 18rem;margin-top:16px;font-size:16px;line-height:1.6;color:var(--t2)}
+.lr .more .meta{flex-basis:100%;margin:0}
+.go{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:16px;padding:0 20px;border-radius:10px;border:1px solid var(--line2);background:var(--card);color:var(--t1);font-size:15px;font-weight:500;text-decoration:none;transition:background-color .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease)}
+.go:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+/* touch screens have no hover, so there the enrol button rests lit, the way a mouse finds it on a computer */
+@media(hover:none),(pointer:coarse){.go:not(.off){background:var(--acc);border-color:var(--acc);color:#fff}}
+/* pressed, on every device: a shade darker at once, easing back on release (.press is set by script the moment a finger lands, since phones apply :active late or not at all on a quick tap) */
+.go:not(.off):is(:active,.press){background:var(--acc-d);border-color:var(--acc-d);color:#fff;transition-duration:0s}
+.lr .go:focus-visible{outline-offset:-3px} /* the opening row clips anything outside it */
+.go.off{background:var(--raised);color:var(--t3);border-color:transparent;pointer-events:none}
+@media(hover:hover) and (pointer:fine){
+ .lr:hover::before{opacity:1}
+ .lr:hover .more{grid-template-rows:1fr}
+ .lr:hover .chev{rotate:180deg;color:var(--t1)}
+ .lr:hover .pc path{stroke-dashoffset:0}
+ .lr:hover .bi{opacity:1;-webkit-mask-position:var(--m1) 0;mask-position:var(--m1) 0;transition:opacity .2s var(--ease),-webkit-mask-position .55s var(--ease),mask-position .55s var(--ease)}
+ .lr:hover .bt{animation-play-state:running}
+ #courses:hover .lr:not(:hover,.open,:has(:focus-visible)) .bi{opacity:0;-webkit-mask-position:var(--m0) 0;mask-position:var(--m0) 0;transition:opacity .18s cubic-bezier(.4,0,1,1),-webkit-mask-position 0s .18s,mask-position 0s .18s}
+ #courses:hover .lr:not(:hover,.open,:has(:focus-visible)) .bt{animation-play-state:paused}
+}
+.empty{text-align:center;color:var(--t2);padding:40px 0}
+/* Under each course, on a line of its own: the things you will say in that language in class, cropped by the card's edges. At rest the
+   line is faint pencil. When the card is pointed at, opened or reached with the keyboard, and on any screen when it passes the middle
+   of it (.lit, by script), plum ink sweeps across the line in the order that language reads, and the line drifts slowly. Leaving is
+   quieter than arriving: the ink fades in a moment and resets out of sight. Decoration only */
+.bw{--m0:100%;--m1:0%;--e:48px;position:relative;grid-column:1/-1;grid-row:2;display:flex;align-items:center;margin:16px -24px 0;overflow:hidden;pointer-events:none;user-select:none;direction:ltr;
+ font-size:clamp(34px,3.9vw,56px);font-weight:500;line-height:1.25;letter-spacing:-.03em;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--e),#000 calc(100% - var(--e)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--e),#000 calc(100% - var(--e)),transparent)}
+.bw[data-l=ar]{--m0:0%;--m1:100%;letter-spacing:0}
+.bt{display:flex;flex:none;width:max-content;color:var(--t1);opacity:.055;animation:bwm 90s linear infinite paused}
+.bw[data-l=ar] .bt{animation-direction:reverse}
+@keyframes bwm{to{translate:-50% 0}}
+.bc{display:flex;flex:none}
+.bc span{flex:none;padding-right:.55em;white-space:nowrap}
+.bi{position:absolute;inset:0;display:flex;align-items:center;
+ -webkit-mask:linear-gradient(90deg,#000 44%,transparent 56%) var(--m0) 0/260% 100% no-repeat;mask:linear-gradient(90deg,#000 44%,transparent 56%) var(--m0) 0/260% 100% no-repeat;
+ opacity:0;transition:opacity .18s cubic-bezier(.4,0,1,1),-webkit-mask-position 0s .18s,mask-position 0s .18s}
+.bw[data-l=ar] .bi{-webkit-mask-image:linear-gradient(270deg,#000 44%,transparent 56%);mask-image:linear-gradient(270deg,#000 44%,transparent 56%)}
+.bi .bt{color:var(--acc);opacity:.34}
+.lr:is(.lit,.open,:has(:focus-visible)) .bi{opacity:1;-webkit-mask-position:var(--m1) 0;mask-position:var(--m1) 0;transition:opacity .2s var(--ease),-webkit-mask-position .55s var(--ease),mask-position .55s var(--ease)}
+.lr:is(.lit,.open,:has(:focus-visible)) .bt{animation-play-state:running}
+.lr:has(:focus-visible) .bi{transition:none} /* reached with the keyboard: there at once, no sweep */
+
+/* prices */
+.opts{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.opt{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:24px;padding:16px 24px}
+.opt+.opt{border-top:1px solid var(--line)}
+.opt .pr{grid-column:2;grid-row:1/3}
+.opt b{font-size:17px;font-weight:500}
+.opt small{font-size:14px;color:var(--t2)}
+.opt .pr{font-size:24px;font-weight:500;color:var(--acc);font-variant-numeric:tabular-nums}
+.opt s{font-size:16px;font-weight:400;color:var(--t3);margin-inline-end:8px}
+.paynote{max-width:60ch;margin-top:16px;font-size:15px;color:var(--t2)}
+
+/* gallery: every photo in one row at the same height, tall and wide ones keep their shape. The row slides from right to left on its own,
+   for ever, in every language (it is moved by script, see below). A finger or a mouse can drag it either way and fling it; it glides,
+   then eases back into its drift. The thin bar under it shows where the view is and wraps with the loop, the button beside it stops it.
+   The strip runs to the screen edges; at the start the first photo lines up with the page */
+.strip{direction:ltr;height:440px;margin-inline:calc(50% - 50vw);overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.strip .track{display:flex;gap:16px;width:max-content;height:100%;will-change:transform}
+.strip.drag{cursor:grabbing}
+.strip:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.strip .fh{display:none}
+.strip figure{position:relative;isolation:isolate;flex:none;height:100%;border-radius:14px;overflow:hidden;background:var(--raised)}
+.strip img{display:block;width:auto;height:100%;-webkit-user-drag:none;pointer-events:none}
+/* the photos are printed in plum, like the page: one plum ink on white. The photo nearest the middle of the strip (and, with a mouse,
+   the one under it) is in full colour; the script marks it (.c) as the strip moves */
+.strip figure::after{content:"";position:absolute;inset:0;background:var(--acc);mix-blend-mode:screen;transition:opacity .7s var(--ease)}
+.strip img{filter:grayscale(1) contrast(1.12) brightness(.96);transition:filter .7s var(--ease)}
+.strip figure.c::after{opacity:0}
+.strip figure.c img{filter:none}
+@media(hover:hover) and (pointer:fine){.strip figure:hover::after{opacity:0}.strip figure:hover img{filter:none}}
+.prog{position:relative;height:3px;margin-top:24px;border-radius:2px;background:var(--line);overflow:hidden}
+.prog i{position:absolute;inset:0 auto 0 0;width:var(--w,25%);border-radius:2px;background:var(--t1);translate:var(--x,0%) 0}
+.prog i+i{translate:var(--x2,-100%) 0} /* the second half of the thumb, coming back in on the left as the loop wraps */
+.pbar{display:flex;align-items:center;gap:12px;margin-top:10px}
+.pbar .prog{flex:1;margin-top:0}
+.pp{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-inline-end:-14px;border:0;border-radius:50%;background:none;color:var(--t2);transition:color .15s var(--ease)}
+.pp:hover{color:var(--t1)}
+.pp:focus-visible{outline:2px solid var(--acc);outline-offset:-6px}
+.pp svg{width:14px;height:14px;fill:currentColor}
+.pp[aria-pressed=true] .pa,.pp[aria-pressed=false] .pl{display:none}
+@media(prefers-reduced-motion:reduce){.pp{display:none}} /* nothing drifts, so nothing to stop */
+
+/* testimonials */
+#voices .vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.vc{display:flex;flex-direction:column;gap:12px;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.vc .who{display:flex;align-items:center;gap:12px}
+.vc .who img,.vc .who .ph0{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;background:var(--raised)}
+.vc .who b{display:block;font-size:17px;font-weight:500}
+.vc .who small{font-size:14px;color:var(--t2)}
+.vc blockquote{font-size:16px;line-height:1.6}
+.vc audio{width:100%;height:40px}
+
+/* why: the learner's line, said the hesitant way, on a plum screen that holds still for one screen of scrolling (.scrub, set by script).
+   The reader's scroll is the teacher's pen: each pause is crossed out in reading order, "go" is struck and "went" is written above it;
+   scrolling back undoes it. Without the script, or with reduced motion, the line is simply shown corrected and nothing holds */
+.why{position:relative;margin-inline:calc(50% - 50vw);background:var(--acc);color:#fff;text-align:center}
+.why.scrub{height:200vh;height:200svh}
+.why .pin{position:relative;isolation:isolate;display:grid;align-content:center;justify-items:center;max-width:70rem;margin-inline:auto;padding:120px 32px}
+.why.scrub .pin{position:sticky;top:0;min-height:100vh;min-height:100svh;padding-block:96px 64px}
+@media(max-height:560px){.why.scrub{height:auto}.why.scrub .pin{position:relative;min-height:0;padding-block:72px}}
+.why h2{max-width:40rem;margin-bottom:0;color:#fff;text-wrap:balance}
+.why .pin>p:last-child{max-width:40rem;margin-top:40px;font-size:19px;color:color-mix(in srgb,#fff 84%,var(--acc));text-wrap:balance}
+.why ::selection{background:#fff;color:var(--acc)}
+.hes{margin-top:88px;font-size:clamp(30px,3.7vw,54px);font-weight:400;line-height:1.9;letter-spacing:-.01em}
+.hes .f,.hes .fx,.hes del{position:relative;display:inline-block;white-space:nowrap}
+.hes .f{color:color-mix(in srgb,#fff 66%,var(--acc));opacity:calc(1 - var(--k,0)*.3)}
+.hes .f::after,.hes del::after{content:"";position:absolute;inset-inline:-.06em;top:54%;height:.075em;border-radius:.04em;background:#fff;rotate:-3deg;transform-origin:left center;scale:var(--k,0) 1}
+.hes del{text-decoration:none;color:color-mix(in srgb,color-mix(in srgb,#fff 66%,var(--acc)) calc(var(--k,0)*100%),#fff)}
+.hes ins{position:absolute;inset-inline-start:-.1em;bottom:64%;font-weight:600;color:#fff;text-decoration:none;white-space:nowrap;rotate:-4deg;clip-path:inset(-.3em calc((1 - var(--w,0))*100%) -.4em -.2em)}
+.why:not(.scrub) .hes{--k:1;--w:1}
+.hes ins.end,.hl ins.end{inset-inline-start:auto;inset-inline-end:-.1em} /* a correction that would run off the screen hangs from its word's end (insFit) */
+
+/* how we start: a small working scene for each step, stepping down like stairs */
+#steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start;list-style:none;counter-reset:s}
+#steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);row-gap:16px}
+#steps li:nth-child(2){margin-top:56px}#steps li:nth-child(3){margin-top:112px}
+#steps li::before{content:counter(s);grid-row:2;font-size:17px;line-height:1.45;font-weight:500;color:var(--t3);font-variant-numeric:tabular-nums}
+#steps p{grid-row:2;font-size:19px;line-height:1.45}
+.sc{grid-column:1/-1;position:relative;display:grid;align-content:center;height:208px;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.lt .q{font-size:19px}
+.lt .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.lt .ch span{padding:6px 14px;border:1px solid var(--line2);border-radius:10px;font-size:16px;color:var(--t2)}
+.lt .ch .ok{background:var(--acc);border-color:var(--acc);color:#fff}
+#steps li.in .ok{animation:pick .35s var(--ease) .7s both}
+@keyframes pick{from{background:transparent;border-color:var(--line2);color:var(--t2)}}
+.av{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:238px;margin-inline:auto}
+.av i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--raised);font-style:normal;font-size:17px;color:var(--t2)}
+.av .you{background:var(--acc);color:#fff;font-size:15px;font-weight:500}
+#steps li.in .you{animation:pop .45s var(--ease) .7s both}
+@keyframes pop{from{scale:.6;opacity:0}}
+.call{display:grid;grid-template-columns:1fr 1fr;gap:8px;height:160px}
+.call i{position:relative;border-radius:12px;background:var(--raised)}
+.call i::after{content:"";position:absolute;left:50%;top:50%;width:28px;height:28px;translate:-50% -50%;border-radius:50%;background:var(--line2)}
+.call .sp{box-shadow:inset 0 0 0 2px var(--acc)}
+.call .sp::after{background:var(--acc);opacity:.35}
+#steps li.in .sp{animation:talk 2.4s ease-in-out infinite}
+@keyframes talk{50%{box-shadow:inset 0 0 0 4px var(--acc)}}
+.lv{position:absolute;z-index:1;top:8px;inset-inline-start:8px;display:flex;align-items:center;gap:6px;padding:0 8px;border-radius:6px;background:var(--card);font-size:13px;font-weight:500}
+.lv::before{content:"";width:6px;height:6px;border-radius:50%;background:#c2412d}
+
+/* already enrolled: a dark band for students, between the selling part and the last call. The two things they type are shown as keys */
+.member{margin-inline:calc(50% - 50vw);background:var(--t1);color:var(--card)}
+.member>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px 48px;max-width:1200px;margin-inline:auto;padding:72px 32px}
+.member h3{font-size:32px;font-weight:500;line-height:1.25}
+.member p{max-width:36rem;margin-top:8px;font-size:17px;color:color-mix(in srgb,var(--card) 72%,var(--t1))}
+.keys{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:color-mix(in srgb,var(--card) 72%,var(--t1))}
+kbd{font:inherit;padding:4px 12px;border:1px solid rgba(253,251,247,.3);border-bottom-width:3px;border-radius:8px;color:var(--card)}
+.member .join{border-color:transparent}
+.member .join:hover{background:#fff}
+
+/* the last step: the words are the button. The ready message sits under it in small type */
+.end{text-align:center}
+.end .k1{font-size:20px;color:var(--t2)}
+.big{display:inline-flex;align-items:center;gap:.18em;margin-top:4px;padding-inline:.1em;border-radius:20px;font-size:clamp(56px,11vw,136px);font-weight:500;line-height:1.15;letter-spacing:-.035em;color:var(--acc);text-decoration:none;transition:color .2s var(--ease)}
+.big svg{flex:none;width:.72em;height:.72em;transition:translate .3s var(--ease)}
+.big:hover{color:var(--acc-d)}
+.big:hover svg{translate:.1em 0}
+.big:active{scale:.99}
+html[lang=ar] .big{direction:rtl;letter-spacing:0}
+html[lang=ar] .big svg{scale:-1 1}
+html[lang=ar] .big:hover svg{translate:-.1em 0}
+.under{max-width:34rem;margin:12px auto 0;font-size:17px;color:var(--t2);text-wrap:balance}
+.under q{color:var(--t1)}
+
+/* footer: the links, the languages, and the name set as wide as the column, cut off by the foot of the page: the page ends at the cut */
+footer{border-top:1px solid var(--line);overflow:hidden;container-type:inline-size}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-block:20px}
+.fl,.fls{display:flex;flex-wrap:wrap;column-gap:24px}
+.fl a,.fls button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0;border:0;background:none;font:inherit;font-size:15px;color:var(--t2);text-decoration:none;cursor:pointer}
+.fl a:hover,.fls button:hover{color:var(--t1)}
+.fls button[aria-pressed=true]{color:var(--t1);font-weight:500}
+.wm{direction:ltr;height:.6em;margin-top:24px;font-size:min(27vw,340px);font-size:calc(100cqi / 3.36);font-weight:600;line-height:.8;letter-spacing:-.05em;color:var(--t1);user-select:none}
+
+/* The scripts are the picture: in a few sections one Arabic word and one Latin word are set huge in pale plum behind the content,
+   the same size and weight, each on the side its script starts from. Decoration only (aria-hidden); on a computer they drift a little */
+.end,#how{position:relative;isolation:isolate}
+.gl{position:absolute;z-index:-1;inset:-40px calc(50% - 50vw);overflow:hidden;pointer-events:none;user-select:none;direction:ltr}
+.gl span{position:absolute;font-size:clamp(150px,22vw,330px);font-weight:600;line-height:1;letter-spacing:-.04em;color:var(--acc);opacity:.085;white-space:nowrap} /* faded as a whole: see-through letters show seams where they overlap */
+.gl [lang=ar]{letter-spacing:0}
+.gl span:first-child{right:-.04em;top:0}
+.gl span:last-child{left:-.04em;bottom:0}
+.why .gl{inset:0 calc(50% - 50vw)}
+.why .gl span{top:50%;bottom:auto;translate:0 -50%;font-size:clamp(220px,32vw,500px);color:#fff;opacity:.08}
+.why .gl span:first-child{right:4vw}.why .gl span:last-child{left:4vw}
+@keyframes gld{from{translate:0 14%}to{translate:0 -14%}}
+@supports (animation-timeline:view()){@media(min-width:981px) and (prefers-reduced-motion:no-preference){
+ .gl.dr span{animation:gld linear both;animation-timeline:view();animation-range:cover}}}
+
+/* the pen circles the course you point at, open or reach with the keyboard (drawn by script at the name's real size, see rings);
+   in Arabic it draws from the right. Links in the menu and the footer get a pen underline the same way, in reading order */
+.pc{position:absolute;left:-.5em;top:4px;width:calc(100% + 1em);height:calc(100% - 8px);overflow:visible;pointer-events:none}
+.pc path{fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-dasharray:1 1.2;stroke-dashoffset:1.05;transition:stroke-dashoffset .55s var(--ease)}
+html[lang=ar] .pc{scale:-1 1}
+.lr.open .pc path,.lr:has(:focus-visible) .pc path{stroke-dashoffset:0}
+:is(.menu,.fl) a{position:relative}
+:is(.menu,.fl) a::after{content:"";position:absolute;inset-inline:0;bottom:6px;height:6px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M1 4.2C20 2.4 42 4.8 62 3.3S88 2.6 99 3.6' fill='none' stroke='%23873B94' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;clip-path:inset(0 100% 0 0);transition:clip-path .4s var(--ease)}
+html[dir=rtl] :is(.menu,.fl) a::after{clip-path:inset(0 0 0 100%)}
+:is(.menu,.fl) a:is(:hover,:focus-visible)::after{clip-path:inset(0)}
+
+/* the one-minute check, under the three steps: pick the language you want to speak, five questions that climb from A1 to B2,
+   each answer marked the way a teacher marks a sheet (a tick, or your answer struck and the right one written in), then a rough
+   level you can send on WhatsApp. Optional: nothing waits for it */
+.chk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start;margin-top:96px;padding:40px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh1)}
+.ck-in h3{font-size:28px;font-weight:500;line-height:1.25}
+.ck-in p{max-width:26rem;margin-top:12px;font-size:17px;color:var(--t2)}
+.ck-sh{min-height:250px;outline:none}
+.ck-ask{margin-top:20px;font-size:22px;line-height:1.4}
+.ck-ls{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.ck-l,.ck-o{position:relative;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:var(--bg);font:inherit;color:var(--t1);transition:border-color .15s var(--ease),background-color .2s var(--ease),color .2s var(--ease)}
+.ck-l{gap:14px;min-height:60px;padding:0 18px 0 22px;border-radius:14px;font-size:20px;font-weight:500}
+.ck-l:hover,.ck-o:hover:not(:disabled){border-color:var(--acc)}
+/* The choices look like keys: white, with an edge under them that the press takes away. The languages carry an arrow, and the pen
+   points at them with a note. Nothing moves until a key is pressed: the note says it */
+.ck-l,.ck-o:not(:disabled){background:#fff;box-shadow:0 3px 0 rgba(31,27,22,.12);transition:border-color .15s var(--ease),background-color .2s var(--ease),color .2s var(--ease),translate .12s var(--ease),box-shadow .12s var(--ease)}
+.ck-l:active,.ck-o:active:not(:disabled){translate:0 2px;box-shadow:0 1px 0 rgba(31,27,22,.12)}
+.ck-o.ok{box-shadow:none}
+.nx{flex:none;width:20px;height:20px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:translate .2s var(--ease)}
+html[dir=rtl] .nx{scale:-1 1}
+@media(hover:hover){.ck-l:hover .nx{translate:4px 0}html[dir=rtl] .ck-l:hover .nx{translate:-4px 0}}
+/* The note under the keys, written by hand: the words, then one arrow from them up into the first key. The arrow is drawn
+   tail first, so its path starts at the words; its head is two equal strokes set on the curve's last direction.
+   On a phone it sits under the keys with the arrow before the words; with two columns it hangs below and before the keys,
+   in the room under the text, and the arrow sweeps up into the first key. Below 1240px (where the page stops at its
+   full width) the French text takes that room, so there it stays under the keys */
+.ck-go{display:flex;align-items:flex-end;gap:4px;width:fit-content;max-width:calc(100% - 14px);margin-top:6px;margin-inline-start:14px;font-size:16px;font-weight:500;line-height:1.4;color:var(--acc);rotate:-2deg}
+html[dir=rtl] .ck-go{rotate:2deg}
+.ck-go span{text-wrap:balance}
+.ck-go svg{flex:none;order:-1;width:44px;height:44px;margin-bottom:8px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1.2;scale:-1 1}
+html[dir=rtl] .ck-go svg{scale:1}
+@media(min-width:1240px){
+ .ck-sh{position:relative}
+ .ck-go{position:absolute;inset-inline-end:calc(100% - 33px);width:max-content;max-width:none;margin:11px 0 0}
+ .ck-go svg{order:0;width:56px;height:56px;margin-bottom:6px;stroke-width:2;scale:1}
+ html[dir=rtl] .ck-go svg{scale:-1 1}
+}
+/* ...and the first time it comes into view it writes itself, once: the words in reading order, then the line, then the head */
+.ck-go.pend span{clip-path:inset(-6px 100% -6px -6px)}
+html[dir=rtl] .ck-go.pend span{clip-path:inset(-6px -6px -6px 100%)}
+.ck-go.pend path{stroke-dashoffset:1.05}
+.ck-go.on span{animation:ckgw .5s .15s cubic-bezier(.45,.05,.55,.95) forwards}
+.ck-go.on path{animation:ckp .45s .7s cubic-bezier(.6,0,.35,1) forwards}
+.ck-go.on path+path{animation-duration:.16s;animation-delay:1.14s;animation-timing-function:ease-out}
+@keyframes ckgw{to{clip-path:inset(-6px)}}
+@keyframes ckp{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.ck-go.pend span{animation:none;clip-path:none}.ck-go.pend path{animation:none;stroke-dashoffset:0}}
+.ck-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;font-size:14px;color:var(--t2)}
+.ck-pg{display:flex;gap:6px}
+.ck-pg i{width:22px;height:4px;border-radius:2px;background:var(--line2)}
+.ck-pg .now{background:var(--t1)}.ck-pg .r{background:var(--acc)}.ck-pg .x{background:#b3aa9e}
+.ck-q{margin-top:24px;font-size:26px;line-height:1.5}
+.bl{display:inline-block;min-width:3.2em;margin-inline:.1em;border-bottom:2px solid var(--t3);line-height:1.2;text-align:center}
+.bl.in{border-bottom-color:transparent;color:var(--acc);font-weight:500;animation:ckw .5s var(--ease) both}
+[dir=rtl] .bl.in{animation-name:ckw-r}
+@keyframes ckw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -10% 0 0)}}
+@keyframes ckw-r{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 -10%)}}
+.ck-os{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.ck-o{min-height:48px;padding:0 20px;border-radius:10px;font-size:18px}
+.ck-o:disabled{cursor:default}
+.ck-o:disabled:not(.ok,.no,.fix){opacity:.45}
+.ck-o.ok{background:var(--acc);border-color:var(--acc);color:#fff}
+.ck-o.no{color:var(--t3)}
+.ck-o.no::after{content:"";position:absolute;inset-inline:14px;top:52%;height:2px;border-radius:1px;background:var(--acc);rotate:-4deg;transform-origin:left center;animation:cks .35s var(--ease) both}
+[dir=rtl] .ck-o.no::after{transform-origin:right center}
+@keyframes cks{from{scale:0 1}}
+.ck-o.fix{border-color:var(--acc);color:var(--acc);font-weight:500}
+.tk{flex:none;width:18px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ck-ft{display:flex;align-items:center;min-height:44px;margin-top:20px}
+.ck-idk{min-height:44px;padding:0;border:0;background:none;font:inherit;font-size:15px;color:var(--t2);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:4px;transition:color .15s var(--ease)}
+.ck-idk:hover{color:var(--t1)}
+.ck-fb{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:16px}
+.ck-fb .tk,.ck-fb b{color:var(--acc)}
+.ck-fb b{font-weight:500}
+.ck-lv span{display:block;font-size:17px;color:var(--t2)}
+.ck-lv b{display:block;font-size:64px;font-weight:500;line-height:1.1;letter-spacing:-.02em;color:var(--acc)}
+.ck-sc{margin-top:2px;font-size:15px;color:var(--t2)}
+.ck-ls2{display:grid;gap:6px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);list-style:none;font-size:17px;line-height:1.55}
+.ck-ls2 .bl{min-width:0;margin:0;border:0;color:var(--acc);font-weight:500;animation:none}
+.ck-ls2 del{margin-inline-end:.3em;color:var(--t3);text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:2px}
+.ck-ls2 .tk{margin-inline-start:8px;color:var(--acc);vertical-align:-1px}
+.ck-note{margin-top:16px;font-size:15px;color:var(--t2)}
+.ck-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.ck-act .join{font:inherit;font-size:16px;font-weight:500}
+.ck-dr{margin-top:12px;font-size:14px;color:var(--t2)}
+.ck-dr q{color:var(--t1)}
+
+/* the one torn edge: the paper tears where the students' band begins */
+.member{position:relative}
+.member::before{content:"";position:absolute;inset-inline:0;top:-11px;height:12px;background:var(--t1);clip-path:polygon(0 100%,0.00% 68%,0.52% 68%,0.92% 62%,1.33% 72%,1.62% 59%,2.06% 57%,2.60% 67%,2.84% 55%,3.04% 57%,3.23% 62%,3.72% 61%,4.09% 63%,4.37% 69%,4.86% 63%,5.12% 74%,5.45% 64%,5.99% 78%,6.50% 58%,6.83% 51%,7.30% 55%,7.60% 68%,7.83% 56%,8.03% 66%,8.42% 61%,8.87% 57%,9.09% 63%,9.37% 73%,9.66% 73%,9.99% 74%,10.20% 77%,10.48% 74%,10.77% 62%,11.17% 67%,11.48% 71%,11.84% 75%,12.09% 68%,12.57% 70%,13.03% 83%,13.56% 82%,13.89% 90%,14.16% 79%,14.65% 76%,14.89% 93%,15.28% 80%,15.56% 80%,15.75% 68%,15.95% 65%,16.34% 63%,16.85% 76%,17.29% 67%,17.48% 56%,17.92% 89%,18.28% 65%,18.83% 50%,19.28% 63%,19.72% 59%,20.03% 56%,20.53% 50%,21.03% 51%,21.35% 51%,21.56% 51%,22.07% 52%,22.52% 49%,23.01% 40%,23.20% 49%,23.47% 51%,23.88% 56%,24.06% 45%,24.31% 43%,24.74% 48%,25.04% 53%,25.38% 56%,25.88% 49%,26.18% 46%,26.67% 59%,27.20% 50%,27.55% 50%,27.88% 56%,28.18% 60%,28.53% 67%,28.72% 58%,29.02% 72%,29.37% 44%,29.63% 64%,29.98% 54%,30.46% 58%,30.71% 49%,30.89% 48%,31.14% 44%,31.58% 46%,32.04% 42%,32.55% 34%,33.00% 32%,33.41% 44%,33.80% 41%,34.33% 31%,34.59% 35%,35.01% 33%,35.52% 36%,35.90% 31%,36.41% 31%,36.62% 23%,37.09% 43%,37.29% 29%,37.60% 28%,37.83% 23%,38.32% 27%,38.68% 32%,38.95% 25%,39.40% 28%,39.89% 27%,40.21% 33%,40.47% 34%,40.84% 30%,41.22% 30%,41.41% 39%,41.74% 37%,42.10% 54%,42.43% 42%,42.71% 34%,43.05% 41%,43.41% 33%,43.82% 44%,44.29% 28%,44.55% 40%,44.86% 39%,45.31% 30%,45.58% 31%,45.93% 34%,46.30% 29%,46.72% 37%,47.21% 35%,47.48% 37%,47.99% 28%,48.51% 24%,49.02% 21%,49.47% 22%,49.96% 24%,50.18% 23%,50.37% 19%,50.89% 32%,51.25% 28%,51.69% 31%,51.88% 24%,52.27% 17%,52.53% 30%,53.05% 39%,53.40% 31%,53.75% 27%,54.16% 20%,54.65% 25%,55.10% 31%,55.34% 55%,55.82% 40%,56.23% 37%,56.60% 49%,56.88% 49%,57.34% 50%,57.85% 53%,58.32% 53%,58.77% 42%,59.12% 42%,59.54% 55%,60.07% 56%,60.49% 55%,60.81% 63%,61.25% 59%,61.44% 56%,61.72% 66%,62.04% 47%,62.55% 54%,63.09% 54%,63.50% 75%,63.97% 43%,64.20% 50%,64.57% 73%,64.90% 50%,65.22% 45%,65.61% 44%,65.90% 39%,66.09% 42%,66.42% 55%,66.61% 57%,66.82% 55%,67.18% 57%,67.55% 56%,67.91% 58%,68.31% 43%,68.66% 63%,68.88% 51%,69.23% 49%,69.57% 59%,70.12% 65%,70.38% 51%,70.85% 62%,71.14% 65%,71.53% 66%,71.78% 60%,72.30% 86%,72.58% 67%,72.80% 83%,73.23% 72%,73.55% 72%,73.86% 77%,74.06% 67%,74.48% 79%,74.81% 71%,75.13% 78%,75.43% 77%,75.95% 74%,76.17% 95%,76.55% 75%,76.84% 94%,77.27% 66%,77.72% 76%,77.95% 70%,78.27% 64%,78.66% 77%,79.18% 67%,79.47% 64%,79.99% 72%,80.31% 61%,80.63% 61%,81.02% 67%,81.51% 61%,81.97% 66%,82.16% 59%,82.55% 67%,83.03% 50%,83.50% 50%,83.95% 65%,84.37% 52%,84.79% 55%,85.25% 60%,85.58% 58%,86.01% 62%,86.45% 67%,86.78% 70%,87.28% 70%,87.79% 74%,88.16% 71%,88.50% 66%,88.95% 77%,89.19% 63%,89.48% 92%,89.71% 71%,89.95% 61%,90.35% 89%,90.60% 63%,91.04% 69%,91.29% 62%,91.75% 62%,92.23% 63%,92.74% 69%,93.12% 68%,93.39% 50%,93.86% 54%,94.23% 50%,94.66% 63%,94.97% 55%,95.38% 41%,95.68% 42%,96.05% 47%,96.33% 44%,96.79% 32%,97.28% 45%,97.56% 42%,97.92% 37%,98.32% 43%,98.79% 34%,99.00% 42%,99.39% 36%,99.87% 32%,100% 45%,100% 100%)}
+/* and torn again where it ends, along a different tear */
+.member::after{content:"";position:absolute;inset-inline:0;bottom:-11px;height:12px;background:var(--t1);clip-path:polygon(0 0,0.00% 46%,0.32% 44%,0.69% 40%,1.02% 38%,1.25% 44%,1.42% 43%,1.87% 53%,2.33% 35%,2.62% 23%,3.01% 30%,3.44% 54%,3.73% 57%,4.21% 52%,4.63% 35%,4.90% 33%,5.36% 37%,5.75% 57%,5.96% 45%,6.17% 55%,6.39% 34%,6.57% 43%,6.83% 40%,7.22% 33%,7.51% 42%,7.77% 41%,8.15% 25%,8.40% 26%,8.84% 22%,9.35% 24%,9.89% 17%,10.29% 27%,10.86% 35%,11.01% 34%,11.51% 30%,11.94% 21%,12.50% 47%,12.87% 33%,13.16% 46%,13.73% 46%,13.89% 38%,14.23% 39%,14.79% 31%,15.02% 40%,15.22% 39%,15.60% 37%,15.92% 43%,16.45% 46%,16.98% 41%,17.48% 31%,17.80% 46%,18.24% 34%,18.48% 53%,18.74% 59%,19.12% 46%,19.50% 53%,19.91% 57%,20.19% 68%,20.43% 61%,20.99% 54%,21.36% 61%,21.60% 73%,21.93% 64%,22.39% 48%,22.87% 56%,23.06% 54%,23.50% 62%,23.71% 65%,23.87% 52%,24.32% 60%,24.69% 45%,25.07% 56%,25.61% 56%,25.77% 44%,26.13% 65%,26.61% 56%,26.87% 62%,27.14% 59%,27.71% 57%,27.99% 70%,28.49% 54%,28.83% 62%,29.09% 58%,29.26% 55%,29.77% 53%,30.13% 50%,30.31% 49%,30.70% 62%,30.94% 38%,31.45% 41%,31.87% 20%,32.02% 41%,32.31% 48%,32.51% 39%,32.97% 38%,33.28% 36%,33.44% 40%,33.99% 44%,34.56% 49%,35.10% 40%,35.50% 39%,35.69% 43%,36.14% 55%,36.53% 46%,36.93% 59%,37.33% 40%,37.50% 32%,38.01% 33%,38.29% 29%,38.69% 52%,39.02% 36%,39.31% 36%,39.86% 35%,40.13% 9%,40.70% 48%,40.89% 44%,41.39% 23%,41.54% 42%,42.01% 25%,42.38% 36%,42.54% 33%,42.81% 58%,43.21% 41%,43.52% 45%,43.96% 36%,44.29% 36%,44.68% 34%,45.24% 60%,45.56% 48%,45.97% 20%,46.39% 48%,46.72% 25%,47.02% 36%,47.33% 42%,47.63% 42%,48.20% 40%,48.63% 54%,48.88% 40%,49.04% 39%,49.44% 64%,49.62% 57%,49.78% 60%,50.20% 54%,50.47% 64%,50.87% 66%,51.24% 60%,51.81% 59%,52.06% 66%,52.44% 49%,52.93% 61%,53.07% 36%,53.55% 74%,53.75% 66%,54.19% 44%,54.37% 56%,54.91% 42%,55.42% 50%,55.58% 39%,56.04% 48%,56.60% 59%,56.85% 58%,57.24% 41%,57.76% 60%,57.98% 63%,58.14% 76%,58.64% 58%,58.80% 54%,59.23% 41%,59.36% 38%,59.85% 56%,60.24% 68%,60.73% 55%,61.22% 46%,61.51% 48%,62.04% 46%,62.36% 40%,62.64% 44%,63.07% 48%,63.29% 44%,63.78% 32%,63.98% 40%,64.37% 30%,64.69% 46%,65.05% 40%,65.42% 50%,65.82% 27%,66.33% 50%,66.58% 59%,67.03% 55%,67.59% 35%,67.95% 37%,68.24% 32%,68.81% 28%,69.28% 29%,69.58% 26%,70.11% 29%,70.49% 25%,70.73% 19%,71.30% 32%,71.78% 33%,72.17% 37%,72.58% 36%,72.74% 48%,73.28% 49%,73.62% 35%,74.10% 46%,74.43% 40%,74.77% 43%,75.20% 57%,75.50% 50%,76.03% 49%,76.58% 23%,77.06% 38%,77.50% 34%,77.98% 36%,78.39% 22%,78.81% 45%,79.35% 45%,79.72% 50%,80.09% 46%,80.50% 59%,80.91% 48%,81.37% 63%,81.77% 71%,81.97% 62%,82.10% 70%,82.27% 59%,82.62% 72%,83.10% 41%,83.53% 52%,83.71% 63%,84.12% 55%,84.44% 33%,84.97% 48%,85.38% 43%,85.82% 51%,86.39% 36%,86.83% 30%,87.02% 54%,87.48% 52%,87.77% 67%,88.14% 73%,88.29% 70%,88.59% 68%,88.78% 49%,88.93% 58%,89.26% 54%,89.78% 56%,90.21% 53%,90.49% 69%,90.82% 60%,91.28% 58%,91.76% 50%,92.29% 40%,92.65% 48%,93.13% 36%,93.64% 46%,94.14% 44%,94.29% 38%,94.63% 42%,95.14% 61%,95.47% 40%,95.90% 23%,96.11% 23%,96.50% 38%,96.68% 34%,97.15% 48%,97.65% 43%,97.85% 29%,98.26% 47%,98.44% 28%,98.66% 35%,98.98% 35%,99.54% 31%,100.00% 31%,100% 0)}
+
+/* greetings that keep going, above the footer: two ruled lines of hellos drifting slowly in opposite directions (moved by CSS,
+   built by script). They stop under the mouse, with the button, off screen, and with reduced motion */
+.hi{margin-inline:calc(50% - 50vw);margin-bottom:56px}
+.hr{direction:ltr;overflow:hidden;border-top:1px solid var(--line2)}
+.hr2{border-bottom:1px solid var(--line2)}
+.ht{display:flex;width:max-content;animation:hi 140s linear infinite}
+.hr2 .ht{animation-duration:170s;animation-direction:reverse}
+.hc{display:flex;flex:none;align-items:baseline;font-size:clamp(48px,8.4vw,128px);font-weight:500;line-height:1.3;letter-spacing:-.03em;white-space:nowrap}
+.hr2 .hc{font-weight:300;color:var(--t3)}
+.hc>*{padding-right:.32em}
+.hc [lang=ar]{letter-spacing:0}
+.hc i{font-style:normal;color:var(--acc)}
+@keyframes hi{to{translate:-50% 0}}
+.hi:hover .ht,.hi.stop .ht,.hi.off .ht{animation-play-state:paused}
+.hctl{display:flex;justify-content:flex-end;max-width:1200px;margin:8px auto 0;padding-inline:32px}
+
+/* motion: the hero settles once, then the headline corrects itself (see the hero) */
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hin>*{animation:rise .6s var(--ease) both}
+.hin>:nth-child(2){animation-delay:.06s}.hin>:nth-child(3){animation-delay:.12s}.hin>:nth-child(4){animation-delay:.18s}
+.hp{animation:rise .7s var(--ease) .1s both}
+
+/* scroll reveal: desktop only, plays once, under 0.5s (NN/g scroll fading). Without JS or with reduced motion, everything is just there */
+@keyframes reveal{from{opacity:0;translate:0 16px;filter:blur(6px)}to{opacity:1;translate:none;filter:none}}
+@media screen and (min-width:981px) and (prefers-reduced-motion:no-preference){
+ html.rv [data-rv]{opacity:0}
+ html.rv [data-rv].in{animation:reveal .45s var(--ease) both;animation-delay:calc(var(--d,0)*60ms)}
+}
+/* depth: the hero photo drifts a little inside its frame as the page moves. Photo only, never text (NN/g parallax) */
+@keyframes drift{from{translate:0 -24px}to{translate:0 24px}}
+@supports ((animation-timeline:scroll()) and (animation-range:0% 100%)){
+ @media(min-width:981px) and (prefers-reduced-motion:no-preference){
+  .hp{scale:1.08;animation:rise .7s var(--ease) .1s both,drift linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 100vh}
+ }
+ header{animation:hdr linear both;animation-timeline:scroll(root);animation-range:0 64px}
+ header::before{animation:hdrb linear both;animation-timeline:scroll(root);animation-range:0 64px}
+}
+@keyframes hdr{to{border-bottom-color:transparent}}
+@keyframes hdrb{from{opacity:0}to{opacity:1;box-shadow:0 1px 0 var(--line),0 12px 24px -20px rgba(31,27,22,.25)}}
+/* the header stays in reach on tablets and desktops, frosted once the page moves under it */
+@media(min-width:621px) and (min-height:521px){
+ header{position:sticky;top:0;z-index:30}
+ header::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
+ section{scroll-margin-top:96px}
+ #home{scroll-margin-top:100vh} /* Home always returns to the very top */
+}
+
+/* In Arabic the whole page reads from the right (the page is dir=rtl): text, columns, numbers and rows start at the right edge.
+   A course title or text that falls back to English or French still reads left to right, lined up with the Arabic around it */
+html[lang=ar] :is(h3,p)[lang]:not([lang=ar]){direction:ltr;text-align:right}
+html[lang=ar] :is(.why,.end) :is(h3,p)[lang]:not([lang=ar]){text-align:center}
+
+/* WhatsApp bar, phones only */
+.wafab{display:none}
+
+@media(max-width:980px){
+ .menu{display:none}
+ .hero{grid-template-columns:1fr;gap:48px;padding-block:48px 72px}
+ h1{font-size:clamp(48px,9.4vw,76px)}
+ .art{width:100%}
+ .hp{aspect-ratio:16/10;max-height:none;min-height:0;object-position:70% 38%}
+ .lr{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto 20px;column-gap:24px}
+ .strip{height:360px}
+ .sc{padding:16px}
+ #steps{gap:16px}#steps li:nth-child(2){margin-top:32px}#steps li:nth-child(3){margin-top:64px}
+ #steps p{font-size:17px}
+ .lt .q{font-size:17px}.lt .ch span{padding:4px 10px;font-size:15px}
+ .av{max-width:206px;gap:8px}.av i{width:44px;height:44px;font-size:15px}.av .you{font-size:13px}
+ .call{height:128px}
+ .chk{grid-template-columns:1fr;gap:28px;padding:28px}
+}
+@media(max-width:620px){
+ .page{padding:0 16px}
+ header{height:64px;gap:12px}
+ .brand span{display:none}
+ .tools .pill{display:none}
+ #offer{font-size:15px;margin-top:28px}
+ .hero{padding-block:32px 56px;gap:40px}
+ h1{font-size:clamp(42px,12.4vw,54px)}
+ .sub{font-size:17px;margin-top:20px}
+ .rig{border-radius:16px}
+ .hp{aspect-ratio:4/3}
+ .acts .btn,.acts .join{flex:1 1 100%}
+ h2{font-size:26px;margin-bottom:24px}
+ section{margin-bottom:72px}
+ .lr{grid-template-columns:minmax(0,1fr) auto;column-gap:16px;padding-block:20px}
+ .lr .nm,.pr1{margin-top:12px}
+ .lr::before{inset-inline:-12px;border-radius:16px}
+ .bw{grid-row:3;margin:14px -12px 0;--e:24px;font-size:30px}
+ .lr .im{grid-column:1}
+ .lr .nm{grid-column:1;grid-row:2}
+ .pr1{grid-column:2;grid-row:2}
+ .chev{grid-column:2;grid-row:1;justify-self:end}
+ .lr .more{grid-column:1/-1;grid-row:4}
+ .lr .more .go{flex:1 1 100%}
+ .gw{font-size:44px}
+ .sy{margin-top:6px}
+ .lr h3{font-size:20px}
+ .strip{height:180px}.strip .track{gap:12px} /* small enough that the next photo shows at the edge */
+ .hes{margin-top:64px}
+ .why .pin{padding-inline:16px}.why .pin>p:last-child{font-size:17px;margin-top:28px}
+ .chk{margin-top:56px;padding:20px;border-radius:16px}.ck-ls{display:grid}.ck-l{justify-content:space-between}.ck-ask{font-size:20px}.ck-in h3{font-size:22px}.ck-q{font-size:21px}.ck-o{padding:0 16px;font-size:17px}.ck-lv b{font-size:52px}.ck-act>*{flex:1 1 100%}
+ .hctl{padding-inline:16px}
+ .end .gl{display:none} /* too narrow for the pair beside the last call */
+ #steps{grid-template-columns:1fr;gap:32px}
+ #steps li:nth-child(n){margin-top:0}
+ .sc{height:176px}.call{height:128px}
+ .member>div{padding:56px 16px}
+ .member h3{font-size:26px}
+ .member .join{flex:1 1 100%}
+ .big{font-size:clamp(44px,13vw,64px)}
+ .end .k1{font-size:17px}.under{font-size:16px}
+ .wafab{display:flex;position:fixed;z-index:20;inset-inline:16px;bottom:max(16px,env(safe-area-inset-bottom));align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:10px;background:var(--t1);color:var(--card);font-weight:500;text-decoration:none;box-shadow:var(--shadow)}
+ /* it rises a little as it fades in, and sinks back as it fades out, at an even pace both ways */
+ .wafab{opacity:0;translate:0 20px;visibility:hidden;transition:opacity .32s cubic-bezier(.4,0,.2,1),translate .4s cubic-bezier(.4,0,.2,1),visibility 0s .4s}
+ .wafab.on{opacity:1;translate:none;visibility:visible;transition:opacity .4s var(--ease),translate .6s var(--ease),visibility 0s}
+}
+@media(max-width:980px) and (orientation:landscape){.hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px}.hp{aspect-ratio:3/4;max-height:calc(100svh - 120px);min-height:0;object-position:74% 40%}}
+@media(max-width:980px) and (orientation:portrait){.hero .art{display:none}.strip .fh{display:block}}
+@media(max-width:980px) and (min-height:561px) and (orientation:portrait){
+ .hero{--hd:72px;display:block;padding:0 0 72px}
+ /* rows: room above, headline, line under it, more room, buttons, offer. The room is shared 1 to 1.4 */
+ .hin{display:grid;grid-template-rows:1fr auto auto 1.4fr auto auto;min-height:calc(100svh - var(--hd));padding-block:24px 32px}
+ .hin>h1{grid-row:2}.hin>.sub{grid-row:3}.hin>.acts{grid-row:5;margin-top:32px}.hin>#offer{grid-row:6}
+ .stage.scrub .hx::after{content:"";display:block;height:70svh}
+ .stage.scrub .hin{position:sticky;top:var(--hd)} /* stays where it opened; on phones the header scrolls away above it */
+}
+@media(min-width:621px) and (max-width:980px) and (min-height:900px){h1{font-size:clamp(56px,11.5vw,104px)}.sub{font-size:21px}}
+@media(max-width:620px) and (min-height:561px){.hero{--hd:64px;padding-bottom:56px}.hin{padding-block:20px 28px}}
+@media(max-width:620px) and (min-height:700px){h1{font-size:clamp(44px,14vw,58px)}}
+@media(max-width:620px) and (min-height:561px) and (max-height:700px){.hin{padding-block:16px 20px}.hin>.acts{margin-top:24px}#offer{margin-top:20px}}
+@media(pointer:coarse){.langs{--lw:44px}.langs button{min-height:44px}header .pill{min-height:44px}.menu a{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}}
+@media(orientation:landscape) and (max-height:520px){header{height:60px}#offer{margin-top:20px}.hero{padding-block:24px 48px;gap:40px}h1{font-size:40px}.sub{margin-top:16px}.acts{margin-top:20px}.strip{height:240px}
+ .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);align-items:start}.hp{aspect-ratio:3/4;max-height:calc(100svh - 96px);min-height:0;object-position:74% 40%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* The first screen in plum, full width under the header: the type, the pen and the first button turn white */
+.stage{position:relative;isolation:isolate}
+.stage::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;inset-inline:calc(50% - 50vw);background:var(--acc)}
+/* where the plum ends: a straight edge, then cream with the same room as around the plum band further down (.why), so the next
+   heading never sits on the edge; on an upright phone the plum under the offer is cut to about the room above the headline */
+.stage{padding-bottom:0;margin-bottom:96px}
+@media(max-width:620px){.stage{margin-bottom:72px}}
+@media(max-width:980px) and (orientation:portrait){.hero{padding-bottom:40px}}
+.hero{color:#fff;--acc:#fff;--t1:#fff;--t2:#eee4f0;--t3:#d3b7d8} /* white with about 14% and 36% of the plum: the struck word stays readable (3:1) even over a faint greeting */
+.hero .btn{background:#fff;color:var(--acc-d)}
+.hero .btn:hover{background:#f4eaf6}
+.hero .join{background:none;border-color:rgba(255,255,255,.6);color:#fff}
+.hero .join:hover{background:rgba(255,255,255,.12)}
+#left{color:#fff}
+.hero ::selection{background:#fff;color:var(--acc-d)}
+@media(max-width:980px) and (orientation:portrait){.hin{padding-top:32px}} /* the plum starts under the header: leave room above the headline */
+/* behind the plum, the greetings from the course cards, set big, white and faint like the pale letters in the other sections, each
+   word on its own, placed apart; kept to the first screen. A computer (and a phone on its side) has four, around the text and the photo.
+   A phone held upright has three, set in the hero's own rows so they find the empty room at any height: one above the headline, one in
+   the gap above the buttons, one behind the offer; Latin words on the left, the Arabic on the right */
+.hgl{position:absolute;z-index:-1;inset:0 calc(50% - 50vw) auto;height:min(100%,100svh);overflow:hidden;pointer-events:none;user-select:none;direction:ltr}
+.hgl span,.hgw{font-weight:600;line-height:1.1;letter-spacing:-.04em;color:#fff;opacity:.08;white-space:nowrap} /* faded as a whole, like .gl */
+.hgl span{position:absolute;font-size:clamp(80px,11vw,176px)}
+.hgl [lang=ar],.hgw[lang=ar]{letter-spacing:0}
+.hgl span:nth-child(1){left:2vw;top:4%}.hgl span:nth-child(2){right:3vw;bottom:0}.hgl span:nth-child(3){left:41vw;top:46%}.hgl span:nth-child(4){left:-1vw;bottom:0}
+.hgw{display:none}
+@media(max-width:980px) and (orientation:portrait){.hgl{display:none}}
+@media(max-width:980px) and (min-height:561px) and (orientation:portrait){
+ .hin{position:relative} /* the rows are where the words go (sticky while the pen works, which also holds them); a word placed
+    out of the flow needs both row lines, or it reaches to the bottom of the block */
+ .hin>.hgw{display:block;position:absolute;z-index:-1;grid-column:1;font-size:clamp(60px,19vw,112px);animation:none;pointer-events:none;user-select:none}
+ .hg1{grid-row:1/2;bottom:-.12em;left:-.04em}
+ .hg2{grid-row:4/5;top:50%;translate:0 -50%;right:-.02em}
+ .hg3{grid-row:6/7;bottom:-.1em;left:-.04em}
+}
+@media(max-width:980px) and (min-height:561px) and (max-height:600px) and (orientation:portrait){.hg1{display:none}} /* no room above the headline on the smallest phones */
+</style></head><body><div class="page">
 <header><div class="brand"><img src="logo.png" alt="Warcha"><span data-k="brand"></span></div>
 <nav class="menu"><a href="#home" data-n="0"></a><a href="#courses-s" data-n="1"></a><a href="#how" data-n="2"></a><a href="#member" data-n="3"></a></nav>
-<div class="tools"><div class="langs"><button data-l="ar">ع</button><button data-l="fr">FR</button><button data-l="en">EN</button></div><a class="pill cta" data-k="book"></a></div></header>
-<div id="offer"><span data-k="offer"></span><span id="left"></span></div>
-<div class="hero" id="home"><div><p class="kick" data-k="kick"></p><h1 data-k="h"></h1>
-<p class="sub"><span data-k="tag"></span><small data-k="s"></small></p><div class="acts"><a class="btn cta" data-k="cta"></a><a class="join" data-k="join" href="https://warcha-classroom.touidjinemohamed13.workers.dev"></a></div></div>
-<div class="art"><div class="rig" id="rig"><img class="hp" src="img/certificate.jpg" width="1200" height="675" alt="" fetchpriority="high">
-<div class="glass talk"><div class="ex" data-k="ex" dir="auto"></div><div id="bubbles" style="display:contents"></div></div>
-</div></div></div>
+<div class="tools"><div class="langs" role="group"><button data-l="ar" lang="ar" aria-label="العربية">ع</button><button data-l="fr" lang="fr" aria-label="Français">FR</button><button data-l="en" lang="en" aria-label="English">EN</button></div><a class="pill cta stk" data-stack="book"></a></div></header><main><div class="stage"><div class="hgl" aria-hidden="true"><span lang="fr">Bonjour</span><span lang="ar">مرحباً</span><span lang="la">Salve</span><span lang="en">Hello</span></div>
+<div class="hero" id="home"><div class="hx"><div class="hin"><h1 id="hl"></h1>
+<p class="sub" data-k="s"></p><div class="acts"><a class="btn cta" data-k="cta"></a><a class="join" data-k="join" href="https://warcha-classroom.touidjinemohamed13.workers.dev"></a></div>
+<p id="offer"><span class="offer-t"></span><span id="left"></span></p><span class="hgw hg1" lang="fr" aria-hidden="true">Bonjour</span><span class="hgw hg2" lang="ar" aria-hidden="true">مرحباً</span><span class="hgw hg3" lang="en" aria-hidden="true">Hello</span></div></div>
+<div class="art"><div class="rig" id="rig"><picture><source media="(max-width:980px) and (orientation:portrait)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><img class="hp" src="img/teacher.jpg" srcset="img/teacher-640.jpg 640w,img/teacher.jpg 1200w" sizes="(max-width:980px) 100vw,1000px" width="1200" height="800" alt="" data-a="1" fetchpriority="high"></picture></div></div></div>
 </div>
-<main>
-<section id="courses-s"><h2 data-k="pick"></h2><div class="grid" id="courses"></div><p class="empty" id="cempty" hidden></p></section>
-<section id="pay"><h2 id="pay-h"></h2><div class="curs" id="pay-curs" role="group"></div><div class="opts" id="pay-opts"></div><p class="paynote" id="pay-note"></p></section><section class="ph" id="inside"><h2 id="ph-h"></h2><div class="gal">
-<figure class="g1"><img loading="lazy" decoding="async" src="img/teacher.jpg" width="1200" height="800" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/laptops.jpg" width="1200" height="800" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/hero.jpg" width="900" height="1200" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/workshop.jpg" width="1200" height="800" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/adults.jpg" width="1200" height="800" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/online.jpg" width="750" height="670" alt=""></figure>
-<figure><img loading="lazy" decoding="async" src="img/kids.jpg" width="900" height="1200" alt=""></figure>
-</div></section>
+<section id="courses-s"><h2 data-k="pick"></h2><div class="rows" id="courses"></div><p class="empty" id="cempty" hidden></p></section>
+<section id="pay"><h2 id="pay-h"></h2><div class="opts" id="pay-opts"></div><p class="paynote" id="pay-note"></p></section><section class="ph" id="inside"><h2 id="ph-h"></h2><div class="strip" id="strip" tabindex="0" role="region" aria-labelledby="ph-h">
+<figure><img loading="lazy" decoding="async" src="img/certificate.jpg" width="1200" height="675" alt="" data-a="0"></figure>
+<figure class="fh"><img loading="lazy" decoding="async" src="img/teacher.jpg" srcset="img/teacher-640.jpg 640w,img/teacher.jpg 1200w" sizes="(max-width:620px) 420px,(max-width:980px) 540px,660px" width="1200" height="800" alt="" data-a="1"></figure>
+<figure><img loading="lazy" decoding="async" src="img/hero.jpg" srcset="img/hero-640.jpg 640w,img/hero.jpg 900w" sizes="(max-width:620px) 210px,(max-width:980px) 270px,330px" width="900" height="1200" alt="" data-a="3"></figure>
+<figure><img loading="lazy" decoding="async" src="img/laptops.jpg" srcset="img/laptops-640.jpg 640w,img/laptops.jpg 1200w" sizes="(max-width:620px) 420px,(max-width:980px) 540px,660px" width="1200" height="800" alt="" data-a="2"></figure>
+<figure><img loading="lazy" decoding="async" src="img/kids.jpg" srcset="img/kids-640.jpg 640w,img/kids.jpg 900w" sizes="(max-width:620px) 210px,(max-width:980px) 270px,330px" width="900" height="1200" alt="" data-a="7"></figure>
+<figure><img loading="lazy" decoding="async" src="img/workshop.jpg" srcset="img/workshop-640.jpg 640w,img/workshop.jpg 1200w" sizes="(max-width:620px) 420px,(max-width:980px) 540px,660px" width="1200" height="800" alt="" data-a="4"></figure>
+<figure><img loading="lazy" decoding="async" src="img/online.jpg" srcset="img/online-640.jpg 640w,img/online.jpg 750w" sizes="(max-width:620px) 315px,(max-width:980px) 405px,495px" width="750" height="670" alt="" data-a="6"></figure>
+<figure><img loading="lazy" decoding="async" src="img/adults.jpg" srcset="img/adults-640.jpg 640w,img/adults.jpg 1200w" sizes="(max-width:620px) 420px,(max-width:980px) 540px,660px" width="1200" height="800" alt="" data-a="5"></figure>
+</div><div class="pbar"><div class="prog" aria-hidden="true"><i></i><i></i></div><button type="button" class="pp" id="pp" aria-pressed="false" aria-controls="strip"><svg class="pa" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg><svg class="pl" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.6v10.8a.8.8 0 0 0 1.2.7l8.6-5.4a.8.8 0 0 0 0-1.4L4.2.9A.8.8 0 0 0 3 1.6z"/></svg></button></div></section>
 <section id="voices" hidden><h2 id="vo-h"></h2><div class="vg" id="vgrid"></div></section>
-<section class="why"><h2 data-k="ph"></h2><p data-k="p"></p></section>
-<section id="how"><h2 data-k="hh"></h2><ol id="steps"></ol></section>
-<section class="member" id="member"><div><h3 data-k="enrolled"></h3><p data-k="enrolledp"></p></div><a class="join" data-k="join" href="https://warcha-classroom.touidjinemohamed13.workers.dev"></a></section>
-<section class="end"><p data-k="f"></p><a class="pill cta" data-k="cta"></a></section>
-<a class="wafab cta" aria-live="off"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.300-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.400 3.900 1.600.7 2.300.7 3.100.6.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.2-.2-.5-.4z"/></svg><span data-k="cta"></span></a>
-</main><footer><div class="tagline" style="text-align:center">Empower · Engage · Excel</div>Warcha Workshop</footer></div><script>
+<section class="why" id="why"><div class="pin"><div class="gl" aria-hidden="true"><span lang="ar">؟</span><span>?</span></div><h2 data-k="ph"></h2><p class="hes" id="hes" aria-hidden="true"></p><p data-k="p"></p></div></section>
+<section id="how"><div class="gl dr" aria-hidden="true"><span lang="ar">أبجد</span><span>Abc</span></div><h2 data-k="hh"></h2><ol id="steps"></ol><div class="chk" id="chk"></div></section>
+<section class="member" id="member"><div><div><h3 data-k="enrolled"></h3><p data-k="enrolledp"></p><div class="keys"><span data-k="need"></span><kbd data-k="kname"></kbd><kbd data-k="kcode"></kbd></div></div><a class="join" data-k="join" href="https://warcha-classroom.touidjinemohamed13.workers.dev"></a></div></section>
+<section class="end"><div class="gl dr" aria-hidden="true"><span lang="ar">ورشة</span><span>Aa</span></div><p class="k1" data-k="f"></p><a class="big cta"><span data-k="book"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="under"><span data-k="draft"></span> <q data-k="msg"></q></p></section>
+<div class="hi" id="hi"><div class="hr" aria-hidden="true"><div class="ht"></div></div><div class="hr hr2" aria-hidden="true"><div class="ht"></div></div><div class="hctl"><button type="button" class="pp" id="hip" aria-pressed="false"><svg class="pa" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg><svg class="pl" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.6v10.8a.8.8 0 0 0 1.2.7l8.6-5.4a.8.8 0 0 0 0-1.4L4.2.9A.8.8 0 0 0 3 1.6z"/></svg></button></div></div>
+<a class="wafab cta"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.300-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.400 3.900 1.600.7 2.300.7 3.100.6.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.2-.2-.5-.4z"/></svg><span data-k="cta"></span></a>
+</main><footer><div class="frow"><nav class="fl"><a href="#courses-s" data-n="1"></a><a href="#how" data-n="2"></a><a href="#member" data-n="3"></a><a class="cta" data-k="wa"></a></nav><div class="fls"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="ar" lang="ar">العربية</button></div></div><p class="wm" aria-hidden="true">Warcha</p></footer></div><script>
 const WHATSAPP="971585813308";
-const T={"ar": {"dir": "rtl", "title": "ورشة اللغات | Warcha Workshop", "brand": "ورشة اللغات", "offer": "تخفيض ٢٠٪ على دورات الإنجليزية والفرنسية والعربية حتى ٣١ ديسمبر", "h": "تعلّم أن تتكلّم، لا أن تحفظ فقط", "s": "حصص مباشرة عبر الإنترنت للتحدث بالإنجليزية والفرنسية والعربية.", "cta": "احجز اختبار المستوى", "ch": "دوراتنا", "c": [["الإنجليزية", "تدرّب على المحادثة مع أستاذ يستمع ويصحّح."], ["الفرنسية", "تكلّم بالفرنسية في مواقف من الحياة اليومية."], ["العربية", "حسّن نطقك وطلاقتك في التعبير."]], "ph": "تعرف الكلمات لكنك تتردّد عند الكلام؟", "p": "التحدث مهارة تحتاج إلى تدريب منتظم مع أستاذ يستمع ويصحّح.", "hh": "كيف نبدأ", "st": ["اختبار مستوى لمعرفة نقطة البداية.", "نختار المجموعة المناسبة لمستواك.", "حصص مباشرة تركّز على الكلام."], "f": "ابدأ بخطوة واحدة: راسلنا على واتساب", "msg": "السلام عليكم، أريد حجز اختبار المستوى.", "join": "دخول القسم الافتراضي", "left1": "آخر يوم للتخفيض", "left": "باقي {n} أيام", "left2": "باقي يومان", "leftone": "باقي يوم واحد", "you": "أنت", "teacher": "الأستاذ", "talk": [["teacher", "Tell me about your day."], ["you", "I… I go to work…"], ["teacher", "Good. Try: “I went to work.”"], ["you", "I went to work this morning!"]], "ex": "مثال من حصة محادثة", "pick": "اختر اللغة وراسلنا", "ask": "أسأل عن هذه الدورة", "msgc": "السلام عليكم، أريد معلومات عن دورة {c}.", "enrolled": "مسجّل معنا؟", "enrolledp": "ادخل إلى حصتك باسم القسم والرمز اللذين وصلاك.", "start": "ابدأ", "kick": "حصص مباشرة عبر الإنترنت", "tag": "الإنجليزية، الفرنسية، العربية", "all": "كل الدورات وتفاصيلها", "nav": ["الرئيسية", "الدورات", "كيف نبدأ", "القسم"], "book": "راسلنا", "live": "مباشر", "screen": "القسم الافتراضي"}, "fr": {"dir": "ltr", "title": "Warcha Workshop | Cours de langues", "brand": "Warcha Workshop", "offer": "-20 % sur les cours d’anglais, de français et d’arabe jusqu’au 31 décembre", "h": "Apprenez à parler, pas seulement à mémoriser", "s": "Cours d’expression orale en direct et en ligne : anglais, français et arabe.", "cta": "Réserver un test de niveau", "ch": "Nos cours", "c": [["Anglais", "Pratiquez la conversation avec un enseignant qui écoute et corrige."], ["Français", "Parlez dans des situations de la vie quotidienne."], ["Arabe", "Améliorez votre prononciation et votre aisance."]], "ph": "Vous connaissez les mots mais vous hésitez à parler ?", "p": "L’oral demande une pratique régulière avec un enseignant qui écoute et corrige.", "hh": "Pour commencer", "st": ["Un test de niveau pour situer votre point de départ.", "Nous choisissons le groupe adapté à votre niveau.", "Des séances en direct centrées sur l’oral."], "f": "Une première étape : écrivez-nous sur WhatsApp", "msg": "Bonjour, je souhaite réserver un test de niveau.", "join": "Entrer en classe", "left1": "Dernier jour de l’offre", "left": "Plus que {n} jours", "left2": "Plus que 2 jours", "leftone": "Plus qu’un jour", "you": "Vous", "teacher": "Enseignant", "talk": [["teacher", "Racontez-moi votre journée."], ["you", "Je… je vais au travail…"], ["teacher", "Bien. Essayez : « Je suis allé au travail. »"], ["you", "Je suis allé au travail ce matin !"]], "ex": "Exemple d’une séance orale", "pick": "Choisissez une langue et écrivez-nous", "ask": "Me renseigner sur ce cours", "msgc": "Bonjour, je souhaite des informations sur le cours : {c}.", "enrolled": "Déjà inscrit ?", "enrolledp": "Entrez dans votre séance avec le nom de la classe et le code reçus.", "start": "Go", "kick": "Cours en direct et en ligne", "tag": "Anglais, français, arabe", "all": "Voir tous les cours", "nav": ["Accueil", "Cours", "Démarrer", "Classe"], "book": "Nous écrire", "live": "En direct", "screen": "Classe virtuelle"}, "en": {"dir": "ltr", "title": "Warcha Workshop | Language classes", "brand": "Warcha Workshop", "offer": "20% off English, French and Arabic courses until 31 December", "h": "Learn to speak, not only to memorise", "s": "Live online speaking classes in English, French and Arabic.", "cta": "Book a level test", "ch": "Our courses", "c": [["English", "Practise conversation with a teacher who listens and corrects."], ["French", "Speak in everyday situations."], ["Arabic", "Improve your pronunciation and fluency."]], "ph": "You know the words but hesitate to speak?", "p": "Speaking takes regular practice with a teacher who listens and corrects.", "hh": "How we start", "st": ["A level test to find your starting point.", "We choose the group that fits your level.", "Live sessions focused on speaking."], "f": "Take one step: message us on WhatsApp", "msg": "Hello, I would like to book a level test.", "join": "Enter the classroom", "left1": "Last day of the offer", "left": "{n} days left", "left2": "2 days left", "leftone": "1 day left", "you": "You", "teacher": "Teacher", "talk": [["teacher", "Tell me about your day."], ["you", "I… I go to work…"], ["teacher", "Good. Try: “I went to work.”"], ["you", "I went to work this morning!"]], "ex": "Example from a speaking lesson", "pick": "Pick a language and message us", "ask": "Ask about this course", "msgc": "Hello, I would like information about the {c} course.", "enrolled": "Already enrolled?", "enrolledp": "Join your lesson with the class name and code you received.", "start": "Start", "kick": "Live online classes", "tag": "English, French, Arabic", "all": "See all courses", "nav": ["Home", "Courses", "How we start", "Classroom"], "book": "Message us", "live": "Live", "screen": "Virtual classroom"}};
+const T={"ar": {"dir": "rtl", "title": "ورشة اللغات | Warcha Workshop", "brand": "ورشة اللغات", "offer": "تخفيض 20% على دورات الإنجليزية والفرنسية والعربية حتى 31 ديسمبر", "h": "تعلّم أن تتكلّم،\nلا أن تحفظ فقط", "hc": ["تعلّم أن", "تحفظ", "تتكلّم"], "s": "حصص مباشرة عبر الإنترنت للتحدث بالإنجليزية والفرنسية والعربية", "cta": "احجز اختبار المستوى", "ch": "دوراتنا", "c": [["الإنجليزية", "تدرّب على المحادثة مع أستاذ يستمع ويصحّح"], ["الفرنسية", "تكلّم بالفرنسية في مواقف من الحياة اليومية"], ["العربية", "حسّن نطقك وطلاقتك في التعبير"]], "ph": "تعرف الكلمات لكنك تتردّد عند الكلام؟", "p": "التحدث مهارة تحتاج إلى تدريب منتظم مع أستاذ يستمع ويصحّح.", "hh": "كيف نبدأ", "st": ["اختبار مستوى لمعرفة نقطة البداية", "نختار المجموعة المناسبة لمستواك", "حصص مباشرة تركّز على الكلام"], "f": "ابدأ بخطوة واحدة", "msg": "السلام عليكم، أريد حجز اختبار المستوى.", "draft": "سيُفتح واتساب بهذه الرسالة:", "join": "دخول القسم الافتراضي", "left1": "آخر يوم للتخفيض", "left": "باقي {n} أيام", "left2": "باقي يومان", "leftone": "باقي يوم واحد", "you": "أنت", "pick": "اختر اللغة وراسلنا", "ask": "اسأل عن هذه الدورة", "msgc": "السلام عليكم، أريد معلومات عن دورة {c}.", "enrolled": "مسجّل معنا؟", "enrolledp": "ادخل إلى حصتك باسم القسم والرمز اللذين وصلاك.", "start": "ابدأ", "all": "كل الدورات وتفاصيلها", "nav": ["الرئيسية", "الدورات", "كيف نبدأ", "القسم"], "book": "راسلنا", "live": "مباشر", "screen": "القسم الافتراضي", "hz": [["f", "I… uh…"], ["w", "I"], ["c", "go", "went"], ["f", "…um…"], ["w", "to work"], ["f", "…"], ["w", "this morning."]], "lt": {"l": "en", "q": "I ___ to work yesterday.", "o": ["go", "went", "going"], "a": 1}, "gr": ["س", "ك", "أ", "ن", "ي", "م"], "need": "ستحتاج إلى", "kname": "اسم القسم", "kcode": "الرمز", "wa": "واتساب"}, "fr": {"dir": "ltr", "title": "Warcha Workshop | Cours de langues", "brand": "Warcha Workshop", "offer": "-20 % sur les cours d’anglais, de français et d’arabe jusqu’au 31 décembre", "h": "Apprenez à parler,\npas seulement à mémoriser", "hc": ["Apprenez à", "mémoriser", "parler"], "s": "Cours d’expression orale en direct et en ligne : anglais, français et arabe", "cta": "Réserver un test de niveau", "ch": "Nos cours", "c": [["Anglais", "Pratiquez la conversation avec un enseignant qui écoute et corrige"], ["Français", "Parlez dans des situations de la vie quotidienne"], ["Arabe", "Améliorez votre prononciation et votre aisance"]], "ph": "Vous connaissez les mots mais vous hésitez à parler ?", "p": "L’oral demande une pratique régulière avec un enseignant qui écoute et corrige.", "hh": "Pour commencer", "st": ["Un test de niveau pour situer votre point de départ", "Nous choisissons le groupe adapté à votre niveau", "Des séances en direct centrées sur l’oral"], "f": "Une première étape", "msg": "Bonjour, je souhaite réserver un test de niveau.", "draft": "WhatsApp s’ouvrira avec", "join": "Entrer en classe", "left1": "Dernier jour de l’offre", "left": "Plus que {n} jours", "left2": "Plus que 2 jours", "leftone": "Plus qu’un jour", "you": "Vous", "pick": "Choisissez une langue et écrivez-nous", "ask": "Me renseigner sur ce cours", "msgc": "Bonjour, je souhaite des informations sur le cours : {c}.", "enrolled": "Déjà inscrit ?", "enrolledp": "Entrez dans votre séance avec le nom de la classe et le code reçus.", "start": "Go", "all": "Voir tous les cours", "nav": ["Accueil", "Cours", "Démarrer", "Classe"], "book": "Nous écrire", "live": "En direct", "screen": "Classe virtuelle", "hz": [["f", "Je… euh…"], ["w", "Je"], ["c", "vais", "suis allé"], ["f", "…hum…"], ["w", "au travail"], ["f", "…"], ["w", "ce matin."]], "lt": {"l": "fr", "q": "Hier, je ___ au travail.", "o": ["vais", "suis allé", "allais"], "a": 1}, "gr": ["S", "K", "A", "N", "Y", "M"], "need": "Il vous faut", "kname": "Nom de la classe", "kcode": "Code", "wa": "WhatsApp"}, "en": {"dir": "ltr", "title": "Warcha Workshop | Language classes", "brand": "Warcha Workshop", "offer": "20% off English, French and Arabic courses until 31 December", "h": "Learn to speak,\nnot only to memorise", "hc": ["Learn to", "memorise", "speak"], "s": "Live online speaking classes in English, French and Arabic", "cta": "Book a level test", "ch": "Our courses", "c": [["English", "Practise conversation with a teacher who listens and corrects"], ["French", "Speak in everyday situations"], ["Arabic", "Improve your pronunciation and fluency"]], "ph": "You know the words but hesitate to speak?", "p": "Speaking takes regular practice with a teacher who listens and corrects.", "hh": "How we start", "st": ["A level test to find your starting point", "We choose the group that fits your level", "Live sessions focused on speaking"], "f": "Take one step", "msg": "Hello, I would like to book a level test.", "draft": "We’ll open WhatsApp with", "join": "Enter the classroom", "left1": "Last day of the offer", "left": "{n} days left", "left2": "2 days left", "leftone": "1 day left", "you": "You", "pick": "Pick a language and message us", "ask": "Ask about this course", "msgc": "Hello, I would like information about the {c} course.", "enrolled": "Already enrolled?", "enrolledp": "Join your lesson with the class name and code you received.", "start": "Start", "all": "See all courses", "nav": ["Home", "Courses", "How we start", "Classroom"], "book": "Message us", "live": "Live", "screen": "Virtual classroom", "hz": [["f", "I… uh…"], ["w", "I"], ["c", "go", "went"], ["f", "…um…"], ["w", "to work"], ["f", "…"], ["w", "this morning."]], "lt": {"l": "en", "q": "I ___ to work yesterday.", "o": ["go", "went", "going"], "a": 1}, "gr": ["S", "K", "A", "N", "Y", "M"], "need": "You’ll need", "kname": "Class name", "kcode": "Code", "wa": "WhatsApp"}};
 const PH={ar:"من داخل الورشة",fr:"Dans l’atelier",en:"Inside the workshop"};
+const PP={ar:"إيقاف الصور مؤقتًا",fr:"Mettre les photos en pause",en:"Pause the photos"};
+// What each photo shows (data-a index: hero, then the gallery in order), for screen readers
+const ALT={ar:["رجلان أمام سبورة بيضاء، أحدهما يحمل شهادة الدورة","معلّمة أمام القسم والطلاب جالسون إلى طاولاتهم","معلّم ينحني ليساعد طالبًا على حاسوبه المحمول","طلاب حول الطاولات في قسم مضيء تزيّنه جدارية ليلة النجوم","معلّم يتنقّل بين طلاب كبار يعملون على الحواسيب","طالبات كبار يعملن معًا خلال الحصة","حاسوب محمول يعرض حصة إنجليزية مباشرة عبر الإنترنت","أطفال يكتبون على مقاعدهم في القسم"],
+fr:["Deux hommes devant un tableau blanc, l’un tient un certificat de cours","Une enseignante devant sa classe, les élèves assis à leurs tables","Un enseignant penché pour aider un élève sur son ordinateur portable","Des élèves autour de tables dans une salle lumineuse ornée d’une fresque de La Nuit étoilée","Un enseignant passe entre des adultes qui travaillent sur ordinateur","Des adultes travaillent ensemble pendant un cours","Un ordinateur portable affiche un cours d’anglais en direct en ligne","Des enfants écrivent à leur pupitre en classe"],
+en:["Two men in front of a whiteboard, one holding a course certificate","A teacher at the front of a classroom of seated students","A teacher leaning in to help a student at a laptop","Students around tables in a bright classroom with a Starry Night mural","A teacher moving between adult students working on laptops","Adult students working together during a class","A laptop showing a live online English lesson","Children writing at their desks in a classroom"]};
+const LANGS={ar:"اللغة",fr:"Langue",en:"Language"};
 const wa=m=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
 const END=Date.parse("2026-12-31T23:59:59+01:00");
 const API="https://warcha-courses.touidjinemohamed13.workers.dev";let DATA=null,FAIL=false;
 const HELLO=[["Hello","en"],["Bonjour","fr"],["مرحباً","ar"]];
+// How each greeting sounds (IPA)
+const IPA={en:"/həˈləʊ/",fr:"/bɔ̃.ʒuʁ/",ar:"/ˈmar.ħa.ban/",la:"/ˈsal.weː/"};
+const hx=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+// The one-minute level check (How we start). Questions climb from about A1 to B2, written in the language being learned.
+// Each is [sentence with ___, options, index of the right one]. To be checked by the teacher
+const LQ={en:[["She ___ from Dubai.",["is","are","am"],0],["I ___ to work yesterday.",["go","went","going"],1],["Have you ever ___ to Paris?",["be","been","went"],1],["If it rains tomorrow, we ___ at home.",["stay","will stay","would stay"],1],["I wish I ___ more time to practise.",["have","had","will have"],1]],
+fr:[["Nous ___ à Paris.",["sommes","êtes","sont"],0],["Hier, nous ___ un film.",["regardons","avons regardé","regarderons"],1],["Tu connais Marie\u00a0? Oui, je ___ connais.",["la","le","lui"],0],["Quand nous étions petits, nous ___ au foot le samedi.",["jouons","jouions","jouerons"],1],["Il faut que tu ___ à l’heure.",["viens","viennes","viendras"],1]],
+ar:[["___ اسمك؟",["ما","من","أين"],0],["___ إلى العمل أمسِ.",["أذهبُ","ذهبتُ","سأذهبُ"],1],["هؤلاء الطلاب ___ في الصف.",["يجلس","يجلسون","تجلس"],1],["لم ___ الواجبَ بعد.",["أكتبْ","كتبتُ","سأكتبُ"],0],["إنّ ___ مجتهدون.",["المعلمون","المعلمين","المعلمان"],1]]};
+const LV=["A1","A1","A2","A2","B1","B2"],NAMES={en:"English",fr:"Français",ar:"العربية"};
+const CK={en:{h:"Not sure where you’d start?",p:"Five quick questions in the language you want to speak. Tap only, no sign-up. You get a rough level to send us.",pick:"Which language do you want to speak?",n5:"One-minute check · 5 questions",go:"Tap one to start",of:"{i} of 5",idk:"I don’t know",right:"Right",was:"The answer is",lvh:"Your level, roughly",sc:"{n} of 5 right",note:"A quick guess from five questions. Your teacher confirms it in the level test.",send:"Send my result on WhatsApp",again:"Start again",msg:"Hello, I did the one-minute check on your site: {lang}, around {lv} ({n}/5). I would like to book a level test.",names:{en:"English",fr:"French",ar:"Arabic"}},
+fr:{h:"Vous ne savez pas par où commencer\u00a0?",p:"Cinq questions rapides dans la langue que vous voulez parler. Il suffit de toucher, sans inscription. Vous obtenez un niveau approximatif à nous envoyer.",pick:"Quelle langue voulez-vous parler\u00a0?",n5:"Test d’une minute · 5 questions",go:"Touchez une langue pour commencer",of:"{i} sur 5",idk:"Je ne sais pas",right:"Bonne réponse",was:"La réponse est",lvh:"Votre niveau, à peu près",sc:"{n} sur 5",note:"Une estimation rapide sur cinq questions. Votre enseignant la confirme lors du test de niveau.",send:"Envoyer mon résultat sur WhatsApp",again:"Recommencer",msg:"Bonjour, j’ai fait le test d’une minute sur votre site\u00a0: {lang}, niveau {lv} environ ({n}/5). Je souhaite réserver un test de niveau.",names:{en:"anglais",fr:"français",ar:"arabe"}},
+ar:{h:"لا تعرف من أين تبدأ؟",p:"خمسة أسئلة سريعة باللغة التي تريد أن تتكلّمها. تكفي لمسة، ودون تسجيل. تحصل على تقدير لمستواك ترسله إلينا.",pick:"أي لغة تريد أن تتكلّم؟",n5:"اختبار الدقيقة الواحدة · 5 أسئلة",go:"اختر لغة لتبدأ",of:"{i} من 5",idk:"لا أعرف",right:"إجابة صحيحة",was:"الإجابة الصحيحة:",lvh:"مستواك تقريبًا",sc:"إجابات صحيحة: {n} من 5",note:"تقدير سريع من خمسة أسئلة، ويؤكّده المعلّم في اختبار المستوى.",send:"أرسل نتيجتي على واتساب",again:"ابدأ من جديد",msg:"السلام عليكم، أجريت اختبار الدقيقة الواحدة على موقعكم: {lang}، المستوى {lv} تقريبًا ({n}/5). أريد حجز اختبار المستوى.",names:{en:"الإنجليزية",fr:"الفرنسية",ar:"العربية"}}};
+// A finished check is kept for this visit; while there is one, every WhatsApp button on the page opens with the result
+let CKR=null;try{CKR=JSON.parse(sessionStorage.getItem("warcha-check")||"null")}catch(e){}
+if(!(CKR&&LQ[CKR.lang]&&Array.isArray(CKR.a)&&CKR.a.length===5&&CKR.a.every(x=>Number.isInteger(x)&&x>=-1&&x<3)))CKR=null;
+const ckN=r=>r.a.reduce((s,x,i)=>s+(x===LQ[r.lang][i][2]?1:0),0);
+function ctaMsg(l){const t=T[l]||T.ar;if(!CKR)return t.msg;const k=CK[l]||CK.ar,n=ckN(CKR);return k.msg.replace("{lang}",k.names[CKR.lang]).replace("{lv}",LV[n]).replace("{n}",n)}
+function ctaSet(l){const m=ctaMsg(l);document.querySelectorAll("a.cta").forEach(a=>a.href=wa(m));const q=document.querySelector(".under q");if(q)q.textContent=m}
+// The card header: the greeting, and the waveform that says it. SAY, for each greeting: the word, and how long its recording lasts, in
+// seconds, measured from the file
+const SAY={en:{w:"Hello",d:.53},fr:{w:"Bonjour",d:.8},ar:{w:"مرحباً",d:.89},la:{w:"Salve",d:.64}};
+// The icon: seven bars on one middle line in a 28 by 24 box, tall and short like a wave. WR, how tall each stands at rest, as a share of
+// the full height; wvY, where a bar of height h starts and ends
+const WR=[.3,.6,.92,.58,.82,.5,.28],wvY=h=>[(12-10*h).toFixed(2),(12+10*h).toFixed(2)];
+const SPK=`<svg viewBox="0 0 28 24" aria-hidden="true">${WR.map((h,i)=>{const[a,z]=wvY(h);return`<line x1="${2+i*4}" x2="${2+i*4}" y1="${a}" y2="${z}"/>`}).join("")}</svg>`;
+const greet=(cl,word,k)=>{const s=SAY[cl],w=`<span class="gw" dir="${cl==="ar"?"rtl":"ltr"}" data-w="${hx(word)}">${hx(word)}</span>`;
+ if(!(s&&s.w===word))return w+(IPA[cl]?`<span class="ipa" aria-hidden="true">${IPA[cl]}</span>`:"");
+ return w+`<span class="sy"><button class="say" type="button" data-say="${cl}" aria-label="${hx(k.listen+": "+word)}" title="${hx(k.listen)}">${SPK}</button></span>`};
+// The greetings were recorded once with one neural voice that speaks all four languages (audio/hi-*.mp3,
+// a few KB each). Once the page has loaded they are fetched and decoded ahead, in a silent offline context that needs no tap, so a tap
+// plays at once in the real one (made by that tap). Until they are ready, or without Web Audio, a plain audio element plays the file
+const SNDF={},BUF={};let AC=null,SRC=null,sndT=[];
+const sndRaw=f=>SNDF[f]||(SNDF[f]=fetch(`audio/hi-${f}.mp3`).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null));
+function sndPrep(){const O=window.OfflineAudioContext||window.webkitOfflineAudioContext;let oc=null;try{oc=O&&new O(1,1,24000)}catch(x){}
+ Object.keys(SAY).forEach(f=>sndRaw(f).then(b=>b&&oc&&oc.decodeAudioData(b)).then(d=>{if(d)BUF[f]=d}).catch(()=>{}))}
+addEventListener("load",()=>setTimeout(sndPrep,300));
+// The bars move with the voice. While a greeting plays, each bar stands as tall as its own part of the sound as it goes out (bins of
+// the analyser; the tallest bar takes the low hum, where a voice is loudest, the shortest the hiss, and each reaches only as far as its
+// place in the wave allows, so the wave keeps its outline); the
+// mouse over the button sends a ripple through them; then they settle back into the wave they rest in. With reduced motion the bars keep
+// their heights and only fade with the sound. Without Web Audio they move evenly for as long as the clip lasts
+let AN=null,WRAF=0;const WM=new Map(),WFD=new Uint8Array(128),WBI=[],still=matchMedia("(prefers-reduced-motion: reduce)");
+[...WR.keys()].sort((a,b)=>WR[b]-WR[a]).forEach((bar,k)=>WBI[bar]=[[1,2],[2,3],[3,5],[5,7],[7,10],[10,15],[15,24]][k]);
+const wvS=b=>{let s=WM.get(b);if(!s)WM.set(b,s={a:WR.slice(),play:0,hov:0,end:0});return s};
+const wvGo=()=>{if(!WRAF)WRAF=requestAnimationFrame(wvTick)};
+function wvTick(now){let live=false;if(AN)AN.getByteFrequencyData(WFD);
+ WM.forEach((s,b)=>{if(!b.isConnected){WM.delete(b);return}
+  const on=s.play===1?!!SRC&&AC.currentTime<s.end:s.play===2&&now<s.end,ls=b.querySelectorAll("line");
+  const t=WR.map((h,i)=>{if(!on)return s.hov&&!still.matches?h*(.8+.28*Math.sin(now/230-i*.9)):h;if(s.play===2)return .2+.65*Math.abs(Math.sin(now/150+i*1.1));
+   let q=0;const[x,z]=WBI[i];for(let j=x;j<z;j++)q+=WFD[j];return .14+.86*Math.min(1,Math.max(0,(q/(z-x)-90)/150))*(.5+.5*h)});
+  s.a=s.a.map((a,i)=>a+(t[i]-a)*(t[i]>a?.5:.16));
+  if(!on&&!s.hov&&s.a.every((a,i)=>Math.abs(a-WR[i])<.004)){ls.forEach((l,i)=>{const[y,z]=wvY(WR[i]);l.setAttribute("y1",y);l.setAttribute("y2",z);l.style.opacity=""});WM.delete(b);return}
+  live=true;
+  ls.forEach((l,i)=>{if(still.matches){l.style.opacity=(.35+.65*Math.min(1,s.a[i]/WR[i])).toFixed(2);return}const[y,z]=wvY(s.a[i]);l.setAttribute("y1",y);l.setAttribute("y2",z)})});
+ WRAF=live?requestAnimationFrame(wvTick):0}
+function sndStop(){sndT.forEach(clearTimeout);sndT=[];if(SRC){try{SRC.stop()}catch(x){}SRC=null}WM.forEach(s=>s.play=0);
+ document.querySelectorAll(".im.on").forEach(im=>{im.classList.remove("on","rd");im.querySelectorAll(".on").forEach(x=>x.classList.remove("on"))})}
+{const C=document.getElementById("courses");
+ C.addEventListener("pointerover",e=>{const b=e.target.closest(".say");if(b&&e.pointerType==="mouse"){wvS(b).hov=1;wvGo()}});
+ C.addEventListener("pointerout",e=>{const b=e.target.closest(".say"),s=b&&WM.get(b);if(s&&!b.contains(e.relatedTarget)){s.hov=0;wvGo()}})}
+document.getElementById("courses").addEventListener("click",e=>{const b=e.target.closest(".say");if(!b)return;
+ const l=b.dataset.say,d=SAY[l].d,im=b.closest(".im"),C=window.AudioContext||window.webkitAudioContext;
+ if(!AC&&C)try{AC=new C()}catch(x){}
+ sndStop();void im.offsetWidth; // a second tap starts the fill again
+ if(AC&&BUF[l]){AC.resume();if(!AN){AN=AC.createAnalyser();AN.fftSize=256;AN.smoothingTimeConstant=.5;AN.connect(AC.destination)}
+  const x=AC.createBufferSource();x.buffer=BUF[l];x.connect(AN);x.start();SRC=x;Object.assign(wvS(b),{play:1,end:AC.currentTime+BUF[l].duration})}
+ else{new Audio(`audio/hi-${l}.mp3`).play().catch(()=>{});Object.assign(wvS(b),{play:2,end:performance.now()+d*1000})}
+ wvGo();im.style.setProperty("--d",d+"s");im.classList.add("on","rd");b.classList.add("on");
+ sndT.push(setTimeout(sndStop,d*1000+1200))});
 if(Date.now()>END)document.getElementById("offer").remove();
-function set(l){const t=T[l];document.documentElement.lang=l;document.documentElement.dir=t.dir;document.title=t.title;
+// Labels that keep one width in every language: all three are stacked, only the current one shows
+document.querySelectorAll("[data-stack]").forEach(e=>["ar","fr","en"].forEach(l=>{const s=document.createElement("span");s.lang=l;s.textContent=T[l][e.dataset.stack];e.append(s)}));
+function set(l){const t=T[l];document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";document.title=t.title;
 document.querySelectorAll("[data-k]").forEach(e=>e.textContent=t[e.dataset.k]);
+// The headline as the teacher corrects it; screen readers and search engines get the plain sentence
+document.getElementById("hl").innerHTML=`<span class="hl" aria-hidden="true">${hx(t.hc[0])}<br><span class="fx"><del>${hx(t.hc[1])}</del><ins>${hx(t.hc[2])}</ins></span></span><span class="sr">${hx(t.h.replace("\n"," "))}</span>`;
+// The offer, with its percentage circled by hand
+const ot=document.querySelector(".offer-t");if(ot)ot.innerHTML=hx(t.offer).replace(/-?20[\s\u202f\u00a0]?%/,p=>`<span class="ring">${p}<svg viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M80 8C42 1 6 13 6 36c0 20 32 30 62 28 30-2 48-15 46-33C112 13 88 4 46 10"/></svg></span>`);
 const left=document.getElementById("left");
-if(left){const n=Math.ceil((END-Date.now())/864e5);left.textContent=n<=1?t.left1:n===2?t.left2:t.left.replace("{n}",l==="ar"?n.toLocaleString("ar-EG"):n)}
-// The sample lesson is English on the Arabic and English pages, French on the French page
-document.getElementById("bubbles").innerHTML=t.talk.map((m,i)=>`<div class="m ${m[0]}" style="animation-delay:${.3+i*.8}s"><b>${t[m[0]]}</b><span dir="auto">${m[1]}</span></div>`).join("");
-document.getElementById("ph-h").textContent=PH[l];
-renderCourses();
-document.getElementById("steps").innerHTML=t.st.map(s=>`<li>${s}</li>`).join("");
+if(left){const n=Math.ceil((END-Date.now())/864e5);left.textContent=n<=1?t.left1:n===2?t.left2:(l==="ar"&&n>10?"باقي {n} يومًا":t.left).replace("{n}",n)}
+document.getElementById("ph-h").textContent=PH[l];document.getElementById("pp").setAttribute("aria-label",PP[l]);
+// The learner's line from the sample lesson, said the hesitant way: pauses, then the teacher's correction
+const hz=document.getElementById("hes");hz.lang=l==="fr"?"fr":"en";hz.dir="ltr";
+hz.innerHTML="<span>"+t.hz.map(([k,a,b])=>k==="f"?`<span class="f">${hx(a)}</span>`:k==="c"?`<span class="fx"><del>${hx(a)}</del><ins>${hx(b)}</ins></span>`:a.split(" ").map(x=>`<span class="w">${hx(x)}</span>`).join(" ")).join(" ")+"</span>";
+if(window.hesRun)hesRun();
+requestAnimationFrame(insFit);
+document.querySelectorAll("img[data-a]").forEach(i=>i.alt=ALT[l][i.dataset.a]);
+document.querySelector(".langs").setAttribute("aria-label",LANGS[l]);
+// Each step as a small scene: the level test (its answer is the hero's word), your group with you in it, a live call
+const gr=[...t.gr.slice(0,3),"",...t.gr.slice(3)].map(g=>g?`<i>${hx(g)}</i>`:`<i class="you">${hx(t.you)}</i>`).join("");
+const SCN=[`<div class="lt" lang="${t.lt.l}" dir="ltr"><div class="q">${hx(t.lt.q)}</div><div class="ch">${t.lt.o.map((o,i)=>`<span${i===t.lt.a?' class="ok"':""}>${hx(o)}</span>`).join("")}</div></div>`,
+ `<div class="av">${gr}</div>`,`<div class="call"><i><span class="lv">${hx(t.live)}</span></i><i class="sp"></i><i></i><i></i></div>`];
+document.getElementById("steps").innerHTML=t.st.map((s,i)=>`<li><div class="sc" aria-hidden="true">${SCN[i]}</div><p>${hx(s)}</p></li>`).join("");
+document.querySelectorAll(".fls button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
 document.querySelectorAll("[data-n]").forEach(a=>a.textContent=t.nav[a.dataset.n]);
-document.querySelectorAll("a.cta").forEach(a=>a.href=wa(t.msg));
-document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l))}
-document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>{try{localStorage.setItem("warcha-lang",b.dataset.l)}catch(e){}set(b.dataset.l)});set("ar");
+ctaSet(l);
+document.querySelectorAll(".langs button").forEach((b,i)=>{b.setAttribute("aria-pressed",b.dataset.l===l);if(b.dataset.l===l)b.parentNode.style.setProperty("--li",i)})}
+document.querySelectorAll(".langs button,.fls button").forEach(b=>b.onclick=()=>{try{localStorage.setItem("warcha-lang",b.dataset.l)}catch(e){}set(b.dataset.l)});set("ar");
 
-// Gentle tilt of the laptop scene with the mouse
-const rig=document.getElementById("rig");
-if(matchMedia("(pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches)
-addEventListener("mousemove",e=>{rig.style.transform=`rotateY(${(e.clientX/innerWidth-.5)*8}deg) rotateX(${(.5-e.clientY/innerHeight)*5}deg)`});
 
-// Prices and payment info (payment method depends on currency: Ziina AED, BaridiMob DZD, bank transfer MAD/USD/EUR; arranged on WhatsApp)
-// Price per 8-session course in each currency, chosen from the visitor's country (Cloudflare's /cdn-cgi/trace). Anyone can switch.
-const PRICE={AED:480,MAD:450,DZD:8000,USD:120,EUR:110},COUNTRY={AE:"AED",MA:"MAD",DZ:"DZD",US:"USD",CA:"USD"},OFFER_PCT=20;
-"AT BE HR CY EE FI FR DE GR IE IT LV LT LU MT NL PT SK SI ES MC SM VA AD ME XK".split(" ").forEach(c=>COUNTRY[c]="EUR");
+// Prices and payment info (payment method depends on currency: Ziina AED, BaridiMob DZD, bank transfer for every other currency; arranged on WhatsApp)
+// Price per 8-session course. AED, MAD, DZD, USD and EUR have their own price; every other currency is the USD price at the day's rate,
+// rounded to a round number. The currency follows the visitor's area: device time zone first, then Cloudflare's /cdn-cgi/trace,
+// then the browser language region.
+const PRICE={AED:480,MAD:450,DZD:8000,USD:120,EUR:110},OFFER_PCT=20;
+// Country to currency (ISO 4217, from datasets/country-codes), written as CURRENCY:country,country
+const COUNTRY={};"EUR:AD,AT,AX,BE,BG,BL,CY,DE,EE,ES,FI,FR,GF,GP,GR,HR,IE,IT,LT,LU,LV,MC,ME,MF,MQ,MT,NL,PM,PT,RE,SI,SK,SM,TF,VA,XK,YT USD:AS,BQ,EC,FM,GU,IO,MH,MP,PA,PR,PW,SV,TC,TL,UM,US,VG,VI AUD:AU,CC,CX,HM,KI,NF,NR,TV XCD:AG,AI,DM,GD,KN,LC,MS,VC XOF:BF,BJ,CI,GW,ML,NE,SN,TG XAF:CF,CG,CM,GA,GQ,TD NZD:CK,NU,NZ,PN,TK GBP:GB,GG,IM,JE DKK:DK,FO,GL NOK:BV,NO,SJ XPF:NC,PF,WF CHF:CH,LI ILS:IL,PS MAD:EH,MA XCG:CW,SX AED:AE AFN:AF ALL:AL AMD:AM AOA:AO ARS:AR AWG:AW AZN:AZ BAM:BA BBD:BB BDT:BD BHD:BH BIF:BI BMD:BM BND:BN BOB:BO BRL:BR BSD:BS BTN:BT BWP:BW BYN:BY BZD:BZ CAD:CA CDF:CD CLP:CL CNY:CN COP:CO CRC:CR CUP:CU CVE:CV CZK:CZ DJF:DJ DOP:DO DZD:DZ EGP:EG ERN:ER ETB:ET FJD:FJ FKP:FK GEL:GE GHS:GH GIP:GI GMD:GM GNF:GN GTQ:GT GYD:GY HKD:HK HNL:HN HTG:HT HUF:HU IDR:ID INR:IN IQD:IQ IRR:IR ISK:IS JMD:JM JOD:JO JPY:JP KES:KE KGS:KG KHR:KH KMF:KM KPW:KP KRW:KR KWD:KW KYD:KY KZT:KZ LAK:LA LBP:LB LKR:LK LRD:LR LSL:LS LYD:LY MDL:MD MGA:MG MKD:MK MMK:MM MNT:MN MOP:MO MRU:MR MUR:MU MVR:MV MWK:MW MXN:MX MYR:MY MZN:MZ NAD:NA NGN:NG NIO:NI NPR:NP OMR:OM PEN:PE PGK:PG PHP:PH PKR:PK PLN:PL PYG:PY QAR:QA RON:RO RSD:RS RUB:RU RWF:RW SAR:SA SBD:SB SCR:SC SDG:SD SEK:SE SGD:SG SHP:SH SLE:SL SOS:SO SRD:SR SSP:SS STN:ST SYP:SY SZL:SZ THB:TH TJS:TJ TMT:TM TND:TN TOP:TO TRY:TR TTD:TT TWD:TW TZS:TZ UAH:UA UGX:UG UYU:UY UZS:UZ VES:VE VND:VN VUV:VU WST:WS YER:YE ZAR:ZA ZMW:ZM ZWG:ZW".split(" ").forEach(g=>{const[c,l]=g.split(":");l.split(",").forEach(a=>COUNTRY[a]=c)});
+// Units per 1 USD on 2026-12-13 (fawazahmed0/currency-api). A visitor who needs one of these gets the day's rate (see useCur)
+const RATE={};"AFN:66.89 ALL:83.09 AMD:359.2 AOA:925.1 ARS:1633 AUD:1.534 AWG:1.79 AZN:1.701 BAM:1.813 BBD:2 BDT:124.8 BHD:0.376 BIF:3017 BMD:1 BND:1.296 BOB:11.91 BRL:5.746 BSD:1 BTN:92.36 BWP:14.35 BYN:3.04 BZD:2.012 CAD:1.437 CDF:2264 CHF:0.8617 CLP:1023 CNY:6.68 COP:3501 CRC:442.8 CUP:24.08 CVE:102.2 CZK:22.71 DJF:178.3 DKK:6.932 DOP:62 EGP:54.02 ERN:15 ETB:161.1 FJD:2.316 FKP:0.7731 GBP:0.7731 GEL:2.585 GHS:11.85 GIP:0.7731 GMD:74.07 GNF:8905 GTQ:7.654 GYD:210 HKD:7.83 HNL:26.93 HTG:131.7 HUF:341.1 IDR:18410 ILS:3.306 INR:92.36 IQD:1511 IRR:2008000 ISK:126.9 JMD:158.8 JOD:0.709 JPY:161.2 KES:130.2 KGS:87.46 KHR:4071 KMF:456.1 KPW:900.1 KRW:1325 KWD:0.3114 KYD:0.8207 KZT:469.5 LAK:22560 LBP:89880 LKR:332.9 LRD:162.3 LSL:17.48 LYD:6.503 MDL:18.53 MGA:4613 MKD:57.1 MMK:2099 MNT:3618 MOP:8.065 MRU:41.02 MUR:46.9 MVR:15.41 MWK:1738 MXN:19.82 MYR:4.173 MZN:63.89 NAD:17.48 NGN:1377 NIO:36.66 NOK:9.946 NPR:147.9 NZD:1.857 OMR:0.3848 PEN:3.477 PGK:4.51 PHP:64.08 PKR:276.3 PLN:4.142 PYG:6277 QAR:3.64 RON:4.952 RSD:109.2 RUB:83.03 RWF:1481 SAR:3.75 SBD:8.171 SCR:14.7 SDG:600.2 SEK:10.45 SGD:1.296 SHP:0.7731 SLE:23.32 SOS:554.1 SRD:37.44 SSP:6048 STN:22.73 SYP:13000 SZL:17.48 THB:34.01 TJS:9.285 TMT:3.507 TND:3.096 TOP:2.467 TRY:51.05 TTD:6.761 TWD:33.06 TZS:2683 UAH:45.34 UGX:4327 UYU:41.47 UZS:12190 VES:937.7 VND:26080 VUV:122.2 WST:2.854 XAF:608.1 XCD:2.702 XCG:1.793 XOF:608.1 XPF:110.6 YER:236.6 ZAR:17.48 ZMW:21.55 ZWG:26.65".split(" ").forEach(g=>{const[c,v]=g.split(":");RATE[c]=+v});
+// Time zone to country (IANA zone.tab, plus the older names some browsers still report), grouped by region
+const TZCC={};"CET:BE Cuba:CU EET:GR EST:PA Egypt:EG Eire:IE GB:GB GB-Eire:GB HST:US Hongkong:HK Iceland:CI Iran:IR Israel:IL Jamaica:JM Japan:JP Kwajalein:MH Libya:LY MET:BE MST:US NZ:NZ NZ-CHAT:NZ Navajo:US PRC:CN Poland:PL Portugal:PT ROC:TW ROK:KR Singapore:SG Turkey:TR W-SU:RU WET:PT|Africa/Abidjan:CI Accra:GH Addis_Ababa:ET Algiers:DZ Asmara:ER Asmera:KE Bamako:ML Bangui:CF Banjul:GM Bissau:GW Blantyre:MW Brazzaville:CG Bujumbura:BI Cairo:EG Casablanca:MA Ceuta:ES Conakry:GN Dakar:SN Dar_es_Salaam:TZ Djibouti:DJ Douala:CM El_Aaiun:EH Freetown:SL Gaborone:BW Harare:ZW Johannesburg:ZA Juba:SS Kampala:UG Khartoum:SD Kigali:RW Kinshasa:CD Lagos:NG Libreville:GA Lome:TG Luanda:AO Lubumbashi:CD Lusaka:ZM Malabo:GQ Maputo:MZ Maseru:LS Mbabane:SZ Mogadishu:SO Monrovia:LR Nairobi:KE Ndjamena:TD Niamey:NE Nouakchott:MR Ouagadougou:BF Porto-Novo:BJ Sao_Tome:ST Timbuktu:CI Tripoli:LY Tunis:TN Windhoek:NA|America/Adak:US Anchorage:US Anguilla:AI Antigua:AG Araguaina:BR Argentina/Buenos_Aires:AR Argentina/Catamarca:AR Argentina/ComodRivadavia:AR Argentina/Cordoba:AR Argentina/Jujuy:AR Argentina/La_Rioja:AR Argentina/Mendoza:AR Argentina/Rio_Gallegos:AR Argentina/Salta:AR Argentina/San_Juan:AR Argentina/San_Luis:AR Argentina/Tucuman:AR Argentina/Ushuaia:AR Aruba:AW Asuncion:PY Atikokan:CA Atka:US Bahia:BR Bahia_Banderas:MX Barbados:BB Belem:BR Belize:BZ Blanc-Sablon:CA Boa_Vista:BR Bogota:CO Boise:US Buenos_Aires:AR Cambridge_Bay:CA Campo_Grande:BR Cancun:MX Caracas:VE Catamarca:AR Cayenne:GF Cayman:KY Chicago:US Chihuahua:MX Ciudad_Juarez:MX Coral_Harbour:PA Cordoba:AR Costa_Rica:CR Coyhaique:CL Creston:CA Cuiaba:BR Curacao:CW Danmarkshavn:GL Dawson:CA Dawson_Creek:CA Denver:US Detroit:US Dominica:DM Edmonton:CA Eirunepe:BR El_Salvador:SV Ensenada:MX Fort_Nelson:CA Fort_Wayne:US Fortaleza:BR Glace_Bay:CA Godthab:GL Goose_Bay:CA Grand_Turk:TC Grenada:GD Guadeloupe:GP Guatemala:GT Guayaquil:EC Guyana:GY Halifax:CA Havana:CU Hermosillo:MX Indiana/Indianapolis:US Indiana/Knox:US Indiana/Marengo:US Indiana/Petersburg:US Indiana/Tell_City:US Indiana/Vevay:US Indiana/Vincennes:US Indiana/Winamac:US Indianapolis:US Inuvik:CA Iqaluit:CA Jamaica:JM Jujuy:AR Juneau:US Kentucky/Louisville:US Kentucky/Monticello:US Knox_IN:US Kralendijk:BQ La_Paz:BO Lima:PE Los_Angeles:US Louisville:US Lower_Princes:SX Maceio:BR Managua:NI Manaus:BR Marigot:MF Martinique:MQ Matamoros:MX Mazatlan:MX Mendoza:AR Menominee:US Merida:MX Metlakatla:US Mexico_City:MX Miquelon:PM Moncton:CA Monterrey:MX Montevideo:UY Montreal:CA Montserrat:MS Nassau:BS New_York:US Nipigon:CA Nome:US Noronha:BR North_Dakota/Beulah:US North_Dakota/Center:US North_Dakota/New_Salem:US Nuuk:GL Ojinaga:MX Panama:PA Pangnirtung:CA Paramaribo:SR Phoenix:US Port-au-Prince:HT Port_of_Spain:TT Porto_Acre:BR Porto_Velho:BR Puerto_Rico:PR Punta_Arenas:CL Rainy_River:CA Rankin_Inlet:CA Recife:BR Regina:CA Resolute:CA Rio_Branco:BR Rosario:AR Santa_Isabel:MX Santarem:BR Santiago:CL Santo_Domingo:DO Sao_Paulo:BR Scoresbysund:GL Shiprock:US Sitka:US St_Barthelemy:BL St_Johns:CA St_Kitts:KN St_Lucia:LC St_Thomas:VI St_Vincent:VC Swift_Current:CA Tegucigalpa:HN Thule:GL Thunder_Bay:CA Tijuana:MX Toronto:CA Tortola:VG Vancouver:CA Virgin:PR Whitehorse:CA Winnipeg:CA Yakutat:US Yellowknife:CA|Antarctica/Casey:AQ Davis:AQ DumontDUrville:AQ Macquarie:AU Mawson:AQ McMurdo:AQ Palmer:AQ Rothera:AQ South_Pole:NZ Syowa:AQ Troll:AQ Vostok:AQ|Arctic/Longyearbyen:SJ|Asia/Aden:YE Almaty:KZ Amman:JO Anadyr:RU Aqtau:KZ Aqtobe:KZ Ashgabat:TM Ashkhabad:TM Atyrau:KZ Baghdad:IQ Bahrain:BH Baku:AZ Bangkok:TH Barnaul:RU Beirut:LB Bishkek:KG Brunei:BN Calcutta:IN Chita:RU Choibalsan:MN Chongqing:CN Chungking:CN Colombo:LK Dacca:BD Damascus:SY Dhaka:BD Dili:TL Dubai:AE Dushanbe:TJ Famagusta:CY Gaza:PS Harbin:CN Hebron:PS Ho_Chi_Minh:VN Hong_Kong:HK Hovd:MN Irkutsk:RU Istanbul:TR Jakarta:ID Jayapura:ID Jerusalem:IL Kabul:AF Kamchatka:RU Karachi:PK Kashgar:CN Kathmandu:NP Katmandu:NP Khandyga:RU Kolkata:IN Krasnoyarsk:RU Kuala_Lumpur:MY Kuching:MY Kuwait:KW Macao:MO Macau:MO Magadan:RU Makassar:ID Manila:PH Muscat:OM Nicosia:CY Novokuznetsk:RU Novosibirsk:RU Omsk:RU Oral:KZ Phnom_Penh:KH Pontianak:ID Pyongyang:KP Qatar:QA Qostanay:KZ Qyzylorda:KZ Rangoon:MM Riyadh:SA Saigon:VN Sakhalin:RU Samarkand:UZ Seoul:KR Shanghai:CN Singapore:SG Srednekolymsk:RU Taipei:TW Tashkent:UZ Tbilisi:GE Tehran:IR Tel_Aviv:IL Thimbu:BT Thimphu:BT Tokyo:JP Tomsk:RU Ujung_Pandang:ID Ulaanbaatar:MN Ulan_Bator:MN Urumqi:CN Ust-Nera:RU Vientiane:LA Vladivostok:RU Yakutsk:RU Yangon:MM Yekaterinburg:RU Yerevan:AM|Atlantic/Azores:PT Bermuda:BM Canary:ES Cape_Verde:CV Faeroe:FO Faroe:FO Jan_Mayen:DE Madeira:PT Reykjavik:IS South_Georgia:GS St_Helena:SH Stanley:FK|Australia/ACT:AU Adelaide:AU Brisbane:AU Broken_Hill:AU Canberra:AU Currie:AU Darwin:AU Eucla:AU Hobart:AU LHI:AU Lindeman:AU Lord_Howe:AU Melbourne:AU NSW:AU North:AU Perth:AU Queensland:AU South:AU Sydney:AU Tasmania:AU Victoria:AU West:AU Yancowinna:AU|Brazil/Acre:BR DeNoronha:BR East:BR West:BR|Canada/Atlantic:CA Central:CA Eastern:CA Mountain:CA Newfoundland:CA Pacific:CA Saskatchewan:CA Yukon:CA|Chile/Continental:CL EasterIsland:CL|Europe/Amsterdam:NL Andorra:AD Astrakhan:RU Athens:GR Belfast:GB Belgrade:RS Berlin:DE Bratislava:SK Brussels:BE Bucharest:RO Budapest:HU Busingen:DE Chisinau:MD Copenhagen:DK Dublin:IE Gibraltar:GI Guernsey:GG Helsinki:FI Isle_of_Man:IM Istanbul:TR Jersey:JE Kaliningrad:RU Kiev:UA Kirov:RU Kyiv:UA Lisbon:PT Ljubljana:SI London:GB Luxembourg:LU Madrid:ES Malta:MT Mariehamn:AX Minsk:BY Monaco:MC Moscow:RU Nicosia:CY Oslo:NO Paris:FR Podgorica:ME Prague:CZ Riga:LV Rome:IT Samara:RU San_Marino:SM Sarajevo:BA Saratov:RU Simferopol:UA Skopje:MK Sofia:BG Stockholm:SE Tallinn:EE Tirane:AL Tiraspol:MD Ulyanovsk:RU Uzhgorod:UA Vaduz:LI Vatican:VA Vienna:AT Vilnius:LT Volgograd:RU Warsaw:PL Zagreb:HR Zaporozhye:UA Zurich:CH|Indian/Antananarivo:MG Chagos:IO Christmas:CX Cocos:CC Comoro:KM Kerguelen:TF Mahe:SC Maldives:MV Mauritius:MU Mayotte:YT Reunion:RE|Mexico/BajaNorte:MX BajaSur:MX General:MX|Pacific/Apia:WS Auckland:NZ Bougainville:PG Chatham:NZ Chuuk:FM Easter:CL Efate:VU Enderbury:KI Fakaofo:TK Fiji:FJ Funafuti:TV Galapagos:EC Gambier:PF Guadalcanal:SB Guam:GU Honolulu:US Johnston:US Kanton:KI Kiritimati:KI Kosrae:FM Kwajalein:MH Majuro:MH Marquesas:PF Midway:UM Nauru:NR Niue:NU Norfolk:NF Noumea:NC Pago_Pago:AS Palau:PW Pitcairn:PN Pohnpei:FM Ponape:SB Port_Moresby:PG Rarotonga:CK Saipan:MP Samoa:AS Tahiti:PF Tarawa:KI Tongatapu:TO Truk:PG Wake:UM Wallis:WF Yap:PG|US/Alaska:US Aleutian:US Arizona:US Central:US East-Indiana:US Eastern:US Hawaii:US Indiana-Starke:US Michigan:US Mountain:US Pacific:US Samoa:AS".split("|").forEach(g=>{const i=g.indexOf("/"),r=i<0?"":g.slice(0,i+1);g.slice(i+1).split(" ").forEach(e=>{const[z,c]=e.split(":");TZCC[r+z]=c})});
+// Converted prices are rounded: whole units under 100, steps of 5 under 1,000, then two significant figures in half steps (4,800, 18,000, 185,000)
+const nice=v=>{if(v<100)return Math.round(v);const s=10**(Math.floor(Math.log10(v))-1)/2;return Math.round(v/s)*s};
+function priceOf(c){return PRICE[c]||(RATE[c]?nice(PRICE.USD*RATE[c]):0)}
 const PI={
- ar:{h:"الأسعار والدفع",n:"٨ حصص مباشرة",c:["الإنجليزية","الفرنسية","العربية"],pay:{AED:"الدفع عبر زينة (Ziina).",MAD:"الدفع عن طريق تحويل بنكي.",DZD:"الدفع عبر بريدي موب (BaridiMob).",USD:"الدفع عن طريق تحويل بنكي.",EUR:"الدفع عن طريق تحويل بنكي."},note:"راسلنا على واتساب لنحجز لك مكانك ونرسل لك التفاصيل.",cur:"العملة:",names:{AED:"درهم إماراتي",MAD:"درهم مغربي",DZD:"دينار جزائري",USD:"دولار",EUR:"يورو"},loc:"ar-AE"},
- fr:{h:"Tarifs et paiement",n:"8 séances en direct",c:["Anglais","Français","Arabe"],pay:{AED:"Paiement via Ziina.",MAD:"Paiement par virement bancaire.",DZD:"Paiement via BaridiMob.",USD:"Paiement par virement bancaire.",EUR:"Paiement par virement bancaire."},note:"Écrivez-nous sur WhatsApp pour réserver votre place et recevoir les détails.",cur:"Devise :",names:{AED:"AED",MAD:"MAD",DZD:"DZD",USD:"USD",EUR:"EUR"},loc:"fr-FR"},
- en:{h:"Prices and payment",n:"8 live sessions",c:["English","French","Arabic"],pay:{AED:"Payment through Ziina.",MAD:"Payment by bank transfer.",DZD:"Payment through BaridiMob.",USD:"Payment by bank transfer.",EUR:"Payment by bank transfer."},note:"Message us on WhatsApp to reserve your place and get the details.",cur:"Currency:",names:{AED:"AED",MAD:"MAD",DZD:"DZD",USD:"USD",EUR:"EUR"},loc:"en-AE"}};
-let CUR="AED";
-try{const m=localStorage.getItem("warcha-cur");if(PRICE[m])CUR=m}catch(e){}
-const money=(n,l,c)=>new Intl.NumberFormat(PI[l].loc,{style:"currency",currency:c,maximumFractionDigits:0}).format(n);
-function payRender(){const l=document.documentElement.lang,p=PI[l]||PI.ar,on=Date.now()<END,base=PRICE[CUR],fin=Math.round(base*(100-OFFER_PCT))/100;
+ ar:{h:"الأسعار والدفع",n:"8 حصص مباشرة",c:["الإنجليزية","الفرنسية","العربية"],pay:{AED:"الدفع عبر زينة (Ziina).",MAD:"الدفع عن طريق تحويل بنكي.",DZD:"الدفع عبر بريدي موب (BaridiMob).",USD:"الدفع عن طريق تحويل بنكي.",EUR:"الدفع عن طريق تحويل بنكي."},note:"راسلنا على واتساب لنحجز لك مكانك ونرسل لك التفاصيل.",loc:"ar-AE"},
+ fr:{h:"Tarifs et paiement",n:"8 séances en direct",c:["Anglais","Français","Arabe"],pay:{AED:"Paiement via Ziina.",MAD:"Paiement par virement bancaire.",DZD:"Paiement via BaridiMob.",USD:"Paiement par virement bancaire.",EUR:"Paiement par virement bancaire."},note:"Écrivez-nous sur WhatsApp pour réserver votre place et recevoir les détails.",loc:"fr-FR"},
+ en:{h:"Prices and payment",n:"8 live sessions",c:["English","French","Arabic"],pay:{AED:"Payment through Ziina.",MAD:"Payment by bank transfer.",DZD:"Payment through BaridiMob.",USD:"Payment by bank transfer.",EUR:"Payment by bank transfer."},note:"Message us on WhatsApp to reserve your place and get the details.",loc:"en-AE"}};
+let CUR="AED",CUR_KNOWN=false;
+const tzCur=()=>{let z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}return COUNTRY[TZCC[z]]||""};
+// Switch to a currency we can price; for a converted one, fetch the day's rate (the snapshot above stays if that fails)
+function useCur(c){if(!c||!priceOf(c))return false;CUR=c;
+ if(!PRICE[c])fetch("https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json").then(r=>r.json()).then(d=>{const v=d&&d.usd&&d.usd[c.toLowerCase()];if(v>0&&c===CUR){RATE[c]=v;payRender()}}).catch(()=>{});
+ return true}
+const langCur=()=>{for(const t of navigator.languages||[navigator.language||""]){const c=COUNTRY[(String(t).split("-")[1]||"").toUpperCase()];if(c)return c}return ""};
+CUR_KNOWN=useCur(tzCur());if(!CUR_KNOWN)useCur(langCur());
+const money=(n,l,c)=>new Intl.NumberFormat(PI[l].loc,{style:"currency",currency:c,maximumFractionDigits:0,numberingSystem:"latn"}).format(n);
+function payRender(){const l=document.documentElement.lang,p=PI[l]||PI.ar,on=Date.now()<END,base=priceOf(CUR),fin=Math.round(base*(100-OFFER_PCT))/100;
  document.getElementById("pay-h").textContent=p.h;
- const cu=document.getElementById("pay-curs");cu.innerHTML="<span></span>"+Object.keys(PRICE).map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===CUR}">${p.names[c]}</button>`).join("");
- cu.firstChild.textContent=p.cur;
- cu.querySelectorAll("button").forEach(b=>b.onclick=()=>{CUR=b.dataset.c;try{localStorage.setItem("warcha-cur",CUR)}catch(e){}payRender()});
  document.getElementById("pay-opts").innerHTML=p.c.map(n=>`<div class="opt"><b>${n}</b><small>${p.n}</small><span class="pr">${on?`<s>${money(base,l,CUR)}</s>`:""}${money(on?fin:base,l,CUR)}</span></div>`).join("");
- document.getElementById("pay-note").textContent=p.pay[CUR]+" "+p.note;renderCourses()}
+ document.getElementById("pay-note").textContent=(p.pay[CUR]||p.pay.USD)+" "+p.note;renderCourses()}
 
 // Live courses (managed from /admin.html). If the list cannot load, the three starter courses are shown.
-const CT={ar:{enroll:"سجّل في هذه الدورة",full:"المقاعد مكتملة",fulltag:"مكتملة",sess:"حصص",min:"دقيقة",from:"السعر",empty:"لا توجد دورات حاليًا. عد قريبًا.",lv:{beginner:"مبتدئ",intermediate:"متوسط",advanced:"متقدم",all:"كل المستويات"}},
-fr:{enroll:"S’inscrire à ce cours",full:"Complet",fulltag:"Complet",sess:"séances",min:"min",from:"Tarif",empty:"Aucun cours pour le moment. Revenez bientôt.",lv:{beginner:"Débutant",intermediate:"Intermédiaire",advanced:"Avancé",all:"Tous niveaux"}},
-en:{enroll:"Enrol in this course",full:"Full",fulltag:"Full",sess:"sessions",min:"min",from:"Price",empty:"No courses right now. Please check back soon.",lv:{beginner:"Beginner",intermediate:"Intermediate",advanced:"Advanced",all:"All levels"}}};
+const CT={ar:{listen:"استمع",enroll:"سجّل في هذه الدورة",full:"المقاعد مكتملة",fulltag:"مكتملة",sess:"حصص",min:"دقيقة",empty:"لا توجد دورات حاليًا. عد قريبًا.",lv:{beginner:"مبتدئ",intermediate:"متوسط",advanced:"متقدم",all:"كل المستويات"}},
+fr:{listen:"Écouter",enroll:"S’inscrire à ce cours",full:"Complet",fulltag:"Complet",sess:"séances",min:"min",empty:"Aucun cours pour le moment. Revenez bientôt.",lv:{beginner:"Débutant",intermediate:"Intermédiaire",advanced:"Avancé",all:"Tous niveaux"}},
+en:{listen:"Listen",enroll:"Enrol in this course",full:"Full",fulltag:"Full",sess:"sessions",min:"min",empty:"No courses right now. Please check back soon.",lv:{beginner:"Beginner",intermediate:"Intermediate",advanced:"Advanced",all:"All levels"}}};
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeImg=u=>/^(data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+|https:\/\/[^\s"'<>]+)$/.test(u||"");
 const pick=(o,l)=>o&&(o[l]||o.en||o.fr||o.ar)||"";
+// the language the picked text is actually in, so a fallback title is read with the right voice
+const pickLang=(o,l)=>o&&!o[l]&&["en","fr","ar"].find(k=>o[k])||l;
+// Greeting per course language. The admin form stores en, fr or ar, so other languages are recognised by the course title
+const GREET={en:"Hello",fr:"Bonjour",ar:"مرحباً",la:"Salve"},BYNAME={latin:"la",latine:"la","اللاتينية":"la"};
+const courseLang=c=>{for(const l of ["en","fr","ar"]){const n=String((c.title||{})[l]||"").trim().toLowerCase();if(BYNAME[n])return BYNAME[n]}return c.lang||""};
+// What you will say in class, per course language, for the line of words under each course. To be checked by the teacher
+const SAYS={en:["How are you?","Nice to meet you","Could you say that again?","See you next week","Thank you","Sorry, I’m late"],
+fr:["Ça va\u00a0?","Enchanté","Vous pouvez répéter\u00a0?","À la semaine prochaine","Merci","Désolé, je suis en retard"],
+ar:["كيف حالك؟","تشرّفنا","هل يمكنك أن تعيد؟","أراك الأسبوع القادم","شكراً","آسف على التأخير"],
+la:["Quid agis?","Bene, gratias","Iterum, quaeso","Gratias tibi ago","Ignosce, sero venio","Vale"]};
+const words=l=>{const w=SAYS[l];if(!w)return"";const ph=(l==="ar"?w.slice().reverse():w).map(p=>`<span lang="${l}"${l==="ar"?' dir="rtl"':""}>${esc(p)}</span>`).join(""),c=`<span class="bc">${ph}</span>`;
+ return `<div class="bw" data-l="${l}" aria-hidden="true"><div class="bt">${c+c}</div><div class="bi"><div class="bt">${c+c}</div></div></div>`};
+const CHEV='<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+// One row: greeting, name and details, price, and the part that opens (what the course is, and the enrol button)
+const lrow=(i,im,il,name,nl,meta,pr,body)=>`<article class="lr"><div class="im" lang="${esc(il)}">${im}</div><div class="nm"><h3 lang="${esc(nl)}"><button class="tg" type="button" aria-expanded="false" aria-controls="cm${i}">${name}<svg class="pc" aria-hidden="true"><path pathLength="1"/></svg></button></h3>${meta}</div>${pr}${CHEV}${words(il)}<div class="more" id="cm${i}"><div>${body}</div></div></article>`;
 function renderCourses(){const l=document.documentElement.lang,t=T[l],g=document.getElementById("courses"),em=document.getElementById("cempty");
- if(!g)return;const po=document.getElementById("pay-opts");if(po)po.hidden=!!DATA;
- if(!DATA){g.className="three";em.hidden=true;
-  g.innerHTML=t.c.map((c,i)=>`<a class="course" href="${wa(t.msgc.replace("{c}",c[0]))}"><div class="hello" lang="${HELLO[i][1]}" dir="auto">${HELLO[i][0]}</div><h3>${c[0]}</h3><p>${c[1]}</p><span>${t.ask}</span></a>`).join("");return}
- const k=CT[l]||CT.ar;g.className="grid";em.hidden=DATA.length>0;em.textContent=k.empty;
- const on=Date.now()<END,base=typeof PRICE!=="undefined"?PRICE[CUR]:0,fin=Math.round(base*(100-OFFER_PCT))/100;
- const pr=base?`<div class="pr1">${k.from}: ${on?`<s>${money(base,l,CUR)}</s>`:""}${money(on?fin:base,l,CUR)}</div>`:"";
- g.innerHTML=DATA.map(c=>{const ti=pick(c.title,l),full=c.status==="full",sch=pick(c.schedule,l);
-  const hello={en:"Hello",fr:"Bonjour",ar:"مرحباً"}[c.lang]||"";
-  return `<article class="cc">${full?`<span class="st">${k.fulltag}</span>`:""}<div class="im" lang="${esc(c.lang)}" dir="auto">${safeImg(c.image)?`<img src="${esc(c.image)}" alt="">`:esc(hello)}</div><div class="bd"><h3>${esc(ti)}</h3><div class="tags"><span>${k.lv[c.level]||""}</span><span>${c.sessions} ${k.sess}</span><span>${c.minutes} ${k.min}</span></div><p>${esc(pick(c.desc,l))}</p>${sch?`<div class="meta">${esc(sch)}</div>`:""}${pr}<a class="go" ${full?'aria-disabled="true"':""} href="${full?"#":wa(t.msgc.replace("{c}",ti))}">${full?k.full:k.enroll}</a></div></article>`}).join("")}
+ if(!g)return;const k=CT[l]||CT.ar,on=Date.now()<END,base=priceOf(CUR),fin=Math.round(base*(100-OFFER_PCT))/100;
+ const pr=base?`<div class="pr1">${on?`<s>${money(base,l,CUR)}</s>`:""}<b>${money(on?fin:base,l,CUR)}</b></div>`:"";
+ const po=document.getElementById("pay-opts");if(po)po.hidden=!!pr; // the rows carry the prices
+ if(!DATA){em.hidden=true;
+  g.innerHTML=t.c.map((c,i)=>lrow(i,greet(HELLO[i][1],HELLO[i][0],k),HELLO[i][1],esc(c[0]),l,`<p class="meta">${esc((PI[l]||PI.ar).n)}</p>`,pr,
+   `<p>${esc(c[1])}</p><a class="go" href="${wa(t.msgc.replace("{c}",c[0]))}">${t.ask}</a>`)).join("");reveal();rings();lit();return}
+ em.hidden=DATA.length>0;em.textContent=k.empty;
+ g.innerHTML=DATA.map((c,i)=>{const ti=pick(c.title,l),full=c.status==="full",sch=pick(c.schedule,l),cl=courseLang(c),hello=GREET[cl]||"";
+  const im=safeImg(c.image)?`<img src="${esc(c.image)}" alt="">`:hello?greet(cl,hello,k):"";
+  const meta=`<p class="meta">${[k.lv[c.level],c.sessions&&c.sessions+" "+k.sess,c.minutes&&c.minutes+" "+k.min].filter(Boolean).map(esc).join(" · ")}${full?`<span class="full">${k.fulltag}</span>`:""}</p>`;
+  const body=`<p lang="${pickLang(c.desc,l)}">${esc(pick(c.desc,l))}</p>${sch?`<p class="meta">${esc(sch)}</p>`:""}${full?`<span class="go off">${k.full}</span>`:`<a class="go" href="${wa(t.msgc.replace("{c}",ti))}">${k.enroll}</a>`}`;
+  return lrow(i,im,cl,esc(ti),pickLang(c.title,l),meta,pr,body)}).join("");reveal();rings();lit()}
+// The card crossing the middle of the screen inks its line of words (see bw)
+const litIO=window.IntersectionObserver&&new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("lit",e.isIntersecting)),{rootMargin:"-49% 0px -50% 0px"});
+function lit(){if(litIO){litIO.disconnect();document.querySelectorAll(".lr").forEach(r=>litIO.observe(r))}}
+// The pen's loop around a course name, drawn at the name's real size so the line keeps one weight (a stretched drawing would not)
+function rings(){document.querySelectorAll(".pc").forEach(v=>{const r=v.getBoundingClientRect(),w=Math.round(r.width),h=Math.round(r.height);if(!w||!h)return;
+ v.setAttribute("viewBox",`0 0 ${w} ${h}`);v.firstElementChild.setAttribute("d",`M${w*.14} ${h*.1}C${w*.52} ${-h*.1} ${w*.98} ${h*.02} ${w*.99} ${h*.48}C${w} ${h*.97} ${w*.3} ${h*1.05} ${w*.05} ${h*.76}C${-w*.04} ${h*.5} ${w*.08} ${h*.08} ${w*.38} ${h*.05}`)})}
+{let rz=0;addEventListener("resize",()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(rings)});if(document.fonts)document.fonts.ready.then(rings)}
+// A teacher's correction is written from the start of the word it corrects; when that word ends a line on a narrow screen and the
+// correction is longer, it would run off the edge, so it hangs from the word's end instead
+function insFit(){const W=document.documentElement.clientWidth;document.querySelectorAll(".hes ins,.hl ins").forEach(e=>{e.classList.remove("end");const r=e.getBoundingClientRect();if(r.width&&(r.right>W-12||r.left<12))e.classList.add("end")})}
+{let rz=0;addEventListener("resize",()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(insFit)});if(document.fonts)document.fonts.ready.then(insFit)}
+// Tap a row to open it (one at a time); links and the listen button keep their own job
+document.getElementById("courses").addEventListener("click",e=>{if(e.target.closest("a,.say"))return;const r=e.target.closest(".lr");if(!r)return;
+ const o=!r.classList.contains("open");r.parentNode.querySelectorAll(".lr.open").forEach(x=>{x.classList.remove("open");x.querySelector(".tg").setAttribute("aria-expanded","false")});
+ r.classList.toggle("open",o);r.querySelector(".tg").setAttribute("aria-expanded",o)});
 fetch(API+"/courses").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(Array.isArray(d)){DATA=d;renderCourses()}}).catch(()=>{});
 
 // Testimonials (managed from /admin.html): photo, words and voice note. The section stays hidden until there is one.
@@ -422,9 +848,158 @@ function renderVoices(){const l=document.documentElement.lang,s=document.getElem
  document.getElementById("vgrid").innerHTML=VD.map(t=>{const q=pick(t.quote,l),r=pick(t.role,l);
   return `<article class="vc"><div class="who">${MID.test(t.image)?`<img loading="lazy" decoding="async" width="64" height="64" alt="" src="${esc(API+"/media/"+t.image)}">`:`<div class="ph0"></div>`}<div><b dir="auto">${esc(t.name)}</b>${r?`<small dir="auto">${esc(r)}</small>`:""}</div></div>${q?`<blockquote dir="auto">${esc(q)}</blockquote>`:""}${MID.test(t.audio)?`<audio controls preload="none" aria-label="${esc((VO[l]||VO.ar).pl+": "+t.name)}" src="${esc(API+"/media/"+t.audio)}"></audio>`:""}</article>`}).join("")}
 fetch(API+"/testimonials").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(Array.isArray(d)){VD=d;renderVoices()}}).catch(()=>{});
-const _set=set;set=function(l){_set(l);payRender();renderVoices()};
+const _set=set;set=function(l){_set(l);payRender();renderVoices();if(window.ckRender)ckRender();if(window.hiLabel)hiLabel()};
 (function(){const q=new URLSearchParams(location.search).get("l");let sv="";try{sv=localStorage.getItem("warcha-lang")||""}catch(e){}const l=["ar","fr","en"].includes(q)?q:sv;if(["ar","fr","en"].includes(l))set(l);else payRender()})();
-// Pick the currency from the visitor's country, unless they already chose one
-(function(){try{if(localStorage.getItem("warcha-cur"))return}catch(e){}
- fetch("/cdn-cgi/trace").then(r=>r.text()).then(t=>{const m=t.match(/^loc=([A-Z]{2})/m);CUR=COUNTRY[m&&m[1]]||"AED";payRender()}).catch(()=>{})})();
+// the thumb only animates after the first paint, so it does not slide in on load
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelector(".langs").classList.add("ready")));
+// Time zone gave no answer and nothing was chosen: ask Cloudflare for the visitor's country (live site only)
+if(!CUR_KNOWN)fetch("/cdn-cgi/trace").then(r=>r.ok?r.text():"").then(t=>{const m=t.match(/^loc=([A-Z]{2})/m),c=m&&COUNTRY[m[1]];if(c&&c!==CUR&&useCur(c))payRender()}).catch(()=>{});
+// The WhatsApp bar (phones) shows only while neither the hero's main button nor the closing one is on screen.
+// It waits a moment before changing, so a button lingering at the screen edge doesn't make it flicker
+(function(){const f=document.querySelector(".wafab"),b=document.querySelector(".acts .btn");if(!f)return;
+ if(!window.IntersectionObserver||!b){f.classList.add("on");return}
+ let tm=0;const seen=new Set(),o=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));clearTimeout(tm);tm=setTimeout(()=>f.classList.toggle("on",!seen.size),140)});
+ [b,document.querySelector(".end"),document.querySelector("footer")].forEach(x=>x&&o.observe(x))})();
+// Scroll reveal (desktop only, see CSS): each group shows once as it enters the viewport
+function reveal(){if(!window.IntersectionObserver)return;
+ const o=reveal.o||(reveal.o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}),{rootMargin:"0px 0px -32px 0px"}));
+ document.documentElement.classList.add("rv");
+ [["main section>h2",0],[".lr",1],[".opt",1],[".strip",0],[".chk",0],["#how li",1],[".member>div",0],[".end>*",1],[".vc",1]].forEach(([q,st])=>
+  document.querySelectorAll(q).forEach((el,i)=>{if("rv"in el.dataset)return;el.dataset.rv="";if(st)el.style.setProperty("--d",Math.min(i,5));o.observe(el)}))}
+reveal();
+// The hesitant line on its plum screen (see why): while the screen holds still, the scroll crosses out each pause in reading order,
+// strikes "go" and writes "went" above it; scrolling back undoes it. With reduced motion the line is shown corrected and nothing holds
+(function(){const s=document.getElementById("why"),w=document.getElementById("hes");if(!s||!w)return;
+ window.hesRun=()=>{};if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ s.classList.add("scrub");let raf=0;
+ const run=window.hesRun=()=>{raf=0;const r=s.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  const held=r.height>innerHeight*1.2,p=Math.min(1,Math.max(0,held?-r.top/(r.height-innerHeight):(innerHeight*.85-w.getBoundingClientRect().top)/(innerHeight*.5))),ms=w.querySelectorAll(".f,del"),sl=.8/ms.length;
+  ms.forEach((m,i)=>{const t=Math.min(1,Math.max(0,(p-.08-i*sl)/(sl*.8)));
+   if(m.tagName==="DEL"){m.style.setProperty("--k",Math.min(1,t/.45).toFixed(3));m.nextElementSibling.style.setProperty("--w",Math.max(0,(t-.5)/.5).toFixed(3))}
+   else m.style.setProperty("--k",t.toFixed(3))})};
+ addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(run)},{passive:true});addEventListener("resize",run);run()})();
+// The enrol button darkens the moment it is pressed, and lets go when the finger lifts or the page starts scrolling instead
+document.addEventListener("pointerdown",e=>{const g=e.target.closest(".go:not(.off)");if(!g)return;g.classList.add("press");const off=()=>{g.classList.remove("press");removeEventListener("pointerup",off);removeEventListener("pointercancel",off)};addEventListener("pointerup",off);addEventListener("pointercancel",off)},{passive:true});
+// The photo strip slides from right to left on its own, for ever, in every language. The photos sit in a track that is repeated (the copies
+// are hidden from screen readers) and moved with a transform, so it never reaches an end and never jumps. A mouse or a finger can grab it,
+// drag it either way and fling it: it glides, slows, and eases back into its drift. It slows under a mouse pointer, glides to a stop while it
+// has keyboard focus (the arrow keys move it), while the pause button is pressed, and for people who ask for less motion; it sleeps off screen.
+(function(){const s=document.getElementById("strip"),pr=document.querySelector(".prog"),pp=document.getElementById("pp");if(!s||!pr)return;
+ const tr=document.createElement("div");tr.className="track";tr.append(...s.children);s.append(tr);
+ const n=tr.children.length,orig=[...tr.children];
+ const copy=()=>orig.forEach(f=>{const c=f.cloneNode(true);c.setAttribute("aria-hidden","true");c.querySelectorAll("img").forEach(i=>{i.alt="";i.removeAttribute("data-a")});tr.append(c)});copy();
+ const calm=matchMedia("(prefers-reduced-motion: reduce)");
+ // x: how far the track has moved left, kept within one set; v: its speed in px/s (positive = photos moving left)
+ let setW=1,x=0,v=0,p0=0,over=false,stop=false,press=false,drag=null,moved=false,wheelT=-1e9,raf=0,last=0,cs=[],cj=-1;
+ // the photo nearest the middle of the view is in colour: the same photo in every copy, so the loop never shows a change
+ const mark=()=>{const m=x+s.clientWidth/2;let bi=0,bd=1e9;cs.forEach((c,i)=>{const d=Math.abs(c-m);if(d<bd){bd=d;bi=i}});const j=bi%n;
+  if(j!==cj){cj=j;[...tr.children].forEach((f,i)=>f.classList.toggle("c",i%n===j))}};
+ const cruise=()=>s.clientHeight*.08;
+ const draw=()=>{x=((x%setW)+setW)%setW;tr.style.transform=`translate3d(${-x}px,0,0)`;
+  const w=Math.min(1,s.clientWidth/setW),f=((x+p0)%setW)/setW;pr.style.setProperty("--w",w*100+"%");pr.style.setProperty("--x",f/w*100+"%");pr.style.setProperty("--x2",(f-1)/w*100+"%");mark()};
+ const up=()=>{const w0=setW;setW=tr.children[n].offsetLeft-tr.children[0].offsetLeft||1;
+  while(tr.children.length<n*6&&tr.scrollWidth<setW+s.clientWidth+2)copy(); // very wide screens: enough copies to fill the view
+  p0=s.parentElement.getBoundingClientRect().left-s.getBoundingClientRect().left; // where the page column starts
+  const o=tr.children[0].offsetLeft;cs=[...tr.children].map(f=>f.offsetWidth?f.offsetLeft-o+f.offsetWidth/2:-1e9);
+  if(w0===1)x=setW-p0;else if(w0!==setW)x*=setW/w0;draw()};
+ const tick=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;
+  if(!drag){const wheel=t-wheelT<200,tgt=wheel||press||calm.matches||stop||s.matches(":focus-visible")?0:over?cruise()*.3:cruise();
+   if(wheel)v=0;else v+=(tgt-v)*(1-Math.exp(-dt/(press?.12:.6)));x+=v*dt;draw()}
+  raf=requestAnimationFrame(tick)};
+ new IntersectionObserver(([e])=>{cancelAnimationFrame(raf);if(e.isIntersecting){last=performance.now();raf=requestAnimationFrame(tick)}}).observe(s);
+ addEventListener("resize",up);
+ s.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")over=true});
+ s.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")over=false});
+ // grab: a press slows it at once; moving sideways takes hold of it. A vertical swipe is left to the page (touch-action: pan-y)
+ s.addEventListener("pointerdown",e=>{if(e.button)return;press=true;moved=false;drag={id:e.pointerId,cx:e.clientX,on:false,pts:[]};s.setPointerCapture(e.pointerId)});
+ s.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id)return;
+  if(!drag.on){if(Math.abs(e.clientX-drag.cx)<4)return;drag.on=moved=true;drag.cx=e.clientX;drag.x0=x;v=0;s.classList.add("drag")}
+  const u=drag.x0-(e.clientX-drag.cx);x=u;draw();drag.pts.push([e.timeStamp,u]);while(drag.pts.length>2&&e.timeStamp-drag.pts[0][0]>100)drag.pts.shift()});
+ const end=e=>{if(!drag||e.pointerId!==drag.id)return;
+  if(drag.on){const p=drag.pts,a=p[0],z=p[p.length-1];v=p.length>1&&e.timeStamp-z[0]<80&&z[0]>a[0]?Math.max(-4000,Math.min(4000,(z[1]-a[1])/(z[0]-a[0])*1000)):0;s.classList.remove("drag")}
+  drag=null;press=false};
+ s.addEventListener("pointerup",end);s.addEventListener("pointercancel",end);
+ s.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation()}},true);
+ s.addEventListener("dragstart",e=>e.preventDefault());
+ // a trackpad's sideways swipe moves it too
+ s.addEventListener("wheel",e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();x+=e.deltaX*(e.deltaMode===1?16:1);wheelT=performance.now();draw()},{passive:false});
+ s.addEventListener("keydown",e=>{const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!d)return;e.preventDefault();
+  if(calm.matches){x+=d*s.clientWidth*.6;draw()}else v=d*s.clientWidth*1.1});
+ if(pp)pp.addEventListener("click",()=>{stop=!stop;pp.setAttribute("aria-pressed",stop)});
+ tr.querySelectorAll("img").forEach(i=>i.addEventListener("load",up));up()})();
+// The headline gets corrected (see the hero). Beside the photo the pen does it on its own, once, as the page opens: a quick stroke
+// through the old word, then the right one written above it. Upright on phones and tablets the reader does it: where the held part fits
+// one screen it stays put while scrolling down strikes the old word and writes the right one, and scrolling back up takes it back, like
+// the plum screen; where it does not fit, the correction runs with the scroll until the headline reaches the top. With reduced motion
+// the line is simply corrected
+(function(){const h=document.getElementById("hl"),hero=h&&h.closest(".hero"),st=hero&&hero.parentNode,hin=h&&h.closest(".hin"),hx=hin&&hin.parentNode;if(!st||!hx)return;
+ const set=p=>{last=p;hero.style.setProperty("--p",p.toFixed(3))};let raf=0,last=-1,pin=false,played=false,playing=false;
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches){set(1);return}
+ const side=matchMedia("(min-width:981px), (orientation:landscape)"),hd=document.querySelector("header");
+ // the pen on its own: strike (0 to .42) in a third of a second, a breath, then the word written (.45 to 1) in .8s, easing at its end
+ const play=()=>{played=playing=true;let t0=0;const go=t=>{if(!side.matches){playing=false;return}if(!t0)t0=t;const u=(t-t0)/1000-.35;
+  const p=u<0?0:u<.34?.42*(1-(1-u/.34)**2):u<.46?.42+.03*(u-.34)/.12:Math.min(1,.45+.55*(1-(1-Math.min(1,(u-.46)/.8))**1.6));
+  set(p);if(p<1)requestAnimationFrame(go);else playing=false};requestAnimationFrame(go)};
+ const fit=()=>{const ok=!side.matches&&innerHeight>560&&hin.offsetHeight<=innerHeight-hd.offsetHeight+1;if(ok!==pin){pin=ok;st.classList.toggle("scrub",ok)}};
+ const put=()=>{raf=0;
+  if(side.matches){if(!played)play();else if(!playing&&last!==1)set(1);return}
+  let s;if(pin){const r=hx.getBoundingClientRect(),run=(r.height-hin.offsetHeight)*.85;s=((parseFloat(getComputedStyle(hin).top)||0)-r.top)/run}
+  else s=scrollY/Math.max(60,h.getBoundingClientRect().top+scrollY-8); // done as the headline reaches the top
+  const p=Math.min(1,Math.max(0,s));if(Math.abs(p-last)<.001)return;set(p)};
+ addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(put)},{passive:true});
+ const again=()=>{fit();put()};
+ if(window.ResizeObserver){const ro=new ResizeObserver(again);ro.observe(hero);ro.observe(hin)}else addEventListener("resize",again);
+ again()})();
+// The one-minute check (see How we start). Answers are marked as they are given; the result can be sent on WhatsApp, and from then on
+// every WhatsApp button on the page opens with it. Nothing leaves the page unless the visitor sends it
+(function(){const box=document.getElementById("chk");if(!box)return;
+ box.innerHTML='<div class="ck-in"><h3></h3><p></p></div><div class="ck-sh" tabindex="-1"></div><p class="sr" aria-live="polite"></p>';
+ const sh=box.querySelector(".ck-sh"),say=box.querySelector("[aria-live]"),calm=matchMedia("(prefers-reduced-motion: reduce)");
+ const TK='<svg class="tk" viewBox="0 0 20 16" aria-hidden="true"><path d="M2 9l5 5L18 2"/></svg>',NX='<svg class="nx" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+ let st=CKR?{q:CKR.lang,i:5,a:CKR.a.slice()}:{q:null,i:0,a:[]},busy=false;
+ // the note writes itself the first time it comes up past the bottom fifth of the screen, and never again (not on a new language,
+ // nor after a restart). Not "fully in view": a tilted box never quite counts as all there
+ let drew=calm.matches||!window.IntersectionObserver;
+ const goIO=!drew&&new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;drew=true;goIO.disconnect();e.target.classList.add("on")}),{rootMargin:"0px 0px -20% 0px"});
+ const dir=q=>q==="ar"?"rtl":"ltr",cap=w=>w.charAt(0).toUpperCase()+w.slice(1);
+ const line=(q,blank)=>{const[b,c]=q.split("___");return `${hx(b)}<span class="bl${blank?" in":""}">${blank}</span>${hx(c)}`};
+ const save=()=>{try{CKR?sessionStorage.setItem("warcha-check",JSON.stringify(CKR)):sessionStorage.removeItem("warcha-check")}catch(e){}};
+ window.ckRender=()=>{const l=document.documentElement.lang,k=CK[l]||CK.ar,q=st.q;
+  box.querySelector("h3").textContent=k.h;box.querySelector(".ck-in p").textContent=k.p;let h="";
+  if(!q)h=`<div class="ck-top"><span>${hx(k.n5)}</span><span class="ck-pg">${"<i></i>".repeat(5)}</span></div><p class="ck-ask">${hx(k.pick)}</p>`+
+   `<div class="ck-ls">${Object.keys(NAMES).map(x=>`<button type="button" class="ck-l" data-q="${x}" lang="${x}">${hx(NAMES[x])}${NX}</button>`).join("")}</div>`+
+   `<p class="ck-go${drew?"":" pend"}" aria-hidden="true"><span>${hx(k.go)}</span><svg viewBox="0 0 56 56"><path pathLength="1" d="M3 52C22 54 42 44 49 4"/><path pathLength="1" d="M43 10.7L49 4l3.4 8.3"/></svg></p>`;
+  else if(st.i<5){const Q=LQ[q][st.i],an=st.a[st.i],done=an!==undefined,ok=an===Q[2];
+   h=`<div class="ck-top"><span>${hx(cap(k.names[q]))} · ${hx(k.of.replace("{i}",st.i+1))}</span><span class="ck-pg">${LQ[q].map((z,j)=>`<i class="${j<st.a.length?(st.a[j]===z[2]?"r":"x"):j===st.i?"now":""}"></i>`).join("")}</span></div>`+
+    `<p class="ck-q" lang="${q}" dir="${dir(q)}">${line(Q[0],done?hx(Q[1][Q[2]]):"")}</p>`+
+    `<div class="ck-os" lang="${q}" dir="${dir(q)}">${Q[1].map((o,j)=>`<button type="button" class="ck-o${done?(j===Q[2]?(ok?" ok":" fix"):j===an?" no":""):""}" data-o="${j}"${done?" disabled":""}>${hx(o)}${done&&ok&&j===an?TK:""}</button>`).join("")}</div>`+
+    `<div class="ck-ft">${done?`<p class="ck-fb">${ok?TK+hx(k.right):`${hx(k.was)} <b lang="${q}">${hx(Q[1][Q[2]])}</b>`}</p>`:`<button type="button" class="ck-idk">${hx(k.idk)}</button>`}</div>`}
+  else{const n=st.a.reduce((s,x,i)=>s+(x===LQ[q][i][2]?1:0),0),m=ctaMsg(l),t=T[l]||T.ar;
+   h=`<p class="ck-lv"><span>${hx(k.lvh)}</span><b>${LV[n]}</b></p><p class="ck-sc">${hx(k.sc.replace("{n}",n))} · ${hx(k.names[q])}</p>`+
+    `<ol class="ck-ls2" lang="${q}" dir="${dir(q)}">${LQ[q].map((Q,j)=>{const a=st.a[j],ok=a===Q[2];return `<li>${line(Q[0],(a>=0&&!ok?`<del>${hx(Q[1][a])}</del>`:"")+hx(Q[1][Q[2]]))}${ok?TK:""}</li>`}).join("")}</ol>`+
+    `<p class="ck-note">${hx(k.note)}</p><div class="ck-act"><a class="btn" href="${wa(m)}">${hx(k.send)}</a><button type="button" class="join ck-re">${hx(k.again)}</button></div>`+
+    `<p class="ck-dr">${hx(t.draft)} <q>${hx(m)}</q></p>`}
+  sh.innerHTML=h;const g=!drew&&sh.querySelector(".ck-go");if(goIO){goIO.disconnect();if(g)goIO.observe(g)}};
+ const show=focus=>{const had=box.contains(document.activeElement);ckRender();
+  if(had||focus){const f=sh.querySelector(".ck-l,.ck-o:not(:disabled),.btn")||sh;f.focus({preventScroll:true})}};
+ box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||busy)return;const l=document.documentElement.lang,k=CK[l]||CK.ar;
+  if(b.dataset.q){st={q:b.dataset.q,i:0,a:[]};show(true);say.textContent=k.of.replace("{i}",1)+": "+LQ[st.q][0][0].replace("___","…");return}
+  if(b.classList.contains("ck-re")){st={q:null,i:0,a:[]};CKR=null;save();ctaSet(l);show(true);return}
+  if(!st.q||st.i>4||!(b.classList.contains("ck-o")||b.classList.contains("ck-idk")))return;
+  const Q=LQ[st.q][st.i],j=b.dataset.o!==undefined?+b.dataset.o:-1,ok=j===Q[2];
+  st.a[st.i]=j;busy=true;const had=box.contains(document.activeElement);ckRender();if(had)sh.focus({preventScroll:true});
+  say.textContent=ok?k.right:k.was+" "+Q[1][Q[2]];
+  setTimeout(()=>{busy=false;st.i++;
+   if(st.i>4){CKR={lang:st.q,a:st.a.slice()};save();ctaSet(l);show(had);say.textContent=k.lvh+(l==="fr"?"\u00a0: ":": ")+LV[ckN(CKR)];return}
+   show(had);say.textContent=k.of.replace("{i}",st.i+1)+": "+LQ[st.q][st.i][0].replace("___","…")},calm.matches?1500:ok?950:1800)});
+ ckRender()})();
+// Greetings that keep going (above the footer): each line is the greetings repeated so one copy is wider than any screen, twice over,
+// and CSS moves it by one copy for ever. The button stops them; so does the mouse, and they rest while off screen
+(function(){const h=document.getElementById("hi"),b=document.getElementById("hip");if(!h)return;
+ const R=[[["Hello","en"],["Bonjour","fr"],["مرحباً","ar"]],[["Hi","en"],["Salut","fr"],["أهلاً","ar"]]];
+ h.querySelectorAll(".ht").forEach((t,r)=>{const u=R[r].map(([w,l])=>`<span lang="${l}"${l==="ar"?' dir="rtl"':""}>${w}</span><i>·</i>`).join(""),c=`<span class="hc">${u+u+u}</span>`;t.innerHTML=c+c});
+ if(b){const lab={ar:"إيقاف التحيات مؤقتًا",fr:"Mettre les salutations en pause",en:"Pause the greetings"};
+  (window.hiLabel=()=>b.setAttribute("aria-label",lab[document.documentElement.lang]||lab.ar))();
+  b.addEventListener("click",()=>{const s=!h.classList.contains("stop");h.classList.toggle("stop",s);b.setAttribute("aria-pressed",s)})}
+ if(window.IntersectionObserver)new IntersectionObserver(([e])=>h.classList.toggle("off",!e.isIntersecting)).observe(h)})();
 </script><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script></body></html>
