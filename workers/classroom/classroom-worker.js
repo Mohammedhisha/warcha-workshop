@@ -4,22 +4,55 @@
 // {"english-a":{"learner":"CHANGE-ME-1","teacher":"CHANGE-ME-2"}}
 
 const PAGE = (appId) => `<!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>Warcha Classroom</title>
+<html lang="ar" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#1f1b16"><title>Warcha Classroom</title>
 <style>
+/* Same paper, ink and plum as the website. The layout reads left to right in every language, like the site.
+   Everything visible sits inside the form, so when the lesson opens (the form is hidden) the call has the whole screen. */
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Segoe UI",Tahoma,system-ui,sans-serif;color:#f6f0ff;background:radial-gradient(circle at 20% 10%,#5b2a86,transparent 50%),#170a29;min-height:100vh}
-form{max-width:380px;margin:8vh auto;padding:28px;background:#ffffff14;border:1px solid #ffffff2b;border-radius:22px;display:grid;gap:14px;text-align:center}
-input,button{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid #ffffff40;width:100%}
-input{background:#ffffff12;color:#fff}input::placeholder{color:#c9b6e6}
-button{background:#fff;color:#3b1466;font-weight:700;cursor:pointer}
-#msg{color:#ffd27a;min-height:1.4em}#room{height:100vh;height:100dvh;display:none}
+body{font-family:system-ui,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,sans-serif;color:#1f1b16;background:#f7f4ee;-webkit-font-smoothing:antialiased}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;min-height:100dvh}
+.side{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:48px 64px 56px;background:#1f1b16;color:#fdfbf7}
+.brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500}
+.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:8px;background:#873B94}
+.brand img{width:22px;height:22px;object-fit:contain}
+h1{font-size:clamp(40px,4.4vw,60px);font-weight:500;line-height:1.25;direction:rtl;text-align:left}
+small{display:block;margin-top:12px;font-size:20px;color:rgba(253,251,247,.7)}
+/* what is behind the door: a live class, one person speaking */
+.call{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:360px;height:180px}
+.call i{position:relative;border-radius:12px;background:rgba(253,251,247,.07)}
+.call i::after{content:"";position:absolute;left:50%;top:50%;width:28px;height:28px;translate:-50% -50%;border-radius:50%;background:rgba(253,251,247,.14)}
+.call .sp{box-shadow:inset 0 0 0 2px #b77fc0}.call .sp::after{background:#873B94}
+.fields{display:grid;align-content:center;justify-items:center;padding:48px 32px}
+.box{display:grid;gap:20px;width:100%;max-width:400px}
+label{display:grid;gap:8px}
+label>span{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#5e554a}
+label b{font-weight:500;color:#1f1b16}
+input{width:100%;height:52px;padding:0 16px;font:inherit;font-size:17px;color:#1f1b16;background:#fdfbf7;border:1px solid rgba(31,27,22,.16);border-radius:12px;transition:border-color .15s}
+input:hover{border-color:rgba(31,27,22,.3)}
+input:focus{outline:2px solid #873B94;outline-offset:1px;border-color:#873B94}
+button{height:52px;margin-top:8px;font:inherit;font-size:17px;font-weight:500;color:#fff;background:#873B94;border:0;border-radius:12px;cursor:pointer;transition:background-color .15s,transform .15s}
+button:hover{background:#6E2F79}button:active{transform:scale(.98)}
+button:focus-visible{outline:2px solid #1f1b16;outline-offset:3px}
+#msg{min-height:1.5em;font-size:15px;font-weight:500;color:#a32a1d}
+#room{height:100vh;height:100dvh;display:none}
+@media(max-width:860px){
+ form{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ .side{gap:24px;padding:20px 20px 32px}
+ h1{font-size:36px}small{margin-top:4px;font-size:16px}
+ .call{display:none}
+ .fields{align-content:start;padding:32px 20px 40px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<form id="f"><h1>القسم الافتراضي</h1><small>Classroom · Salle de classe</small>
-<input name="name" placeholder="الاسم · Name · Nom" required maxlength="40">
-<input name="room" placeholder="القسم · Class · Classe" required maxlength="40">
-<input name="code" type="password" placeholder="الرمز · Code" required maxlength="64">
-<button>دخول · Join · Entrer</button><div id="msg"></div></form>
+<form id="f"><div class="side"><div class="brand"><i><img src="https://warcha.touidjinemohamed13.workers.dev/logo.png" alt=""></i>Warcha Workshop</div>
+<div><h1>القسم الافتراضي</h1><small>Classroom · Salle de classe</small></div>
+<div class="call" aria-hidden="true"><i></i><i class="sp"></i><i></i><i></i></div></div>
+<div class="fields"><div class="box">
+<label><span><b>Name · Nom</b><b dir="rtl">الاسم</b></span><input name="name" dir="auto" autocomplete="name" required maxlength="40"></label>
+<label><span><b>Class · Classe</b><b dir="rtl">القسم</b></span><input name="room" dir="auto" autocomplete="off" autocapitalize="none" spellcheck="false" required maxlength="40"></label>
+<label><span><b>Code</b><b dir="rtl">الرمز</b></span><input name="code" type="password" autocomplete="current-password" required maxlength="64"></label>
+<button>دخول · Join · Entrer</button><div id="msg" role="alert"></div></div></div></form>
 <div id="room"></div>
 <script src="https://8x8.vc/${appId}/external_api.js"></script>
 <script>
